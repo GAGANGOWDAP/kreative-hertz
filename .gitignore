@@ -15,4 +15,12 @@ node_modules
 out/
 .DS_Store
 
+# Temporary & development scratch files
+scratch/
+public/preview*.html
+
+# Development agent files
+AGENTS.md
+CLAUDE.md
+
 Website_Requirement

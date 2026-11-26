@@ -30,7 +30,7 @@ export function PrivacyPage() {
       </section>
 
       <section className="section-institutional bg-[#F7FAF8]">
-        <div className="container max-w-3xl prose text-xs text-[#26332D] leading-relaxed space-y-4">
+        <div className="container max-w-3xl prose text-xs text-[#2B2A29] leading-relaxed space-y-4">
           <div className="p-3 rounded border border-[#CAD9D0] bg-[#FFFFFF] text-xs font-semibold text-[#1F5138]">
             Effective Date: June 2022 | Last Updated: November 2026.
           </div>

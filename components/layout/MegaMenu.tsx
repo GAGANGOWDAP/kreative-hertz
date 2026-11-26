@@ -59,7 +59,7 @@ export function MegaMenu({ onClose }: MegaMenuProps) {
         <Link
           href="/wealth-architect"
           onClick={onClose}
-          className="text-xs font-bold text-[#0A5A42] hover:text-[#074331] inline-flex items-center gap-1 group"
+          className="text-xs font-bold text-[#0A5A42] hover:text-[#1F5138] inline-flex items-center gap-1 group"
         >
           <span>View All 15 Services</span>
           <ArrowRight size={13} className="group-hover:translate-x-0.5 transition-transform" />

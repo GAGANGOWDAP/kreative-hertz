@@ -48,7 +48,7 @@ export function Footer() {
               className="inline-flex items-center gap-3 group mb-4"
               aria-label="Kreative Hertz Home"
             >
-              <div className="w-11 h-11 rounded-lg bg-[#0D261C] border border-[#11A778] flex items-center justify-center overflow-hidden shadow-md group-hover:border-[#11A778]/80 transition-colors shrink-0">
+              <div className="w-11 h-11 rounded-lg bg-[#142C3E] border border-[#11A778] flex items-center justify-center overflow-hidden shadow-md group-hover:border-[#11A778]/80 transition-colors shrink-0">
                 <Image
                   src={getAssetPath('/logo-icon.png')}
                   alt="Kreative Hertz Crest"
@@ -58,10 +58,10 @@ export function Footer() {
                 />
               </div>
               <div className="flex flex-col">
-                <span className="font-extrabold tracking-wider text-white text-[16px] leading-tight font-heading">
+                <span className="font-bold tracking-wide text-white text-[15px] leading-tight font-heading">
                   {companyDetails.name.toUpperCase()}
                 </span>
-                <span className="text-[9px] font-bold tracking-widest text-[#11A778] uppercase font-heading mt-0.5">
+                <span className="text-[9px] font-semibold tracking-wider text-[#11A778] uppercase font-heading mt-0.5">
                   {companyDetails.tagline.toUpperCase()}
                 </span>
               </div>

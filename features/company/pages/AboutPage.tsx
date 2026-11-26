@@ -21,13 +21,13 @@ export function AboutPage() {
   return (
     <PageShell>
       {/* 1. Header & Dedicated Directory Navigation */}
-      <section className="relative w-full section-institutional overflow-hidden bg-[#0A382A] border-b border-[#0A5A42]/30">
+      <section className="section-hero-fullscreen bg-[#0A382A] border-b border-[#0A5A42]/30">
         <HeroBackground
           imageSrc="/images/hero-about.jpg"
           alt="About Kreative Hertz - Generational Wealth Architecture & Indian Family"
           variant="dark"
         />
-        <div className="relative z-10 container max-w-6xl mx-auto flex flex-col justify-center py-8 px-4 sm:px-6">
+        <div className="relative z-10 container max-w-6xl mx-auto flex flex-col justify-center px-4 sm:px-6">
           <div className="max-w-2xl lg:max-w-xl xl:max-w-2xl text-left mb-6">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0A5A42]/80 border border-[#11A778]/50 text-[#F7FAF8] text-xs font-semibold backdrop-blur-xs mb-3">
               <span className="w-1.5 h-1.5 rounded-full bg-[#11A778]" />
@@ -155,7 +155,7 @@ export function AboutPage() {
                   <p className="text-[11px] text-[#4F615A] mt-1">Established June 2022 • Bengaluru</p>
                   <div className="mt-4 pt-3 border-t border-[#E2EBE5] space-y-2">
                     <a
-                      href="https://wa.me/919482897253"
+                      href={`https://wa.me/${companyDetails.phone.replace(/[^0-9]/g, '')}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       className="block text-xs font-bold text-[#1F5138] hover:underline"
@@ -271,7 +271,7 @@ export function AboutPage() {
             <p className="text-xs text-[#4F615A] leading-relaxed mb-4">
               {companyDetails.founder.bio}
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-[#E2EBE5] text-xs text-[#26332D]">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-[#E2EBE5] text-xs text-[#2B2A29]">
               <div>
                 <strong className="block text-[#172B3A] mb-1 font-heading">Wealth Architect Practice</strong>
                 <p className="text-[#4F615A] text-[11.5px] mb-2">Pure term protection, family health cover, SIP compounding, NPS accounts, and debt refinancing across 15 core services.</p>

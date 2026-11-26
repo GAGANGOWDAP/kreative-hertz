@@ -25,7 +25,7 @@ export function ExecutiveProfile({ className = '', showAction = true }: Executiv
   return (
     <div
       id="executive-profile"
-      className={`relative scroll-mt-24 overflow-hidden rounded-2xl border border-[#CAD9D0] bg-[#F8F8F2] shadow-[0_12px_32px_-8px_rgba(20,44,62,0.08),0_4px_12px_-4px_rgba(10,90,66,0.04)] transition-all duration-300 hover:shadow-[0_16px_40px_-8px_rgba(20,44,62,0.12),0_6px_16px_-4px_rgba(10,90,66,0.06)] ${className}`}
+      className={`relative scroll-mt-24 overflow-hidden rounded-2xl border border-[#CAD9D0] bg-[#F7FAF8] shadow-[0_12px_32px_-8px_rgba(20,44,62,0.08),0_4px_12px_-4px_rgba(10,90,66,0.04)] transition-all duration-300 hover:shadow-[0_16px_40px_-8px_rgba(20,44,62,0.12),0_6px_16px_-4px_rgba(10,90,66,0.06)] ${className}`}
     >
       {/* 1. TOP BESPOKE EMERALD & FOREST GREEN ACCENT STRIPE */}
       <div className="h-1.5 w-full bg-gradient-to-r from-[#1F5138] via-[#159568] to-[#172B3A]" />
@@ -68,7 +68,7 @@ export function ExecutiveProfile({ className = '', showAction = true }: Executiv
         <div className="flex flex-col sm:flex-row sm:items-center gap-4 sm:gap-5 mb-5">
           {/* Executive Crest Container */}
           <div className="relative flex-shrink-0 self-start sm:self-center">
-            <div className="h-16 w-16 sm:h-20 sm:w-20 rounded-2xl bg-gradient-to-br from-[#172B3A] via-[#0E3D2F] to-[#1F5138] p-[2px] shadow-md ring-1 ring-[#159568]/40">
+            <div className="h-16 w-16 sm:h-20 sm:w-20 rounded-2xl bg-gradient-to-br from-[#172B3A] via-[#1F5138] to-[#1F5138] p-[2px] shadow-md ring-1 ring-[#159568]/40">
               <div className="h-full w-full rounded-[14px] bg-[#172B3A] flex items-center justify-center relative overflow-hidden">
                 {/* Subtle inner ambient emerald highlight */}
                 <div className="pointer-events-none absolute inset-0 bg-[radial-gradient(ellipse_at_top,_rgba(21,149,104,0.15),_transparent_70%)]" />
@@ -114,7 +114,7 @@ export function ExecutiveProfile({ className = '', showAction = true }: Executiv
 
         {/* 5. PROFESSIONAL INTRODUCTION */}
         <div className="relative mb-5 rounded-xl bg-[#FFFFFF] p-4 sm:p-4.5 border border-[#CAD9D0] border-l-4 border-l-[#1F5138] shadow-[0_2px_8px_rgba(0,0,0,0.02)]">
-          <p className="text-xs sm:text-[12.5px] text-[#26332D] leading-relaxed font-normal">
+          <p className="text-xs sm:text-[12.5px] text-[#2B2A29] leading-relaxed font-normal">
             Advising families, professionals, and students on financial gap diagnosis, insurance portfolio audits, long-term compounding discipline, and debt optimization.
           </p>
         </div>
@@ -122,7 +122,7 @@ export function ExecutiveProfile({ className = '', showAction = true }: Executiv
         {/* 6. FRAMEWORK SECTION (TWO VISUALLY DISTINCT INFORMATION PANELS) */}
         <div className="space-y-3 mb-6">
           {/* Panel 1: PRIMARY FRAMEWORK */}
-          <div className="rounded-xl bg-gradient-to-r from-[#EAF3EC] to-[#F2F7F4] border border-[#CAD9D0] p-3.5 transition-all duration-200 hover:border-[#1F5138]/50 shadow-sm">
+          <div className="rounded-xl bg-gradient-to-r from-[#EAF3EC] to-[#F7FAF8] border border-[#CAD9D0] p-3.5 transition-all duration-200 hover:border-[#1F5138]/50 shadow-sm">
             <div className="flex items-center justify-between gap-1 mb-2">
               <div className="flex items-center gap-1.5">
                 <Compass size={14} className="text-[#1F5138] flex-shrink-0" />
@@ -151,7 +151,7 @@ export function ExecutiveProfile({ className = '', showAction = true }: Executiv
           </div>
 
           {/* Panel 2: EDUCATIONAL CORE */}
-          <div className="rounded-xl bg-gradient-to-r from-[#EAF3EC]/60 to-[#F8F8F2] border border-[#CAD9D0] p-3.5 transition-all duration-200 hover:border-[#159568]/50 shadow-sm">
+          <div className="rounded-xl bg-gradient-to-r from-[#EAF3EC]/60 to-[#F7FAF8] border border-[#CAD9D0] p-3.5 transition-all duration-200 hover:border-[#159568]/50 shadow-sm">
             <div className="flex items-center justify-between gap-1 mb-2">
               <div className="flex items-center gap-1.5">
                 <ShieldCheck size={14} className="text-[#159568] flex-shrink-0" />

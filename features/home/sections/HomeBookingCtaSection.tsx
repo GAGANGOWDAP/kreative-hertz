@@ -1,98 +1,76 @@
-'use client'
-
-import React, { useState } from 'react'
+import React from 'react'
 import Link from 'next/link'
-import { ArrowRight, Phone, Mail, ShieldCheck } from 'lucide-react'
+import { ArrowRight, Phone, Mail, ShieldCheck, MessageCircle } from 'lucide-react'
 import { companyDetails } from '@/content'
-import { SectionBadge } from '@/components/shared/SectionBadge'
-import { BookSessionSection } from '@/features/consultation'
 
 export function HomeBookingCtaSection() {
-  const [activeTab, setActiveTab] = useState<'consultation' | 'contact'>('consultation')
-
   return (
-    <section className="section-institutional bg-[#FFFFFF] scroll-mt-28" id="book-session">
-      <div className="container">
-        {/* Mobile / Tablet Tab Switcher */}
-        <div className="flex lg:hidden rounded-xl bg-[#E2EBE5]/60 p-1 mb-4 max-w-md mx-auto border border-[#CAD9D0]/60">
-          <button
-            type="button"
-            onClick={() => setActiveTab('consultation')}
-            className={`flex-1 py-1.5 text-xs font-bold rounded-lg transition-all text-center ${
-              activeTab === 'consultation'
-                ? 'bg-[#0A5A42] text-white shadow-xs'
-                : 'text-[#4F615A] hover:text-[#172B3A]'
-            }`}
-          >
-            Schedule Consultation
-          </button>
-          <button
-            type="button"
-            onClick={() => setActiveTab('contact')}
-            className={`flex-1 py-1.5 text-xs font-bold rounded-lg transition-all text-center ${
-              activeTab === 'contact'
-                ? 'bg-[#0A5A42] text-white shadow-xs'
-                : 'text-[#4F615A] hover:text-[#172B3A]'
-            }`}
-          >
-            Direct Contact Details
-          </button>
+    <section className="relative py-16 sm:py-20 lg:py-24 bg-[#142C3E] text-white overflow-hidden scroll-mt-28" id="consultation-cta">
+      {/* Background Decorative Accent Gradients */}
+      <div className="absolute inset-0 pointer-events-none opacity-20">
+        <div className="absolute -top-32 -right-32 w-96 h-96 rounded-full bg-[#11A778] blur-3xl" />
+        <div className="absolute -bottom-32 -left-32 w-96 h-96 rounded-full bg-[#0A5A42] blur-3xl" />
+      </div>
+
+      <div className="relative z-10 container max-w-5xl mx-auto px-4 sm:px-6 text-center">
+        {/* Eyebrow Badge */}
+        <div className="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-[#0A5A42]/70 border border-[#11A778]/40 text-[#E8F3ED] text-xs font-semibold backdrop-blur-xs mb-4 sm:mb-6 shadow-sm">
+          <span className="w-2 h-2 rounded-full bg-[#11A778]" />
+          <span className="tracking-wide uppercase font-mono text-[11px]">Confidential Fiduciary Advisory</span>
         </div>
 
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-10 items-start">
-          {/* Left Column: Direct Contact Info */}
-          <div className={`lg:col-span-5 space-y-3 sm:space-y-4 ${
-            activeTab === 'contact' ? 'block' : 'hidden lg:block'
-          }`}>
-            <SectionBadge>Direct Consultation</SectionBadge>
-            <h2 className="h2 mb-2 sm:mb-3">Let&apos;s Simplify Your Next Financial Decision.</h2>
-            <p className="text-xs sm:text-sm text-[#4F615A] leading-relaxed mb-4 sm:mb-6">
-              Whether you need a confidential audit of your existing life/health insurance, an objective loan balance transfer calculation, or institutional workshop details — reach out directly to Karthik R.
-            </p>
+        {/* Commanding Headline */}
+        <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-extrabold text-[#F7FAF8] font-heading tracking-tight mb-4 sm:mb-5 max-w-3xl mx-auto leading-tight text-balance">
+          Ready for an Objective Financial Assessment?
+        </h2>
 
-            <div className="institutional-card p-3.5 sm:p-4">
-              <span className="text-[10px] sm:text-[11px] font-bold text-[#1F5138] uppercase tracking-wider block mb-0.5">
-                Telephone Contact
-              </span>
-              <a href={`tel:${companyDetails.phone}`} className="text-sm sm:text-base font-bold text-[#172B3A] hover:text-[#1F5138] flex items-center gap-2">
-                <Phone size={15} className="text-[#1F5138]" />
-                <span>{companyDetails.phoneFormatted}</span>
-              </a>
-              <p className="text-[10px] sm:text-[11px] text-[#4F615A] mt-0.5">Mon–Sat: 9:30 AM – 7:00 PM IST</p>
-            </div>
+        {/* Concise Supporting Description */}
+        <p className="text-sm sm:text-base md:text-lg text-[#CAD9D0] max-w-2xl mx-auto mb-8 sm:mb-10 leading-relaxed">
+          Schedule a confidential discovery conversation with Karthik R. Zero sales pressure, no upfront fees, and 100% fiduciary clarity on your insurance coverage, investment allocation, and debt liabilities.
+        </p>
 
-            <div className="institutional-card p-3.5 sm:p-4">
-              <span className="text-[10px] sm:text-[11px] font-bold text-[#1F5138] uppercase tracking-wider block mb-0.5">
-                Email Correspondence
-              </span>
-              <a href={`mailto:${companyDetails.email}`} className="text-sm sm:text-base font-bold text-[#172B3A] hover:text-[#1F5138] flex items-center gap-2">
-                <Mail size={15} className="text-[#1F5138]" />
-                <span>{companyDetails.email}</span>
-              </a>
-              <p className="text-[10px] sm:text-[11px] text-[#4F615A] mt-0.5">Submit policy copies for confidential review</p>
-            </div>
+        {/* Action Buttons */}
+        <div className="flex flex-wrap justify-center gap-3.5 sm:gap-4 mb-10 sm:mb-12">
+          <Link
+            href="/book-session"
+            className="inline-flex items-center justify-center gap-2 px-7 py-3.5 rounded-xl bg-[#11A778] hover:bg-[#0A5A42] text-white font-bold text-xs sm:text-sm shadow-[0_4px_20px_rgba(17,167,120,0.4)] border border-[#11A778] transition-all group"
+          >
+            <span>Schedule a Consultation</span>
+            <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform duration-200" />
+          </Link>
 
-            <div className="institutional-card p-3.5 sm:p-4">
-              <span className="text-[10px] sm:text-[11px] font-bold text-[#159568] uppercase tracking-wider block mb-0.5">
-                Direct WhatsApp Messaging
-              </span>
-              <a
-                href={companyDetails.whatsappUrl}
-                target="_blank"
-                rel="noreferrer"
-                className="btn-primary w-full justify-center text-xs py-2 mt-1"
-              >
-                <span>Open WhatsApp Wealth Desk</span>
-                <ArrowRight size={14} />
-              </a>
-            </div>
+          <a
+            href={companyDetails.whatsappUrl}
+            target="_blank"
+            rel="noreferrer"
+            className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-white/10 hover:bg-white/20 text-[#F7FAF8] font-bold text-xs sm:text-sm border border-white/25 hover:border-[#11A778] backdrop-blur-xs transition-all"
+          >
+            <MessageCircle size={15} className="text-[#11A778]" />
+            <span>Direct WhatsApp Desk</span>
+          </a>
+
+          <Link
+            href="/contact"
+            className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-transparent hover:bg-white/5 text-[#CAD9D0] hover:text-white font-semibold text-xs sm:text-sm transition-all"
+          >
+            <span>View All Contact Details</span>
+            <ArrowRight size={14} />
+          </Link>
+        </div>
+
+        {/* 3 Credibility Indicators Strip */}
+        <div className="pt-8 border-t border-white/10 max-w-3xl mx-auto grid grid-cols-1 sm:grid-cols-3 gap-4 text-center sm:text-left">
+          <div className="flex items-center justify-center sm:justify-start gap-2.5 text-xs text-[#E8F3ED]">
+            <ShieldCheck size={16} className="text-[#11A778] shrink-0" />
+            <span>No Upfront Discovery Fees</span>
           </div>
-
-          {/* Right Column: BookSessionSection Form */}
-          <div className={`lg:col-span-7 ${
-            activeTab === 'consultation' ? 'block' : 'hidden lg:block'
-          }`}>
-            <BookSessionSection />
+          <div className="flex items-center justify-center sm:justify-start gap-2.5 text-xs text-[#E8F3ED]">
+            <ShieldCheck size={16} className="text-[#11A778] shrink-0" />
+            <span>Strict Fiduciary Non-Sales Code</span>
+          </div>
+          <div className="flex items-center justify-center sm:justify-start gap-2.5 text-xs text-[#E8F3ED]">
+            <ShieldCheck size={16} className="text-[#11A778] shrink-0" />
+            <span>100% Confidential Review</span>
           </div>
         </div>
       </div>

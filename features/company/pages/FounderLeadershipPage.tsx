@@ -20,9 +20,9 @@ import { ExecutiveProfile } from '@/components/shared/ExecutiveProfile'
 export function FounderLeadershipPage() {
   return (
     <PageShell>
-      <section className="relative w-full section-institutional overflow-hidden bg-[#F7FAF8] border-b border-[#E2EBE5]">
+      <section className="section-hero-fullscreen bg-[#F7FAF8] border-b border-[#E2EBE5]">
         <HeroBackground />
-        <div className="relative z-10 container max-w-4xl">
+        <div className="relative z-10 container max-w-4xl mx-auto flex flex-col justify-center px-4 sm:px-6">
           <div className="flex items-center gap-2 text-xs text-[#4F615A] mb-3">
             <Link href="/" className="hover:text-[#1F5138]">Home</Link>
             <span>/</span>
@@ -48,7 +48,7 @@ export function FounderLeadershipPage() {
             <p className="text-xs text-[#4F615A] leading-relaxed mb-6">
               {companyDetails.founder.bio}
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-[#E2EBE5] text-xs text-[#26332D]">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-4 border-t border-[#E2EBE5] text-xs text-[#2B2A29]">
               <div>
                 <strong className="block text-[#172B3A] mb-1 font-heading">Wealth Architecture Advisory</strong>
                 <p className="text-[#4F615A] text-[11.5px]">Pure term life cover, family health shields, disciplined SIP compounding, home loan balance transfers, and real estate due diligence across 15 core services.</p>

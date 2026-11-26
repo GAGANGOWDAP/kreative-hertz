@@ -21,13 +21,13 @@ export function KnowledgeHubPage() {
   return (
     <PageShell>
       {/* 1. Hero */}
-      <section className="relative w-full section-institutional overflow-hidden bg-[#0A382A] border-b border-[#0A5A42]/30">
+      <section className="section-hero-fullscreen bg-[#0A382A] border-b border-[#0A5A42]/30">
         <HeroBackground
           imageSrc="/images/hero-blog.jpg"
           alt="Kreative Hertz Blog & Knowledge Hub"
           variant="dark"
         />
-        <div className="relative z-10 container max-w-6xl mx-auto flex flex-col justify-center py-8 px-4 sm:px-6">
+        <div className="relative z-10 container max-w-6xl mx-auto flex flex-col justify-center px-4 sm:px-6">
           <div className="max-w-2xl lg:max-w-xl xl:max-w-2xl text-left">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0A5A42]/80 border border-[#11A778]/50 text-[#F7FAF8] text-xs font-semibold backdrop-blur-xs mb-3">
               <span className="w-1.5 h-1.5 rounded-full bg-[#11A778]" />

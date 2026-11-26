@@ -19,9 +19,9 @@ import {
 export function CorporateProgrammesPage() {
   return (
     <PageShell>
-      <section className="relative w-full section-institutional overflow-hidden bg-[#F7FAF8] border-b border-[#E2EBE5]">
+      <section className="section-hero-fullscreen bg-[#F7FAF8] border-b border-[#E2EBE5]">
         <HeroBackground />
-        <div className="relative z-10 container max-w-4xl">
+        <div className="relative z-10 container max-w-4xl mx-auto flex flex-col justify-center px-4 sm:px-6">
           <div className="flex items-center gap-2 text-xs text-[#4F615A] mb-3">
             <Link href="/products" className="hover:text-[#1F5138]">Products</Link>
             <span>/</span>
@@ -42,7 +42,7 @@ export function CorporateProgrammesPage() {
             <p className="text-xs text-[#4F615A] leading-relaxed mb-4">
               Over 58% of employees report experiencing stress regarding personal finances, debt EMIs, and healthcare costs, directly impacting workplace productivity. Kreative Hertz conducts objective educational seminars without selling products or promoting financial affiliations.
             </p>
-            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-[#26332D] pt-4 border-t border-[#E2EBE5]">
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 text-xs text-[#2B2A29] pt-4 border-t border-[#E2EBE5]">
               <div>
                 <strong className="block text-[#1F5138] mb-1">Key Topics Covered:</strong>
                 <ul className="space-y-1">

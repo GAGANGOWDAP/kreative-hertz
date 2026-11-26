@@ -108,7 +108,7 @@ export const investmentServices: ServiceItem[] = [
     whatWeDo: [
       'Map comprehensive household cash flows (inflows, fixed outflows, discretionary spends)',
       'Stress-test household balance sheets against sudden job loss or medical crises',
-      'Define clear asset allocation ratios between equity, fixed income, real estate, and gold',
+      'Define clear asset allocation ratios between equity, fixed income, real estate, and gold (Sovereign Gold Bonds / Gold ETFs)',
       'Provide bi-annual progress reviews and milestone calibrations'
     ],
     commonMistakes: [

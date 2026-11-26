@@ -28,8 +28,6 @@
     /* Pure White - cards & interactive containers */
     --color-bg-subtle: #E8F3ED;
     /* Soft Mint - subtle structural demarcation */
-    --color-gold: #11A778;
-    /* Mapped to Emerald Green - gold removed */
     --color-text-body: #2B2A29;
     /* Charcoal - primary reading body text */
     --color-text-muted: #4F615A;
@@ -61,46 +59,57 @@
     --space-30: 120px;
 
     /* =========================================================
-       PRIMARY TYPOGRAPHY DESIGN SYSTEM
-       Font 1: Manrope (Headings, titles, cards, promotional)
-       Font 2: Inter (Body, navigation, buttons, forms, labels)
+       PRIMARY TYPOGRAPHY DESIGN SYSTEM (Redesigned)
+       Primary Heading Font: Plus Jakarta Sans (400, 500, 600, 700)
+       Primary Body/UI Font: DM Sans (400, 500, 600, 700)
+       Technical / Badge Font: System Monospace
        ========================================================= */
-    --font-heading: var(--font-manrope), 'Manrope', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-    --font-body: var(--font-inter), 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-heading: var(--font-plus-jakarta-sans), 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-body: var(--font-dm-sans), 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
 
-    /* Fluid Typography Scale using CSS clamp() */
-    --font-size-hero: clamp(2.25rem, 5vw, 4.25rem);
-    /* 36px - 68px */
-    --font-size-page-title: clamp(2rem, 3.8vw, 3.25rem);
-    /* 32px - 52px */
-    --font-size-section: clamp(1.75rem, 2.8vw, 2.5rem);
-    /* 28px - 40px */
-    --font-size-h3: clamp(1.25rem, 1.8vw, 1.625rem);
-    /* 20px - 26px */
-    --font-size-card: clamp(1.15rem, 1.5vw, 1.375rem);
-    /* 18.5px - 22px */
+    /* Established Consistent Typography Hierarchy
+       - Hero heading: 48–56px desktop, 32–38px mobile
+       - Page heading: 40–48px desktop, 30–36px mobile
+       - Section headings: 32–38px desktop, 25–30px mobile
+       - Subsection headings: 22–26px
+       - Card headings: 19–22px
+       - Body paragraphs: 16–17px desktop, 15–16px mobile
+       - Navigation: 14–15px
+       - Buttons: 14–15px
+       - Metadata & eyebrows: 11–12px
+    */
+    --font-size-hero: clamp(2rem, 4.2vw, 3.5rem);
+    /* 32px - 56px */
+    --font-size-page-title: clamp(1.875rem, 3.5vw, 3rem);
+    /* 30px - 48px */
+    --font-size-section: clamp(1.5625rem, 2.5vw, 2.375rem);
+    /* 25px - 38px */
+    --font-size-h3: clamp(1.375rem, 1.8vw, 1.625rem);
+    /* 22px - 26px */
+    --font-size-card: clamp(1.1875rem, 1.4vw, 1.375rem);
+    /* 19px - 22px */
     --font-size-body: clamp(0.9375rem, 1.1vw, 1.0625rem);
     /* 15px - 17px */
     --font-size-nav: 0.9375rem;
     /* 15px */
     --font-size-button: 0.9375rem;
     /* 15px */
-    --font-size-caption: 0.8125rem;
-    /* 13px */
-    --font-size-small: 0.75rem;
+    --font-size-caption: 0.75rem;
     /* 12px */
+    --font-size-small: 0.6875rem;
+    /* 11px */
 
-    /* Typography Line Heights */
-    --line-height-tight: 1.15;
+    /* Typography Line Heights (Comfortable 1.5–1.7 for body text) */
+    --line-height-tight: 1.18;
     --line-height-snug: 1.25;
-    --line-height-heading: 1.3;
-    --line-height-body: 1.65;
+    --line-height-heading: 1.32;
+    --line-height-body: 1.62;
 
-    /* Letter Spacing */
-    --letter-spacing-tight: -0.025em;
-    --letter-spacing-subtle: -0.015em;
+    /* Letter Spacing (Refined, no excessive tracking) */
+    --letter-spacing-tight: -0.02em;
+    --letter-spacing-subtle: -0.01em;
     --letter-spacing-normal: 0em;
-    --letter-spacing-caps: 0.08em;
+    --letter-spacing-caps: 0.05em;
   }
 
   * {
@@ -129,7 +138,7 @@
     -moz-osx-font-smoothing: grayscale;
   }
 
-  /* Headings: Exclusively Styled with Manrope */
+  /* Headings: Exclusively Styled with Plus Jakarta Sans */
   h1,
   .h1,
   h2,
@@ -150,7 +159,7 @@
   h1,
   .h1 {
     font-size: var(--font-size-page-title);
-    font-weight: 800;
+    font-weight: 700;
     line-height: var(--line-height-tight);
     letter-spacing: var(--letter-spacing-tight);
   }
@@ -166,7 +175,7 @@
   h3,
   .h3 {
     font-size: var(--font-size-h3);
-    font-weight: 700;
+    font-weight: 600;
     line-height: var(--line-height-heading);
     letter-spacing: var(--letter-spacing-subtle);
   }
@@ -178,13 +187,20 @@
     line-height: var(--line-height-heading);
   }
 
-  /* Paragraphs: Inter with comfortable line reading */
+  /* Paragraphs: DM Sans with comfortable line reading */
   p {
     font-family: var(--font-body);
     color: var(--color-text-body);
     line-height: var(--line-height-body);
     max-width: 72ch;
-    /* Ergonomic 55–75 character reading width */
+    /* Ergonomic 60–75 character reading width */
+  }
+
+  .text-center p,
+  p.text-center {
+    margin-left: auto;
+    margin-right: auto;
+    text-align: center;
   }
 
   a {
@@ -238,6 +254,31 @@
   padding-top: clamp(24px, 3vh, 36px);
   padding-bottom: clamp(24px, 3vh, 36px);
   position: relative;
+}
+
+/* =========================================================
+   FULL SINGLE-SCREEN HERO VIEWPORT (Desktop, Tablet, Mobile)
+   Fits hero section completely into the single screen view
+   above the fold across all viewports.
+   ========================================================= */
+.section-hero-fullscreen {
+  min-height: calc(100svh - 64px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  padding-top: clamp(24px, 4vh, 48px);
+  padding-bottom: clamp(24px, 4vh, 48px);
+}
+
+@media (min-width: 641px) {
+  .section-hero-fullscreen {
+    min-height: calc(100vh - 76px);
+    padding-top: clamp(32px, 5vh, 64px);
+    padding-bottom: clamp(32px, 5vh, 64px);
+  }
 }
 
 /* Screen Snap & Viewport Fitting */
@@ -296,14 +337,14 @@
   margin-bottom: clamp(16px, 2.5vw, 24px);
 }
 
-/* Eyebrow Label (Manrope 700, Uppercase tracking) */
+/* Eyebrow Label (Plus Jakarta Sans 600, Clean tracking) */
 .eyebrow-label {
   display: inline-block;
   font-family: var(--font-heading);
   font-size: 0.75rem;
   /* 12px */
-  font-weight: 700;
-  letter-spacing: 0.1em;
+  font-weight: 600;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
   color: var(--color-primary);
   margin-bottom: 12px;
@@ -360,7 +401,7 @@
 .brand-crest {
   width: 44px;
   height: 44px;
-  background: #0D261C;
+  background: #0A382A;
   border-radius: 8px;
   border: 1.5px solid var(--color-accent);
   display: flex;
@@ -536,7 +577,7 @@
 .nav-link {
   font-family: var(--font-body);
   font-size: 0.9375rem;
-  font-weight: 600;
+  font-weight: 500;
   color: var(--color-heading);
   /* Deep Navy #172B3A / Charcoal */
   transition: color 0.15s ease;
@@ -669,7 +710,7 @@
 }
 
 /* =========================================================
-   BUTTON DESIGN SYSTEM (Inter 600, Consistent Heights & Focus)
+   BUTTON DESIGN SYSTEM (DM Sans 600, Consistent Heights & Focus)
    - Primary: Forest Green bg, White text, Emerald Green hover
    - Secondary: Warm White or transparent bg, Forest Green border & text,
      Forest Green bg on hover
@@ -714,7 +755,7 @@
   padding: 12px 24px;
   border-radius: 6px;
   background-color: var(--color-bg-page);
-  /* Warm White #F8F8F2 */
+  /* Warm White #F7FAF8 */
   color: var(--color-primary);
   /* Forest Green #1F5138 */
   font-family: var(--font-body);
@@ -785,7 +826,7 @@
   margin-bottom: 16px;
 }
 
-/* Form Controls (Inter Typography) */
+/* Form Controls (DM Sans Typography) */
 .form-label {
   display: block;
   font-family: var(--font-body);
@@ -838,8 +879,8 @@
   font-family: var(--font-heading);
   font-size: 0.8125rem;
   /* 13px */
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-weight: 600;
+  letter-spacing: 0.05em;
   text-transform: uppercase;
   color: var(--color-accent);
   margin-bottom: 20px;
@@ -857,7 +898,7 @@
 
 .footer-nav-anchor {
   font-family: var(--font-body);
-  color: #B4C4CE;
+  color: #8C9EA8;
   font-size: 0.875rem;
   /* 14px */
   transition: color 0.15s ease, transform 0.15s ease;
@@ -876,7 +917,7 @@
   display: flex;
   align-items: flex-start;
   gap: 12px;
-  color: #B4C4CE;
+  color: #8C9EA8;
   text-decoration: none;
   padding: 4px 0;
   transition: color 0.15s ease;
@@ -886,7 +927,7 @@
   width: 32px;
   height: 32px;
   border-radius: 6px;
-  background-color: #1B374C;
+  background-color: #172B3A;
   color: #11A778;
   display: flex;
   align-items: center;
@@ -908,7 +949,7 @@
   justify-content: space-between;
   gap: 10px;
   padding: 10px 14px;
-  background-color: #1B374C;
+  background-color: #172B3A;
   border: 1px solid rgba(17, 167, 120, 0.4);
   border-radius: 6px;
   text-decoration: none;
@@ -923,7 +964,7 @@
 
 .footer-regulatory-box {
   padding: 24px 28px;
-  background-color: #1B374C;
+  background-color: #172B3A;
   /* Distinct, lighter navy container */
   border: 1px solid rgba(21, 149, 104, 0.3);
   /* Subtle Emerald Green accent border */
@@ -932,7 +973,7 @@
   font-family: var(--font-body);
   font-size: 0.8125rem;
   /* 13px */
-  color: #D1DEE5;
+  color: #CAD9D0;
   /* High contrast, comfortable reading */
   line-height: 1.68;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);

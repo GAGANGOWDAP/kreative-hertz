@@ -19,9 +19,9 @@ import {
 export function FinancialAwarenessPage() {
   return (
     <PageShell>
-      <section className="relative w-full section-institutional overflow-hidden bg-[#F7FAF8] border-b border-[#E2EBE5]">
+      <section className="section-hero-fullscreen bg-[#F7FAF8] border-b border-[#E2EBE5]">
         <HeroBackground />
-        <div className="relative z-10 container max-w-4xl">
+        <div className="relative z-10 container max-w-4xl mx-auto flex flex-col justify-center px-4 sm:px-6">
           <div className="flex items-center gap-2 text-xs text-[#4F615A] mb-3">
             <Link href="/products" className="hover:text-[#1F5138]">Products</Link>
             <span>/</span>
@@ -46,7 +46,7 @@ export function FinancialAwarenessPage() {
                 <p className="text-xs text-[#4F615A] leading-relaxed mb-4">{p.desc}</p>
                 <div className="border-t border-[#E2EBE5] pt-3">
                   <div className="text-[10px] font-bold text-[#172B3A] uppercase tracking-wider mb-2">Core Principles</div>
-                  <ul className="space-y-1.5 text-xs text-[#26332D]">
+                  <ul className="space-y-1.5 text-xs text-[#2B2A29]">
                     {p.corePrinciples.map((cp, i) => (
                       <li key={i} className="flex items-center gap-2">
                         <CheckCircle2 size={13} className="text-[#159568]" />

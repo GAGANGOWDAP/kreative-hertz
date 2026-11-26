@@ -1,271 +1,155 @@
 'use client'
 
-import React, { useState, useRef, useEffect } from 'react'
+import React from 'react'
 import Link from 'next/link'
 import {
-  ChevronLeft, ChevronRight, ShieldCheck, ArrowRight,
-  CheckCircle2, BookOpen
+  Compass,
+  BookOpen,
+  ShieldCheck,
+  Wallet,
+  Landmark,
+  TrendingUp,
+  Award,
+  ArrowRight
 } from 'lucide-react'
-import { personalFinanceAwareness } from '@/content'
 import { SectionBadge } from '@/components/shared/SectionBadge'
 
 export function SevenPillarsSection() {
-  const [activePillarTab, setActivePillarTab] = useState<'all' | number>('all')
-  const carouselRef = useRef<HTMLDivElement>(null)
-  const [canScrollLeft, setCanScrollLeft] = useState(false)
-  const [canScrollRight, setCanScrollRight] = useState(true)
-
-  const checkScroll = () => {
-    if (carouselRef.current) {
-      const { scrollLeft, scrollWidth, clientWidth } = carouselRef.current
-      setCanScrollLeft(scrollLeft > 10)
-      setCanScrollRight(scrollLeft < scrollWidth - clientWidth - 10)
-    }
-  }
-
-  const scrollCarousel = (direction: 'left' | 'right') => {
-    if (carouselRef.current) {
-      const clientWidth = carouselRef.current.clientWidth
-      carouselRef.current.scrollBy({
-        left: direction === 'left' ? -clientWidth * 0.8 : clientWidth * 0.8,
-        behavior: 'smooth'
-      })
-    }
-  }
-
-  const tiers = [
+  const pillars = [
     {
-      phase: 'PHASE I · BEHAVIORAL FOUNDATIONS & ETHICS',
-      pillars: personalFinanceAwareness.slice(0, 2),
-      startIdx: 0,
-      gridCols: 'lg:grid-cols-2'
+      number: '01',
+      title: 'Moral & Mindset',
+      category: 'Foundation',
+      icon: Compass,
+      desc: 'Ethical money psychology, delayed gratification, and aligning financial habits with long-term family principles.'
     },
     {
-      phase: 'PHASE II · STRUCTURAL DEFENSE & RISK TRANSFER',
-      pillars: personalFinanceAwareness.slice(2, 4),
-      startIdx: 2,
-      gridCols: 'lg:grid-cols-2'
+      number: '02',
+      title: 'Financial Literacy',
+      category: 'Foundation',
+      icon: BookOpen,
+      desc: 'Decoding fine print, identifying hidden loan interest drains, and avoiding speculative gambling traps.'
     },
     {
-      phase: 'PHASE III · CAPITAL COMPOUNDING & DEBT FREEDOM',
-      pillars: personalFinanceAwareness.slice(4, 7),
-      startIdx: 4,
-      gridCols: 'lg:grid-cols-3'
+      number: '03',
+      title: 'Risk & Protection',
+      category: 'Defense',
+      icon: ShieldCheck,
+      desc: 'Pure term life coverage and uncapped health insurance to ring-fence household balance sheets against shocks.'
+    },
+    {
+      number: '04',
+      title: 'Emergency Liquidity',
+      category: 'Defense',
+      icon: Wallet,
+      desc: 'Maintaining 6 months of living expenses in liquid, risk-free instruments before speculative investment.'
+    },
+    {
+      number: '05',
+      title: 'Debt Freedom',
+      category: 'Optimization',
+      icon: Landmark,
+      desc: 'Accelerating mortgage reduction, refinancing high-interest debt, and eliminating revolving credit cards.'
+    },
+    {
+      number: '06',
+      title: 'Disciplined Compounding',
+      category: 'Growth',
+      icon: TrendingUp,
+      desc: 'Automating low-cost mutual fund SIPs and NPS pension compounding aligned strictly with life goals.'
+    },
+    {
+      number: '07',
+      title: 'Legacy & Preservation',
+      category: 'Stewardship',
+      icon: Award,
+      desc: 'Intergenerational wealth transfer, verified real estate due diligence, and ethical family stewardship.'
     }
   ]
 
   return (
-    <section className="section-institutional bg-[#F7FAF8] border-b border-[#E2EBE5] scroll-mt-28" id="seven-pillars">
-      <div className="container">
-        {/* Section Title & Header Controls */}
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-4 sm:mb-6">
+    <section className="section-institutional py-16 sm:py-20 lg:py-24 bg-[#F7FAF8] border-b border-[#E2EBE5] scroll-mt-28" id="seven-pillars">
+      <div className="container max-w-6xl mx-auto px-4 sm:px-6">
+        {/* Section Header */}
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 sm:mb-12">
           <div className="max-w-2xl">
             <SectionBadge>Foundational Literacy</SectionBadge>
-            <h2 className="h2 mb-1.5 sm:mb-2">The 7 Pillars of Personal Finance</h2>
-            <p className="text-xs sm:text-sm text-[#2B2A29]/75">
-              Sustainable wealth accumulation follows a sequential architecture: mastering behavioral psychology, ring-fencing family vulnerabilities, and automating long-term capital compounding.
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#142C3E] font-heading tracking-tight mb-2 sm:mb-3">
+              The 7 Pillars of Personal Finance
+            </h2>
+            <p className="text-sm sm:text-base text-[#4F615A] leading-relaxed">
+              Sustainable wealth accumulation follows a sequential architecture: mastering behavioral psychology, ring-fencing family vulnerabilities, and automating disciplined capital compounding.
             </p>
           </div>
 
-          {/* Carousel arrows for mobile/tablet */}
-          <div className="flex items-center gap-2 lg:hidden self-end">
-            <button
-              type="button"
-              onClick={() => scrollCarousel('left')}
-              disabled={!canScrollLeft}
-              aria-label="Previous pillar"
-              className="w-8 h-8 rounded-full border border-[#CAD9D0] bg-white text-[#142C3E] flex items-center justify-center disabled:opacity-30 disabled:pointer-events-none transition-colors shadow-xs"
-            >
-              <ChevronLeft size={16} />
-            </button>
-            <button
-              type="button"
-              onClick={() => scrollCarousel('right')}
-              disabled={!canScrollRight}
-              aria-label="Next pillar"
-              className="w-8 h-8 rounded-full border border-[#CAD9D0] bg-white text-[#142C3E] flex items-center justify-center disabled:opacity-30 disabled:pointer-events-none transition-colors shadow-xs"
-            >
-              <ChevronRight size={16} />
-            </button>
-          </div>
-        </div>
-
-        {/* MOBILE & TABLET: Smooth Touch-Snap Carousel (lg:hidden) */}
-        <div className="block lg:hidden">
-          <div
-            ref={carouselRef}
-            onScroll={checkScroll}
-            className="flex overflow-x-auto snap-x snap-mandatory gap-4 pb-2 scrollbar-none -mx-4 px-4 sm:-mx-6 sm:px-6"
+          <Link
+            href="/life-strategist"
+            className="hidden md:inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#0A5A42] hover:text-[#11A778] transition-colors group shrink-0"
           >
-            {personalFinanceAwareness.map((p, i) => (
-              <div
-                key={i}
-                className="w-[82vw] sm:w-[320px] shrink-0 snap-center bg-white rounded-2xl border border-[#E2EBE5] p-5 flex flex-col justify-between shadow-[0_2px_12px_rgba(20,44,62,0.05)]"
-              >
-                <div>
-                  <div className="flex items-center justify-between mb-2">
-                    <span className="text-[10.5px] font-mono font-bold text-[#0A5A42] bg-[#E8F3ED] px-2.5 py-0.5 rounded-full border border-[#0A5A42]/10">
-                      PILLAR 0{i + 1}
-                    </span>
-                    <span className="text-[10px] font-bold text-[#142C3E]/50 tracking-wider uppercase">
-                      {i < 2 ? 'Foundation' : i < 4 ? 'Defense' : 'Growth'}
-                    </span>
-                  </div>
-
-                  <h3 className="text-base font-bold text-[#142C3E] mb-1 font-heading">
-                    {p.pillar}
-                  </h3>
-                  <div className="text-[11.5px] font-semibold text-[#11A778] mb-2.5">
-                    {p.tagline}
-                  </div>
-                  <p className="text-xs text-[#2B2A29]/75 leading-relaxed mb-3.5">
-                    {p.desc}
-                  </p>
-
-                  {/* Core Principles */}
-                  <div className="space-y-1.5 pt-3 border-t border-[#E2EBE5]">
-                    <span className="text-[10px] font-bold text-[#142C3E] uppercase tracking-wider block mb-1">
-                      Key Principles:
-                    </span>
-                    {p.corePrinciples?.slice(0, 2).map((cp, idx) => (
-                      <div key={idx} className="flex items-start gap-2 text-[11px] text-[#2B2A29]/80">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#11A778] shrink-0 mt-1" />
-                        <span className="line-clamp-2">{cp}</span>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-              </div>
-            ))}
-          </div>
-
-          <div className="text-center text-xs text-[#2B2A29]/60 mt-2">
-            Swipe to view all 7 sequential pillars
-          </div>
+            <span>Explore Complete Curriculum</span>
+            <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform duration-200" />
+          </Link>
         </div>
 
-        {/* DESKTOP: Stage Selector & Balanced Sequential Architectural Tiers (hidden lg:block) */}
-        <div className="hidden lg:block">
-          {/* Stage Filter Navigation Tabs */}
-          <div className="flex items-center gap-2 mb-4 border-b border-[#E2EBE5] pb-3" role="tablist">
-            <button
-              type="button"
-              onClick={() => setActivePillarTab('all')}
-              className={`px-3 py-1.5 text-xs font-bold rounded-lg border transition-all ${
-                activePillarTab === 'all'
-                  ? 'bg-[#0A5A42] text-[#F7FAF8] border-[#0A5A42] shadow-xs'
-                  : 'bg-white text-[#2B2A29]/70 border-[#CAD9D0] hover:border-[#0A5A42] hover:text-[#0A5A42]'
-              }`}
-            >
-              All 7 Pillars Sequence
-            </button>
-            {tiers.map((t, idx) => (
-              <button
-                key={idx}
-                type="button"
-                onClick={() => setActivePillarTab(idx)}
-                className={`px-3 py-1.5 text-xs font-bold rounded-lg border transition-all ${
-                  activePillarTab === idx
-                    ? 'bg-[#0A5A42] text-[#F7FAF8] border-[#0A5A42] shadow-xs'
-                    : 'bg-white text-[#2B2A29]/70 border-[#CAD9D0] hover:border-[#0A5A42] hover:text-[#0A5A42]'
+        {/* Compact 7-Pillars Grid */}
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5 mb-8 sm:mb-10">
+          {pillars.map((p, idx) => {
+            const Icon = p.icon
+            const isLastOnDesktop = idx === 6
+            return (
+              <div
+                key={p.number}
+                className={`bg-white rounded-2xl border border-[#E2EBE5] hover:border-[#0A5A42]/35 p-5 flex flex-col justify-between shadow-[0_2px_8px_rgba(20,44,62,0.03)] hover:shadow-[0_12px_24px_rgba(20,44,62,0.07)] transition-all duration-300 group ${
+                  isLastOnDesktop ? 'sm:col-span-2 lg:col-span-2' : ''
                 }`}
               >
-                Stage 0{idx + 1} · {idx === 0 ? 'Behavioral Foundations' : idx === 1 ? 'Structural Defense' : 'Capital Compounding'}
-              </button>
-            ))}
-          </div>
-
-          <div className="space-y-4">
-            {(activePillarTab === 'all' ? tiers : [tiers[activePillarTab]]).map((tier, tierIdx) => {
-              const actualTierIdx = activePillarTab === 'all' ? tierIdx : activePillarTab
-              return (
-                <div key={tierIdx} className="space-y-2">
-                  {/* Phase Header Label */}
-                  <div className="flex items-center gap-2">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#11A778]" />
-                    <span className="text-[11px] font-bold tracking-wider text-[#0A5A42] uppercase font-mono">
-                      {tier.phase}
+                <div>
+                  <div className="flex items-center justify-between mb-3">
+                    <span className="text-[10px] font-mono font-bold text-[#0A5A42] bg-[#E8F3ED] px-2.5 py-0.5 rounded-full border border-[#0A5A42]/10">
+                      PILLAR {p.number}
                     </span>
-                    <div className="flex-1 h-[1px] bg-[#E2EBE5]" />
+                    <span className="text-[10px] font-bold text-[#8C9EA8] uppercase tracking-wider">
+                      {p.category}
+                    </span>
                   </div>
 
-                  {/* Tier Cards Grid */}
-                  <div className={`grid ${tier.gridCols} gap-3.5 xl:gap-4.5`}>
-                    {tier.pillars.map((p, pIdx) => {
-                      const absoluteIdx = tier.startIdx + pIdx
-                      return (
-                        <div
-                          key={p.pillar}
-                          className="bg-white rounded-2xl border border-[#E2EBE5] p-4 xl:p-5 shadow-[0_2px_12px_rgba(20,44,62,0.04)] hover:shadow-[0_12px_28px_rgba(20,44,62,0.09)] hover:border-[#0A5A42]/35 transition-all duration-300 flex flex-col justify-between group"
-                        >
-                          <div>
-                            {/* Top Indicator */}
-                            <div className="flex items-center justify-between mb-1.5">
-                              <span className="text-[10.5px] font-mono font-bold text-[#0A5A42] bg-[#E8F3ED] px-2 py-0.5 rounded-full border border-[#0A5A42]/10">
-                                PILLAR 0{absoluteIdx + 1}
-                              </span>
-                              <span className="text-[10px] font-bold text-[#142C3E]/45 tracking-wider uppercase">
-                                Architecture Stage {actualTierIdx + 1}
-                              </span>
-                            </div>
-
-                            {/* Title & Tagline */}
-                            <h3 className="text-base sm:text-lg font-bold text-[#142C3E] group-hover:text-[#0A5A42] transition-colors font-heading mb-0.5 leading-snug">
-                              {p.pillar}
-                            </h3>
-                            <div className="text-xs font-semibold text-[#11A778] mb-2">
-                              {p.tagline}
-                            </div>
-
-                            {/* Description */}
-                            <p className="text-xs text-[#2B2A29]/75 leading-relaxed mb-3">
-                              {p.desc}
-                            </p>
-
-                            {/* Core Principles Checklist */}
-                            <div className="space-y-1 pt-2.5 border-t border-[#E2EBE5]">
-                              <span className="text-[10px] font-bold text-[#142C3E] uppercase tracking-wider block mb-0.5">
-                                Core Principles:
-                              </span>
-                              {p.corePrinciples?.slice(0, 2).map((cp, idx) => (
-                                <div key={idx} className="flex items-start gap-1.5 text-[11px] text-[#2B2A29]/80">
-                                  <span className="w-1.5 h-1.5 rounded-full bg-[#11A778] shrink-0 mt-1" />
-                                  <span className="line-clamp-2">{cp}</span>
-                                </div>
-                              ))}
-                            </div>
-                          </div>
-                        </div>
-                      )
-                    })}
+                  <div className="flex items-center gap-3 mb-2">
+                    <div className="w-8 h-8 rounded-lg bg-[#E8F3ED] text-[#0A5A42] flex items-center justify-center shrink-0 group-hover:bg-[#0A5A42] group-hover:text-white transition-colors duration-200">
+                      <Icon size={16} />
+                    </div>
+                    <h3 className="text-base font-bold text-[#142C3E] font-heading group-hover:text-[#0A5A42] transition-colors">
+                      {p.title}
+                    </h3>
                   </div>
+
+                  <p className="text-xs text-[#4F615A] leading-relaxed">
+                    {p.desc}
+                  </p>
                 </div>
-              )
-            })}
-          </div>
+              </div>
+            )
+          })}
         </div>
 
         {/* Bottom Curriculum Callout */}
-        <div className="mt-6 pt-5 border-t border-[#E2EBE5] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2EBE5] flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm">
           <div>
-            <div className="text-xs font-bold text-[#142C3E]">
+            <h4 className="text-sm sm:text-base font-bold text-[#142C3E] font-heading mb-1">
               Master the 7 Pillars in Your Household or Campus
-            </div>
-            <p className="text-[11px] text-[#2B2A29]/70">
-              Explore our 30–40 hour student and family curriculum, or consult directly with a certified Life Strategist.
+            </h4>
+            <p className="text-xs text-[#4F615A]">
+              Explore our structured 30–40 hour personal financial literacy curriculum or consult directly with our Life Strategist.
             </p>
           </div>
           <Link
             href="/life-strategist"
-            className="btn-primary text-xs py-2.5 px-4 rounded-xl inline-flex items-center gap-2 group/btn self-start sm:self-auto shrink-0 shadow-xs"
+            className="inline-flex items-center justify-center gap-2 py-3 px-5 rounded-xl bg-[#0A5A42] hover:bg-[#11A778] text-white font-bold text-xs sm:text-sm transition-all duration-200 shadow-xs shrink-0 group/btn"
           >
             <span>Explore Life Strategist Curriculum</span>
-            <ArrowRight size={13} className="group-hover/btn:translate-x-1 transition-transform duration-200" />
+            <ArrowRight size={14} className="group-hover/btn:translate-x-1 transition-transform duration-200" />
           </Link>
         </div>
       </div>
     </section>
   )
 }
-
-/* Featured Knowledge Hub Guides (Editorial Publication Experience & Responsive Presentation) */

@@ -5,6 +5,15 @@ import { ArrowLeft, Home, Compass } from 'lucide-react'
 import { PageShell } from '@/components/layout/PageShell'
 import { getAssetPath } from '@/lib/assets'
 
+export const metadata = {
+  title: 'Page Not Found (404) | Kreative Hertz',
+  description: 'The requested page could not be found on Kreative Hertz.',
+  robots: {
+    index: false,
+    follow: false
+  }
+}
+
 function HeroBackground() {
   return (
     <div className="absolute inset-0 pointer-events-none select-none overflow-hidden z-0">

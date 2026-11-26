@@ -21,8 +21,8 @@ export function CommunityPage() {
   return (
     <PageShell>
       {/* 1. Hero & Dedicated Topic Directory */}
-      <section className="section-institutional bg-[#FFFFFF] border-b border-[#E2EBE5]">
-        <div className="container max-w-5xl">
+      <section className="section-hero-fullscreen bg-[#FFFFFF] border-b border-[#E2EBE5]">
+        <div className="container max-w-5xl mx-auto flex flex-col justify-center px-4 sm:px-6">
           <SectionBadge>Ecosystem & Collaboration</SectionBadge>
           <h1 className="h1 mb-3">Kreative Hertz Community</h1>
           <p className="text-sm text-[#4F615A] leading-relaxed max-w-3xl mb-6">

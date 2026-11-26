@@ -58,7 +58,7 @@ export function ServiceDetailPage({ service }: { service: ServiceItem }) {
                 <h3 className="text-xs font-bold text-[#1F5138] uppercase tracking-wider mb-3 font-heading">
                   Specification Highlights
                 </h3>
-                <ul className="space-y-2 text-xs text-[#26332D]">
+                <ul className="space-y-2 text-xs text-[#2B2A29]">
                   {service.highlights.map((h, i) => (
                     <li key={i} className="flex items-start gap-2">
                       <CheckCircle2 size={14} className="text-[#159568] flex-shrink-0 mt-0.5" />
@@ -146,7 +146,7 @@ export function ServiceDetailPage({ service }: { service: ServiceItem }) {
                   <div className="text-[11px] font-bold text-[#1F5138] uppercase tracking-wider mb-2 font-heading">
                     Core Specifications
                   </div>
-                  <ul className="space-y-1.5 text-xs text-[#26332D]">
+                  <ul className="space-y-1.5 text-xs text-[#2B2A29]">
                     {service.keyFeatures.map((kf, i) => (
                       <li key={i} className="flex items-center gap-1.5">
                         <span className="text-[#159568]">✓</span>
@@ -166,7 +166,7 @@ export function ServiceDetailPage({ service }: { service: ServiceItem }) {
                   Discuss this solution directly with Karthik R with zero commercial pressure.
                 </p>
                 <a
-                  href={`https://wa.me/919482897253?text=Hello%20Karthik%20R,%20I%20would%20like%20to%20discuss%20${encodeURIComponent(service.title)}.`}
+                  href={`https://wa.me/${companyDetails.phone.replace(/[^0-9]/g, '')}?text=Hello%20Karthik%20R,%20I%20would%20like%20to%20discuss%20${encodeURIComponent(service.title)}.`}
                   target="_blank"
                   rel="noopener noreferrer"
                   className="btn-primary w-full justify-center text-xs py-2.5 mb-2.5 group"

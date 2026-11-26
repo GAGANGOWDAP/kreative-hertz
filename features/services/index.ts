@@ -1,4 +1,6 @@
 export { ServicesExplorer } from './components/ServicesExplorer'
+export { FinancialSolutionCard } from './components/FinancialSolutionCard'
+export type { FinancialSolutionCardProps, SolutionItem } from './components/FinancialSolutionCard'
 export { ServicesOverviewPage } from './pages/ServicesOverviewPage'
 export { ServiceCategoryPage } from './pages/ServiceCategoryPage'
 export { ProductsLandingPage } from './pages/ProductsLandingPage'

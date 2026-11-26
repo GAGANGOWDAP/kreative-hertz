@@ -23,9 +23,9 @@ import { RealEstateSection } from '@/features/wealth-architect/components/RealEs
 export function WealthArchitectPage() {
   return (
     <PageShell>
-      <section className="relative w-full section-institutional overflow-hidden bg-[#F7FAF8] border-b border-[#E2EBE5]">
+      <section className="section-hero-fullscreen bg-[#F7FAF8] border-b border-[#E2EBE5]">
         <HeroBackground />
-        <div className="relative z-10 container max-w-4xl">
+        <div className="relative z-10 container max-w-4xl mx-auto flex flex-col justify-center px-4 sm:px-6">
           <SectionBadge>Technical Advisory</SectionBadge>
           <h1 className="h1 mb-3 text-[#172B3A] font-heading">WEALTH ARCHITECT</h1>
           <p className="text-xs font-mono font-bold text-[#1F5138] uppercase tracking-wider mb-3">
@@ -55,12 +55,12 @@ export function WealthArchitectPage() {
       <RealEstateSection />
 
       <section className="section-institutional bg-[#FFFFFF] border-t border-[#E2EBE5]">
-        <div className="container max-w-3xl text-center">
-          <h2 className="h2 mb-3">Coordinate a Portfolio Review</h2>
-          <p className="text-xs text-[#4F615A] mb-6">
+        <div className="container max-w-3xl text-center flex flex-col items-center">
+          <h2 className="h2 mb-3 text-center">Coordinate a Portfolio Review</h2>
+          <p className="text-xs text-[#4F615A] mb-6 max-w-xl mx-auto text-center">
             Schedule a confidential discussion with Karthik R to audit your protection covers and loan rates.
           </p>
-          <Link href="/book-session" className="btn-primary text-xs py-3 px-6">
+          <Link href="/book-session" className="btn-primary text-xs py-3 px-6 mx-auto">
             <span>Schedule Consultation</span>
             <ArrowRight size={14} />
           </Link>

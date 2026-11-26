@@ -1,4 +1,6 @@
 export { HeroSection } from './sections/HeroSection'
+export { TrustIndicatorsSection } from './sections/TrustIndicatorsSection'
+export { FinancialSolutionsGrid } from './sections/FinancialSolutionsGrid'
 export { VisitorRequirementSelector } from './sections/VisitorRequirementSelector'
 export { TwoDisciplinesOverview } from './sections/TwoDisciplinesOverview'
 export { HowWeWorkSection } from './sections/HowWeWorkSection'

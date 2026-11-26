@@ -84,9 +84,9 @@ export function MobileDrawer({ isOpen, onClose, isScrolled = false }: MobileDraw
                 key={item.href}
                 href={item.href}
                 onClick={onClose}
-                className={`flex items-center justify-between py-3 px-3.5 rounded-xl text-sm font-semibold transition-colors ${
+                className={`flex items-center justify-between py-3 px-3.5 rounded-xl text-sm font-medium transition-colors ${
                   active
-                    ? 'bg-[#E8F3ED] text-[#0A5A42] font-bold shadow-xs'
+                    ? 'bg-[#E8F3ED] text-[#0A5A42] font-semibold shadow-xs'
                     : 'text-[#142C3E] hover:bg-[#E8F3ED]/60 hover:text-[#0A5A42]'
                 }`}
               >

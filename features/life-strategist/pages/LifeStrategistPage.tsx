@@ -23,9 +23,9 @@ export function LifeStrategistPage() {
   return (
     <PageShell>
       {/* 1. Hero & Dedicated Topic Directory */}
-      <section className="relative w-full section-institutional overflow-hidden bg-[#F7FAF8] border-b border-[#E2EBE5]">
+      <section className="section-hero-fullscreen bg-[#F7FAF8] border-b border-[#E2EBE5]">
         <HeroBackground />
-        <div className="relative z-10 container max-w-5xl">
+        <div className="relative z-10 container max-w-5xl mx-auto flex flex-col justify-center px-4 sm:px-6">
           <SectionBadge>Financial Education & Habits</SectionBadge>
           <h1 className="h1 mb-3 text-[#172B3A] font-heading">LIFE STRATEGIST</h1>
           <p className="text-xs font-mono font-bold text-[#1F5138] uppercase tracking-wider mb-3">

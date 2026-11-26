@@ -59,7 +59,7 @@ export function RealEstateSection() {
               <p className="text-xs text-[#4F615A] leading-relaxed mb-4">
                 Assistance for individuals and families purchasing apartments or independent villas. We review builder delivery history, title documentation, and integrate competitive home loans.
               </p>
-              <ul className="space-y-2 text-xs text-[#26332D] mb-5">
+              <ul className="space-y-2 text-xs text-[#2B2A29] mb-5">
                 <li className="flex items-center gap-2">
                   <CheckCircle2 size={14} className="text-[#159568] shrink-0" />
                   <span>RERA compliance and builder credibility audit</span>
@@ -91,7 +91,7 @@ export function RealEstateSection() {
               <p className="text-xs text-[#4F615A] leading-relaxed mb-4">
                 Analysis of high-growth infrastructure corridors, approved plotted layouts, and pre-leased commercial assets with clear legal titles.
               </p>
-              <ul className="space-y-2 text-xs text-[#26332D] mb-5">
+              <ul className="space-y-2 text-xs text-[#2B2A29] mb-5">
                 <li className="flex items-center gap-2">
                   <CheckCircle2 size={14} className="text-[#159568] shrink-0" />
                   <span>Layout approvals verification (BMRDA / DTCP / equivalent)</span>

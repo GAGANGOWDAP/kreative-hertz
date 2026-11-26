@@ -114,7 +114,7 @@ export function BookSessionSection({ defaultCategory = 'Financial Gap Analysis' 
     const whatsappText = encodeURIComponent(
       `Hello Karthik (Kreative Hertz),\n\nI have submitted an advisory consultation inquiry:\n- Name: ${form.name}\n- Focus: ${form.sessionType}\n- Location: ${form.city}\n- Preferred Slot: ${form.preferredTime}\n\nKindly confirm available schedule.`
     )
-    const directWhatsappUrl = `https://wa.me/919482897253?text=${whatsappText}`
+    const directWhatsappUrl = `https://wa.me/${companyDetails.phone.replace(/[^0-9]/g, '')}?text=${whatsappText}`
 
     return (
       <div className="institutional-card p-8 border-[#159568] text-center bg-white">
@@ -130,7 +130,7 @@ export function BookSessionSection({ defaultCategory = 'Financial Gap Analysis' 
           <div className="font-bold text-[#1F5138] flex items-center gap-1.5 uppercase tracking-wider text-[11px]">
             <span>Inquiry Summary</span>
           </div>
-          <div className="text-[12px] text-[#26332D]">
+          <div className="text-[12px] text-[#2B2A29]">
             <div><strong>Client:</strong> {form.name} ({form.phone})</div>
             <div><strong>Focus Area:</strong> {form.sessionType}</div>
             <div><strong>Slot:</strong> {form.city} • {form.preferredTime}</div>
