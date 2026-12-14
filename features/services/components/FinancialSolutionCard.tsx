@@ -2,6 +2,7 @@ import React from 'react'
 import Link from 'next/link'
 import Image from 'next/image'
 import { CheckCircle2, ArrowRight } from 'lucide-react'
+import { getAssetPath } from '@/lib/assets'
 
 export interface SolutionItem {
   id?: string
@@ -41,7 +42,7 @@ export function FinancialSolutionCard({
       {/* 1. Custom Generated Category Image at Top (Sleek Banner) */}
       <div className="relative w-full h-36 sm:h-44 overflow-hidden bg-[#142C3E]/5">
         <Image
-          src={imageSrc}
+          src={getAssetPath(imageSrc)}
           alt={imageAlt}
           fill
           sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 560px"
