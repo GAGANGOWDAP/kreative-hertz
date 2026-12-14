@@ -58,10 +58,10 @@ export const metadata: Metadata = {
     siteName: 'Kreative Hertz',
     images: [
       {
-        url: `${siteUrl}/logo-full.png`,
-        width: 1024,
-        height: 1024,
-        alt: 'Kreative Hertz - Complexity 2 Simplicity'
+        url: `${siteUrl}/og-image.png`,
+        width: 1200,
+        height: 630,
+        alt: 'Kreative Hertz - Wealth Architect & Life Strategist'
       }
     ],
     locale: 'en_IN',
@@ -71,7 +71,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Kreative Hertz | Wealth Architect & Life Strategist',
     description: 'Transforming financial complexity into actionable simplicity through ethical protection and disciplined wealth architecture.',
-    images: [`${siteUrl}/logo-full.png`]
+    images: [`${siteUrl}/og-image.png`]
   },
   robots: {
     index: true,

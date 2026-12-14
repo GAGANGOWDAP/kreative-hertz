@@ -108,7 +108,7 @@ export function LifeStrategistPage() {
             </p>
             <div className="flex flex-wrap gap-3">
               <Link
-                href="/knowledge-hub/sip-compounding-power-guide"
+                href="/knowledge-hub/sip-compounding-wealth-creation"
                 className="text-xs font-semibold text-[#1F5138] hover:underline flex items-center gap-1"
               >
                 <span>Read Mindset Case Study (SIP Compounding)</span>

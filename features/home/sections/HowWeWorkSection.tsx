@@ -82,11 +82,9 @@ export function HowWeWorkSection() {
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto mb-2.5 sm:mb-4 lg:mb-3 xl:mb-4">
           <div className="flex items-center justify-center gap-2.5 sm:gap-3 mb-1">
-            <span className="w-8 sm:w-12 h-[1.5px] bg-[#159568]" />
             <span className="text-[10px] sm:text-xs font-bold tracking-[0.2em] text-[#1F5138] uppercase font-mono">
               ADVISORY METHODOLOGY
             </span>
-            <span className="w-8 sm:w-12 h-[1.5px] bg-[#159568]" />
           </div>
           <h2 className="text-xl sm:text-3xl lg:text-[26px] xl:text-[30px] font-extrabold text-[#172B3A] font-heading tracking-tight leading-tight">
             How We Work – The 4-Step Client Journey
@@ -94,7 +92,6 @@ export function HowWeWorkSection() {
           <p className="text-xs sm:text-sm text-[#4F615A] max-w-xl mx-auto mt-0.5 leading-normal">
             A structured approach to understand, plan and support your financial journey.
           </p>
-          <div className="w-10 h-[2px] bg-[#159568] mx-auto mt-1 rounded-full" />
         </div>
 
         {/* =========================================================================

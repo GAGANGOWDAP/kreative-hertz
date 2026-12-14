@@ -20,9 +20,9 @@ const defaultImage = `${siteUrl}/logo-full.png`
 
 export const staticPageSeoMap: Record<string, SeoConfig> = {
   home: {
-    title: 'Financial Advisor in Bengaluru | Wealth Architect & Life Strategist | Kreative Hertz',
+    title: 'Financial Advisor in Bengaluru | Financial Advisor Bangalore | Kreative Hertz',
     description:
-      'Kreative Hertz is a fiduciary financial advisory in Bengaluru founded by Karthik R. Converting complexity into simplicity across insurance audits, mutual fund SIPs, debt optimization, and financial education.',
+      'Kreative Hertz is a fiduciary financial advisor in Bengaluru (Bangalore) founded by Karthik R. Financial planning services in Bengaluru and financial advisory services in India across insurance audits, mutual fund SIPs, and debt optimization.',
     keywords: [
       'Financial Advisor in Bengaluru',
       'Wealth Architect Bengaluru',
@@ -37,9 +37,9 @@ export const staticPageSeoMap: Record<string, SeoConfig> = {
     ogType: 'website'
   },
   about: {
-    title: 'About Kreative Hertz | Fiduciary Financial Advisory in Bengaluru',
+    title: 'About Kreative Hertz | Financial Advisory Firm in Bengaluru',
     description:
-      'Learn about Kreative Hertz, established in June 2022 by Karthik R in Bengaluru. Dedicated to objective wealth architecture, ethical protection, and personal financial literacy.',
+      'Learn about Kreative Hertz, a financial advisory firm in Bengaluru established in June 2022 by Karthik R. Dedicated to objective wealth architecture, ethical protection, and financial advisory services in India.',
     keywords: [
       'About Kreative Hertz',
       'Karthik R Financial Advisor',
@@ -121,9 +121,9 @@ export const staticPageSeoMap: Record<string, SeoConfig> = {
     ogType: 'website'
   },
   'wealth-architect': {
-    title: 'Wealth Architect | Diagnostic Financial Audits & Portfolio Optimization',
+    title: 'Wealth Advisor & Wealth Manager Bangalore | Financial Planner Bangalore | Kreative Hertz',
     description:
-      'Structured wealth architecture by Karthik R. Interactive Financial Gap Analysis, Human Life Value modeling, and conflict-free policy evaluation in Bengaluru.',
+      'Wealth management in Bengaluru and investment advisor Bangalore services by Karthik R. Structured portfolio evaluation, 5 Structural Audit Pillars, and mutual fund SIP planning.',
     keywords: [
       'Wealth Architect Bengaluru',
       'Financial Gap Analysis Calculator',
@@ -135,9 +135,9 @@ export const staticPageSeoMap: Record<string, SeoConfig> = {
     ogType: 'website'
   },
   'life-strategist': {
-    title: 'Life Strategist | 7 Pillars of Personal Financial Literacy | Kreative Hertz',
+    title: 'Personal Financial Advisor Bangalore | Personal Financial Planning | Kreative Hertz',
     description:
-      'Demystifying money psychology, ethical financial habits, and debt discipline through our 7 literacy pillars and 30–40 hour campus curriculum in Bengaluru.',
+      'Personal financial advisor Bangalore and financial consultant in Bangalore for families and students. Demystifying money psychology, ethical financial habits, and debt discipline.',
     keywords: [
       'Life Strategist Bengaluru',
       '7 Pillars of Personal Finance',
@@ -163,9 +163,9 @@ export const staticPageSeoMap: Record<string, SeoConfig> = {
     ogType: 'website'
   },
   'book-session': {
-    title: 'Schedule a Fiduciary Consultation | Kreative Hertz Bengaluru',
+    title: 'Financial Planning Consultation | Financial Advisor Consultation in Bengaluru | Kreative Hertz',
     description:
-      'Book a confidential financial discovery conversation with Karthik R. Zero sales pressure, no upfront diagnostic fees, and 100% fiduciary clarity.',
+      'Book a confidential financial planning consultation with wealth management consultant Karthik R in Bengaluru. Zero sales pressure, no upfront diagnostic fees, and 100% fiduciary clarity.',
     keywords: [
       'Book Financial Consultation Bengaluru',
       'Financial Advisory Appointment',
@@ -176,9 +176,9 @@ export const staticPageSeoMap: Record<string, SeoConfig> = {
     ogType: 'website'
   },
   contact: {
-    title: 'Contact Kreative Hertz | Bengaluru Office & WhatsApp Wealth Desk',
+    title: 'Financial Advisor Consultation in Bengaluru | Financial Consultant in Bangalore | Kreative Hertz',
     description:
-      'Get in touch with Karthik R at Kreative Hertz in Bengaluru. Telephone: +91 98765 43210, Email: fulfil@kreativehertz.in, or message our direct WhatsApp desk.',
+      'Schedule a financial advisor consultation in Bengaluru with Karthik R at Kreative Hertz. Telephone: +91 94828 97253, Email: fulfil@kreativehertz.in, or message our direct WhatsApp desk.',
     keywords: [
       'Contact Kreative Hertz',
       'Financial Advisor Phone Bengaluru',

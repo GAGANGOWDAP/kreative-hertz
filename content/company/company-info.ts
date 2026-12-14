@@ -39,16 +39,16 @@ export const companyDetails: CompanyDetails = {
   title: 'Wealth Architect | Life Strategist',
   established: 'June 2022',
   location: 'Bengaluru, Karnataka, India',
-  phone: '+919876543210',
-  displayPhone: '+91 98765 43210',
-  phoneFormatted: '+91 98765 43210',
+  phone: '+919482897253',
+  displayPhone: '+91 94828 97253',
+  phoneFormatted: '+91 94828 97253',
   email: 'fulfil@kreativehertz.in',
   address: {
     city: 'Bengaluru',
     state: 'Karnataka',
     country: 'India'
   },
-  whatsappUrl: 'https://wa.me/919876543210?text=Hello%20Karthik,%20I%20would%20like%20to%20schedule%20a%20consultation%20with%20Kreative%20Hertz.',
+  whatsappUrl: 'https://wa.me/919482897253?text=Hello%20Karthik,%20I%20would%20like%20to%20schedule%20a%20consultation%20with%20Kreative%20Hertz.',
   workingHours: 'Monday – Saturday: 9:30 AM – 7:00 PM IST',
   framework: ['Understand', 'Analyse', 'Strategise'],
   corePhilosophy: ['Mindset', 'Moral', 'Awareness']
