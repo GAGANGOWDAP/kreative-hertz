@@ -60,7 +60,7 @@ export function HeroSection() {
             </Link>
             <Link
               href="#financial-solutions"
-              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#F7FAF8]/10 hover:bg-[#F7FAF8]/20 text-[#F7FAF8] font-semibold text-xs sm:text-sm border border-[#F7FAF8]/35 hover:border-[#11A778] backdrop-blur-xs transition-all"
+              className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-xl bg-[#0A382A]/85 hover:bg-[#0A382A] text-[#F7FAF8] font-semibold text-xs sm:text-sm border border-[#F7FAF8]/50 hover:border-[#11A778] transition-all"
             >
               <span>Explore Financial Solutions</span>
             </Link>

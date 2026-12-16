@@ -111,7 +111,7 @@ export function FloatingContactWidget() {
         onClick={() => setIsOpen(!isOpen)}
         aria-label={isOpen ? 'Close advisory desk' : 'Open direct advisory desk'}
         aria-expanded={isOpen}
-        className="relative flex items-center justify-center w-12 h-12 sm:w-auto sm:h-11 sm:px-4 rounded-full bg-[#0A5A42] hover:bg-[#11A778] text-white shadow-[0_6px_20px_rgba(10,90,66,0.35)] transition-all hover:scale-105 active:scale-95 focus:outline-hidden focus:ring-2 focus:ring-[#0A5A42] focus:ring-offset-2 border border-white/20"
+        className="relative flex items-center justify-center w-10 h-10 sm:w-auto sm:h-11 sm:px-4 rounded-full bg-[#0A5A42] hover:bg-[#11A778] text-white shadow-[0_6px_20px_rgba(10,90,66,0.35)] transition-all hover:scale-105 active:scale-95 focus:outline-hidden focus:ring-2 focus:ring-[#0A5A42] focus:ring-offset-2 border border-white/20"
       >
         {isOpen ? (
           <X className="w-5 h-5 text-white" strokeWidth={2.2} />

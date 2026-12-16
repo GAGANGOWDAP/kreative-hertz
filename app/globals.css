@@ -539,7 +539,7 @@
 
   /* Scrolled Compact State for Mobile */
   .site-header.is-scrolled .nav-bar-inner {
-    height: 58px; /* ~9.4% reduction from 64px */
+    height: 68px;
     padding-left: 12px;
     padding-right: 12px;
   }

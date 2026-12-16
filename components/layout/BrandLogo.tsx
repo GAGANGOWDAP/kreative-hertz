@@ -22,7 +22,7 @@ export function BrandLogo({ onClick }: BrandLogoProps) {
         alt="Kreative Hertz - Complexity 2 Simplicity"
         width={939}
         height={228}
-        className="h-11 sm:h-14 md:h-16 w-auto object-contain object-left"
+        className="h-14 md:h-16 w-auto object-contain object-left"
       />
     </Link>
   )

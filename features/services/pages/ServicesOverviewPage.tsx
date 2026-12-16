@@ -71,7 +71,7 @@ export function ServicesOverviewPage() {
   return (
     <PageShell>
       {/* 1. Hero */}
-      <section className="section-hero-fullscreen bg-[#0A382A] border-b border-[#0A5A42]/30">
+      <section className="relative overflow-hidden py-14 sm:py-20 bg-[#0A382A] border-b border-[#0A5A42]/30">
         <HeroBackground
           imageSrc="/images/hero-services.jpg"
           alt="Comprehensive Financial Advisory Services & Wealth Architecture"
