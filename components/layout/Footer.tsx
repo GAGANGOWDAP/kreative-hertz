@@ -45,26 +45,16 @@ export function Footer() {
           <div className="lg:col-span-4 flex flex-col items-start">
             <Link
               href="/"
-              className="inline-flex items-center gap-3 group mb-4"
+              className="inline-flex items-center group mb-4"
               aria-label="Kreative Hertz Home"
             >
-              <div className="w-11 h-11 rounded-lg bg-[#F7FAF8] border border-[#0A5A42]/20 flex items-center justify-center overflow-hidden shadow-xs group-hover:border-[#0A5A42] transition-colors shrink-0">
-                <Image
-                  src={getAssetPath('/logo-icon.png')}
-                  alt="Kreative Hertz Crest"
-                  width={40}
-                  height={40}
-                  className="w-full h-full object-cover scale-125"
-                />
-              </div>
-              <div className="flex flex-col">
-                <span className="font-bold tracking-wide text-[#1A1D1B] text-[15px] leading-tight font-heading">
-                  {companyDetails.name.toUpperCase()}
-                </span>
-                <span className="text-[9px] font-semibold tracking-wider text-[#0A5A42] uppercase font-heading mt-0.5">
-                  {companyDetails.tagline.toUpperCase()}
-                </span>
-              </div>
+              <Image
+                src={getAssetPath('/kreative-hertz-logo.png')}
+                alt="Kreative Hertz - Complexity 2 Simplicity"
+                width={1200}
+                height={320}
+                className="h-14 sm:h-16 w-auto object-contain object-left"
+              />
             </Link>
 
             <p className="text-xs text-[#4F615A] leading-relaxed mb-4 max-w-sm">
