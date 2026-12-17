@@ -19,7 +19,7 @@ import {
 export function DisclaimerPage() {
   return (
     <PageShell>
-      <section className="section-institutional bg-[#FFFFFF] border-b border-[#E2EBE5]">
+      <section className="section-institutional bg-[#FFFFFF] border-b border-[#DCE5E0]">
         <div className="container max-w-3xl">
           <SectionBadge>Regulatory Disclosures</SectionBadge>
           <h1 className="h1 mb-2">Regulatory Disclaimer</h1>
@@ -29,23 +29,23 @@ export function DisclaimerPage() {
         </div>
       </section>
 
-      <section className="section-institutional bg-[#F7FAF8]">
-        <div className="container max-w-3xl prose text-xs text-[#2B2A29] leading-relaxed space-y-4">
-          <div className="p-3 rounded border border-[#CAD9D0] bg-[#FFFFFF] text-xs font-semibold text-[#1F5138]">
+      <section className="section-institutional bg-[#F6F8F6]">
+        <div className="container max-w-3xl prose text-xs text-[#17211E] leading-relaxed space-y-4">
+          <div className="p-3 rounded border border-[#DCE5E0] bg-[#FFFFFF] text-xs font-semibold text-[#073B32]">
             Compliance Notice: Kreative Hertz operates strictly on an educational and client-first basis.
           </div>
 
-          <h2 className="text-sm font-bold text-[#172B3A]">1. Mutual Funds</h2>
+          <h2 className="text-sm font-bold text-[#17211E]">1. Mutual Funds</h2>
           <p>
             Mutual fund investments are subject to market risks. Please read all scheme-related documents carefully before investing. Past performance is not indicative of future results. Kreative Hertz does not guarantee investment returns or capital safety.
           </p>
 
-          <h2 className="text-sm font-bold text-[#172B3A]">2. Insurance Solicitations</h2>
+          <h2 className="text-sm font-bold text-[#17211E]">2. Insurance Solicitations</h2>
           <p>
             Insurance is a subject matter of solicitation. Policy underwriting, terms, exclusions, and claims settlements are governed solely by the respective insurance company in accordance with IRDAI regulations.
           </p>
 
-          <h2 className="text-sm font-bold text-[#172B3A]">3. Loan Sanctions</h2>
+          <h2 className="text-sm font-bold text-[#17211E]">3. Loan Sanctions</h2>
           <p>
             Loan eligibility, interest rates, processing markups, and approvals are determined by institutional banks and NBFCs based on credit scores (CIBIL), debt service ratios, and legal verification of property documents.
           </p>

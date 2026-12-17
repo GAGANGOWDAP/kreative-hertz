@@ -57,26 +57,26 @@ export function ServiceCategoryPage({ categorySlug }: { categorySlug: string }) 
 
   return (
     <PageShell>
-      <section className="section-hero-fullscreen bg-[#F7FAF8] border-b border-[#E2EBE5]">
+      <section className="section-hero-fullscreen bg-[#F6F8F6] border-b border-[#DCE5E0]">
         <HeroBackground />
         <div className="relative z-10 container max-w-4xl mx-auto flex flex-col justify-center px-4 sm:px-6">
           <div className="flex items-center gap-2 text-xs text-[#4F615A] mb-3">
-            <Link href="/" className="hover:text-[#1F5138]">Home</Link>
+            <Link href="/" className="hover:text-[#073B32]">Home</Link>
             <span>/</span>
-            <Link href="/services" className="hover:text-[#1F5138]">Services</Link>
+            <Link href="/services" className="hover:text-[#073B32]">Services</Link>
             <span>/</span>
-            <span className="text-[#172B3A] font-semibold">{info.title}</span>
+            <span className="text-[#17211E] font-semibold">{info.title}</span>
           </div>
           <SectionBadge>Specialized Category Hub</SectionBadge>
-          <h1 className="h1 mb-3 font-heading text-[#172B3A]">{info.title}</h1>
+          <h1 className="h1 mb-3 font-heading text-[#17211E]">{info.title}</h1>
           <p className="text-sm text-[#4F615A] leading-relaxed max-w-2xl mb-6">
             {info.desc}
           </p>
           <div className="flex items-center gap-3">
-            <Link href="/services" className="text-xs font-bold text-[#1F5138] hover:underline flex items-center gap-1">
+            <Link href="/services" className="text-xs font-bold text-[#073B32] hover:underline flex items-center gap-1">
               <span>← Back to All 15 Services</span>
             </Link>
-            <span className="text-[#CAD9D0]">|</span>
+            <span className="text-[#DCE5E0]">|</span>
             <Link href="/book-session" className="btn-primary text-xs py-2 px-4">
               <span>Book Category Consultation</span>
             </Link>
@@ -84,7 +84,7 @@ export function ServiceCategoryPage({ categorySlug }: { categorySlug: string }) 
         </div>
       </section>
 
-      <section className="section-institutional bg-[#F7FAF8]">
+      <section className="section-institutional bg-[#F6F8F6]">
         <div className="container">
           <div className="section-title-wrap max-w-3xl mb-8">
             <h2 className="h2 mb-2 font-heading">Solutions in this Category ({categoryServices.length})</h2>
@@ -98,28 +98,28 @@ export function ServiceCategoryPage({ categorySlug }: { categorySlug: string }) 
               <Link
                 key={svc.slug}
                 href={`/services/${svc.slug}`}
-                className="institutional-card p-6 flex flex-col justify-between hover:border-[#1F5138] hover:shadow-md transition-all group"
+                className="institutional-card p-6 flex flex-col justify-between hover:border-[#073B32] hover:shadow-md transition-all group"
               >
                 <div>
-                  <div className="w-10 h-10 rounded bg-[#EAF3EC] text-[#1F5138] flex items-center justify-center mb-4 group-hover:bg-[#1F5138] group-hover:text-white transition-colors">
+                  <div className="w-10 h-10 rounded bg-[#E7F2ED] text-[#073B32] flex items-center justify-center mb-4 group-hover:bg-[#073B32] group-hover:text-white transition-colors">
                     <ServiceIcon name={svc.iconType} />
                   </div>
-                  <h3 className="text-lg font-bold text-[#172B3A] mb-2 font-heading group-hover:text-[#1F5138] transition-colors">
+                  <h3 className="text-lg font-bold text-[#17211E] mb-2 font-heading group-hover:text-[#073B32] transition-colors">
                     {svc.title}
                   </h3>
                   <p className="text-xs text-[#4F615A] leading-relaxed mb-4">
                     {svc.shortDesc}
                   </p>
-                  <ul className="space-y-1 text-xs text-[#2B2A29] mb-4">
+                  <ul className="space-y-1 text-xs text-[#17211E] mb-4">
                     {svc.highlights.slice(0, 2).map((h, i) => (
                       <li key={i} className="flex items-center gap-1.5">
-                        <span className="text-[#159568]">✓</span>
+                        <span className="text-[#0FA878]">✓</span>
                         <span className="truncate">{h}</span>
                       </li>
                     ))}
                   </ul>
                 </div>
-                <div className="pt-3 border-t border-[#E2EBE5] flex items-center justify-between text-xs font-bold text-[#1F5138]">
+                <div className="pt-3 border-t border-[#DCE5E0] flex items-center justify-between text-xs font-bold text-[#073B32]">
                   <span>Explore Detail Page</span>
                   <ArrowRight size={13} className="group-hover:translate-x-1 transition-transform" />
                 </div>

@@ -118,20 +118,20 @@ export function BookSessionSection({ defaultCategory = 'Financial Gap Analysis' 
     const directWhatsappUrl = `https://wa.me/${companyDetails.phone.replace(/[^0-9]/g, '')}?text=${whatsappText}`
 
     return (
-      <div className="institutional-card p-8 border-[#159568] text-center bg-white">
-        <div className="w-14 h-14 rounded-full bg-[#EAF3EC] border border-[#1F5138]/30 flex items-center justify-center mx-auto mb-4 text-[#1F5138]">
+      <div className="institutional-card p-8 border-[#0FA878] text-center bg-white">
+        <div className="w-14 h-14 rounded-full bg-[#E7F2ED] border border-[#073B32]/30 flex items-center justify-center mx-auto mb-4 text-[#073B32]">
           <CheckCircle2 size={32} />
         </div>
-        <h3 className="text-xl font-bold text-[#172B3A] mb-2 font-heading">Consultation Request Compiled</h3>
+        <h3 className="text-xl font-bold text-[#17211E] mb-2 font-heading">Consultation Request Compiled</h3>
         <p className="text-sm text-[#4F615A] max-w-md mx-auto mb-5">
           Thank you, <strong>{form.name}</strong>. Your consultation inquiry for <strong>{form.sessionType}</strong> is addressed directly to <strong>{companyDetails.email}</strong>.
         </p>
 
-        <div className="p-4 rounded-xl bg-[#EAF3EC] border border-[#CAD9D0] text-xs text-[#172B3A] max-w-md mx-auto mb-6 text-left space-y-1.5">
-          <div className="font-bold text-[#1F5138] flex items-center gap-1.5 uppercase tracking-wider text-[11px]">
+        <div className="p-4 rounded-xl bg-[#E7F2ED] border border-[#DCE5E0] text-xs text-[#17211E] max-w-md mx-auto mb-6 text-left space-y-1.5">
+          <div className="font-bold text-[#073B32] flex items-center gap-1.5 uppercase tracking-wider text-[11px]">
             <span>Inquiry Summary</span>
           </div>
-          <div className="text-[12px] text-[#2B2A29]">
+          <div className="text-[12px] text-[#17211E]">
             <div><strong>Client:</strong> {form.name} ({form.phone})</div>
             <div><strong>Focus Area:</strong> {form.sessionType}</div>
             <div><strong>Slot:</strong> {form.city} • {form.preferredTime}</div>
@@ -170,7 +170,7 @@ export function BookSessionSection({ defaultCategory = 'Financial Gap Analysis' 
               message: ''
             })
           }}
-          className="mt-6 text-xs text-[#4F615A] hover:text-[#1F5138] underline transition-colors block mx-auto"
+          className="mt-6 text-xs text-[#4F615A] hover:text-[#073B32] underline transition-colors block mx-auto"
         >
           Submit another inquiry or update details
         </button>
@@ -182,7 +182,7 @@ export function BookSessionSection({ defaultCategory = 'Financial Gap Analysis' 
     <div className="institutional-card p-4 sm:p-6 md:p-8">
       <form onSubmit={handleSubmit} noValidate>
         <div className="mb-3 sm:mb-5">
-          <h3 className="text-lg sm:text-xl font-bold text-[#172B3A] mb-0.5 sm:mb-1 font-heading">
+          <h3 className="text-lg sm:text-xl font-bold text-[#17211E] mb-0.5 sm:mb-1 font-heading">
             Request an Advisory Consultation
           </h3>
           <p className="text-[11.5px] sm:text-xs text-[#4F615A]">

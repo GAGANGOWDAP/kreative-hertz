@@ -102,7 +102,7 @@ export function ServicesExplorer({ initialCategory = 'All Services' }: { initial
       <div className="mb-3 sm:mb-4 space-y-2.5">
         {/* Search Input */}
         <div className="relative max-w-md">
-          <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[#0A5A42]">
+          <div className="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none text-[#073B32]">
             <Search size={14} />
           </div>
           <input
@@ -110,13 +110,13 @@ export function ServicesExplorer({ initialCategory = 'All Services' }: { initial
             value={searchQuery}
             onChange={(e) => setSearchQuery(e.target.value)}
             placeholder="Search by service, category or keyword..."
-            className="form-control-input pl-9 pr-8 text-xs py-2 w-full bg-white border-[#CAD9D0] focus:border-[#0A5A42] focus:ring-1 focus:ring-[#0A5A42]/20 rounded-xl transition-all"
+            className="form-control-input pl-9 pr-8 text-xs py-2 w-full bg-white border-[#DCE5E0] focus:border-[#073B32] focus:ring-1 focus:ring-[#073B32]/20 rounded-xl transition-all"
             aria-label="Search financial services"
           />
           {searchQuery && (
             <button
               onClick={() => setSearchQuery('')}
-              className="absolute inset-y-0 right-0 pr-3 flex items-center text-[#2B2A29]/50 hover:text-[#142C3E]"
+              className="absolute inset-y-0 right-0 pr-3 flex items-center text-[#17211E]/50 hover:text-[#17211E]"
               aria-label="Clear search"
             >
               <X size={14} />
@@ -125,7 +125,7 @@ export function ServicesExplorer({ initialCategory = 'All Services' }: { initial
         </div>
 
         {/* Category Selector Tabs & Counter */}
-        <div className="flex flex-wrap items-center justify-between gap-2.5 border-b border-[#E2EBE5] pb-2.5">
+        <div className="flex flex-wrap items-center justify-between gap-2.5 border-b border-[#DCE5E0] pb-2.5">
           <div className="flex overflow-x-auto sm:flex-wrap gap-1.5 sm:gap-2 scrollbar-none pb-0.5 max-w-full" role="tablist">
             {categories.map((cat) => (
               <button
@@ -134,8 +134,8 @@ export function ServicesExplorer({ initialCategory = 'All Services' }: { initial
                 aria-selected={activeCategory === cat.label}
                 className={`px-3 py-1.5 text-xs font-bold rounded-lg border transition-all flex items-center gap-2 whitespace-nowrap shrink-0 ${
                   activeCategory === cat.label
-                    ? 'bg-[#0A5A42] text-[#F7FAF8] border-[#0A5A42] shadow-xs'
-                    : 'bg-white text-[#2B2A29]/70 border-[#CAD9D0] hover:border-[#0A5A42] hover:text-[#0A5A42]'
+                    ? 'bg-[#073B32] text-[#F6F8F6] border-[#073B32] shadow-xs'
+                    : 'bg-white text-[#17211E]/70 border-[#DCE5E0] hover:border-[#073B32] hover:text-[#073B32]'
                 }`}
                 onClick={() => handleCategorySelect(cat.label)}
               >
@@ -143,8 +143,8 @@ export function ServicesExplorer({ initialCategory = 'All Services' }: { initial
                 <span
                   className={`text-[10.5px] px-1.5 py-0.2 rounded-full font-bold ${
                     activeCategory === cat.label
-                      ? 'bg-white/20 text-[#F7FAF8]'
-                      : 'bg-[#E8F3ED] text-[#0A5A42]'
+                      ? 'bg-white/20 text-[#F6F8F6]'
+                      : 'bg-[#E7F2ED] text-[#073B32]'
                   }`}
                 >
                   {cat.count}
@@ -153,14 +153,14 @@ export function ServicesExplorer({ initialCategory = 'All Services' }: { initial
             ))}
           </div>
 
-          <div className="text-xs text-[#2B2A29]/70 flex items-center gap-2">
+          <div className="text-xs text-[#17211E]/70 flex items-center gap-2">
             <span>
-              Showing <strong className="text-[#142C3E]">{filtered.length}</strong> of 15 services
+              Showing <strong className="text-[#17211E]">{filtered.length}</strong> of 15 services
             </span>
             {isFiltered && (
               <button
                 onClick={resetFilters}
-                className="text-xs font-bold text-[#0A5A42] hover:text-[#11A778] hover:underline transition-colors"
+                className="text-xs font-bold text-[#073B32] hover:text-[#0FA878] hover:underline transition-colors"
               >
                 Reset
               </button>
@@ -171,12 +171,12 @@ export function ServicesExplorer({ initialCategory = 'All Services' }: { initial
 
       {/* Empty State */}
       {filtered.length === 0 ? (
-        <div className="institutional-card p-8 text-center max-w-md mx-auto my-6 bg-white rounded-2xl border border-[#E2EBE5]">
-          <div className="w-10 h-10 rounded-full bg-[#E8F3ED] flex items-center justify-center mx-auto mb-2 text-[#0A5A42]">
+        <div className="institutional-card p-8 text-center max-w-md mx-auto my-6 bg-white rounded-2xl border border-[#DCE5E0]">
+          <div className="w-10 h-10 rounded-full bg-[#E7F2ED] flex items-center justify-center mx-auto mb-2 text-[#073B32]">
             <Search size={20} />
           </div>
-          <h3 className="text-sm font-bold text-[#142C3E] mb-1 font-heading">No services found</h3>
-          <p className="text-xs text-[#2B2A29]/75 mb-3.5">
+          <h3 className="text-sm font-bold text-[#17211E] mb-1 font-heading">No services found</h3>
+          <p className="text-xs text-[#17211E]/75 mb-3.5">
             No financial services matched &ldquo;{searchQuery}&rdquo; within &ldquo;{activeCategory}&rdquo;.
           </p>
           <button
@@ -200,10 +200,10 @@ export function ServicesExplorer({ initialCategory = 'All Services' }: { initial
                 <Link
                   key={service.id}
                   href={`/services/${service.id}`}
-                  className="w-[82vw] sm:w-[320px] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] shrink-0 snap-center lg:snap-start group flex flex-col bg-white rounded-2xl border border-[#E2EBE5] shadow-[0_2px_12px_rgba(20,44,62,0.05)] hover:shadow-[0_16px_36px_rgba(20,44,62,0.12)] hover:border-[#0A5A42]/35 transition-all duration-300 overflow-hidden hover:-translate-y-1 h-full"
+                  className="w-[82vw] sm:w-[320px] md:w-[calc(50%-12px)] lg:w-[calc(33.333%-16px)] shrink-0 snap-center lg:snap-start group flex flex-col bg-white rounded-2xl border border-[#DCE5E0] shadow-[0_2px_12px_rgba(20,44,62,0.05)] hover:shadow-[0_16px_36px_rgba(20,44,62,0.12)] hover:border-[#073B32]/35 transition-all duration-300 overflow-hidden hover:-translate-y-1 h-full"
                 >
                   {/* Top: Landscape Photography with Editorial Category Identifier */}
-                  <div className="relative aspect-[16/8.5] sm:aspect-[16/9] w-full overflow-hidden bg-[#E8F3ED]">
+                  <div className="relative aspect-[16/8.5] sm:aspect-[16/9] w-full overflow-hidden bg-[#E7F2ED]">
                     <Image
                       src={getAssetPath(imageSrc)}
                       alt={service.title}
@@ -212,12 +212,12 @@ export function ServicesExplorer({ initialCategory = 'All Services' }: { initial
                       className="object-cover group-hover:scale-105 group-hover:brightness-[1.03] transition-all duration-500 ease-out"
                     />
                     {/* Architectural gradient vignette */}
-                    <div className="absolute inset-0 bg-gradient-to-t from-[#142C3E]/55 via-transparent to-transparent pointer-events-none" />
+                    <div className="absolute inset-0 bg-gradient-to-t from-[#17211E]/55 via-transparent to-transparent pointer-events-none" />
 
                     {/* Category Identifier Pill */}
                     <div className="absolute top-2.5 left-2.5 sm:top-3 sm:left-3 z-10">
-                      <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#142C3E]/85 backdrop-blur-md text-[10px] font-bold tracking-wider text-[#F7FAF8] uppercase border border-white/20 shadow-xs">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#11A778]" />
+                      <span className="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-[#17211E]/85 backdrop-blur-md text-[10px] font-bold tracking-wider text-[#F6F8F6] uppercase border border-white/20 shadow-xs">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#0FA878]" />
                         {service.category}
                       </span>
                     </div>
@@ -228,18 +228,18 @@ export function ServicesExplorer({ initialCategory = 'All Services' }: { initial
                     <div>
                       {/* Header: Icon Badge + Service Title */}
                       <div className="flex items-start gap-2 mb-1.5">
-                        <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-[#E8F3ED] text-[#0A5A42] flex items-center justify-center shrink-0 group-hover:bg-[#0A5A42] group-hover:text-white transition-colors duration-300 shadow-xs mt-0.5">
+                        <div className="w-7 h-7 sm:w-8 sm:h-8 rounded-lg bg-[#E7F2ED] text-[#073B32] flex items-center justify-center shrink-0 group-hover:bg-[#073B32] group-hover:text-white transition-colors duration-300 shadow-xs mt-0.5">
                           {getServiceIcon(service.iconType)}
                         </div>
                         <div className="flex-1 min-w-0">
-                          <h3 className="text-sm sm:text-base font-bold text-[#142C3E] leading-snug group-hover:text-[#0A5A42] transition-colors font-heading line-clamp-2">
+                          <h3 className="text-sm sm:text-base font-bold text-[#17211E] leading-snug group-hover:text-[#073B32] transition-colors font-heading line-clamp-2">
                             {service.title}
                           </h3>
                         </div>
                       </div>
 
                       {/* Short readable description */}
-                      <p className="text-xs text-[#2B2A29]/75 leading-relaxed line-clamp-2 mb-2 sm:mb-2.5">
+                      <p className="text-xs text-[#17211E]/75 leading-relaxed line-clamp-2 mb-2 sm:mb-2.5">
                         {service.shortDesc}
                       </p>
 
@@ -248,9 +248,9 @@ export function ServicesExplorer({ initialCategory = 'All Services' }: { initial
                         {service.highlights.slice(0, 2).map((h, i) => (
                           <span
                             key={i}
-                            className="inline-flex items-center gap-1 text-[10px] sm:text-[10.5px] font-medium text-[#0A5A42] bg-[#E8F3ED] px-2 py-0.5 rounded border border-[#0A5A42]/10"
+                            className="inline-flex items-center gap-1 text-[10px] sm:text-[10.5px] font-medium text-[#073B32] bg-[#E7F2ED] px-2 py-0.5 rounded border border-[#073B32]/10"
                           >
-                            <span className="w-1 h-1 rounded-full bg-[#11A778]" />
+                            <span className="w-1 h-1 rounded-full bg-[#0FA878]" />
                             <span className="truncate max-w-[125px] sm:max-w-[145px]">{h}</span>
                           </span>
                         ))}
@@ -258,12 +258,12 @@ export function ServicesExplorer({ initialCategory = 'All Services' }: { initial
                     </div>
 
                     {/* Clear "View Details" Navigation CTA */}
-                    <div className="mt-auto pt-2.5 border-t border-[#E2EBE5] flex items-center justify-between text-xs font-bold text-[#0A5A42] group-hover:text-[#11A778] transition-colors">
+                    <div className="mt-auto pt-2.5 border-t border-[#DCE5E0] flex items-center justify-between text-xs font-bold text-[#073B32] group-hover:text-[#0FA878] transition-colors">
                       <span className="inline-flex items-center gap-1.5">
                         <span>View Details</span>
-                        <ArrowRight size={13} className="text-[#11A778] group-hover:translate-x-1.5 transition-transform duration-200" />
+                        <ArrowRight size={13} className="text-[#0FA878] group-hover:translate-x-1.5 transition-transform duration-200" />
                       </span>
-                      <span className="text-[10px] font-bold text-[#142C3E]/50 tracking-wider uppercase">
+                      <span className="text-[10px] font-bold text-[#17211E]/50 tracking-wider uppercase">
                         Advisory
                       </span>
                     </div>
@@ -274,16 +274,16 @@ export function ServicesExplorer({ initialCategory = 'All Services' }: { initial
           </div>
 
           {/* Carousel Navigation Bar (Prev / Next Arrows + Counter) */}
-          <div className="flex items-center justify-between mt-3.5 pt-2.5 border-t border-[#E2EBE5]">
-            <span className="text-xs text-[#2B2A29]/70">
-              Swipe or click arrows to view all <strong className="text-[#142C3E]">{filtered.length}</strong> {activeCategory}
+          <div className="flex items-center justify-between mt-3.5 pt-2.5 border-t border-[#DCE5E0]">
+            <span className="text-xs text-[#17211E]/70">
+              Swipe or click arrows to view all <strong className="text-[#17211E]">{filtered.length}</strong> {activeCategory}
             </span>
             <div className="flex items-center gap-2">
               <button
                 onClick={() => scrollCarousel('left')}
                 disabled={!canScrollLeft}
                 aria-label="Previous services"
-                className="w-8 h-8 rounded-full border border-[#CAD9D0] bg-white text-[#142C3E] flex items-center justify-center hover:bg-[#0A5A42] hover:text-white hover:border-[#0A5A42] disabled:opacity-30 disabled:pointer-events-none transition-colors shadow-xs"
+                className="w-8 h-8 rounded-full border border-[#DCE5E0] bg-white text-[#17211E] flex items-center justify-center hover:bg-[#073B32] hover:text-white hover:border-[#073B32] disabled:opacity-30 disabled:pointer-events-none transition-colors shadow-xs"
               >
                 <ChevronLeft size={16} />
               </button>
@@ -291,7 +291,7 @@ export function ServicesExplorer({ initialCategory = 'All Services' }: { initial
                 onClick={() => scrollCarousel('right')}
                 disabled={!canScrollRight}
                 aria-label="Next services"
-                className="w-8 h-8 rounded-full border border-[#CAD9D0] bg-white text-[#142C3E] flex items-center justify-center hover:bg-[#0A5A42] hover:text-white hover:border-[#0A5A42] disabled:opacity-30 disabled:pointer-events-none transition-colors shadow-xs"
+                className="w-8 h-8 rounded-full border border-[#DCE5E0] bg-white text-[#17211E] flex items-center justify-center hover:bg-[#073B32] hover:text-white hover:border-[#073B32] disabled:opacity-30 disabled:pointer-events-none transition-colors shadow-xs"
               >
                 <ChevronRight size={16} />
               </button>

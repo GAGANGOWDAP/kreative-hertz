@@ -76,7 +76,7 @@ export function FaqPage() {
 
   return (
     <PageShell>
-      <section className="section-institutional bg-[#FFFFFF] border-b border-[#E2EBE5]">
+      <section className="section-institutional bg-[#FFFFFF] border-b border-[#DCE5E0]">
         <div className="container max-w-4xl">
           <SectionBadge>Knowledge Base</SectionBadge>
           <h1 className="h1 mb-2">Frequently Asked Questions</h1>
@@ -86,18 +86,18 @@ export function FaqPage() {
         </div>
       </section>
 
-      <section className="section-institutional bg-[#F7FAF8]">
+      <section className="section-institutional bg-[#F6F8F6]">
         <div className="container max-w-4xl space-y-8">
           {allFaqs.map((sec, idx) => (
             <div key={idx}>
-              <h2 className="text-xs font-bold text-[#1F5138] uppercase tracking-wider mb-4 border-b border-[#CAD9D0] pb-2">
+              <h2 className="text-xs font-bold text-[#073B32] uppercase tracking-wider mb-4 border-b border-[#DCE5E0] pb-2">
                 {sec.cat}
               </h2>
               <div className="space-y-3">
                 {sec.items.map((item, i) => (
                   <div key={i} className="institutional-card p-5">
-                    <h3 className="text-sm font-bold text-[#172B3A] mb-2 flex items-start gap-2">
-                      <HelpCircle size={16} className="text-[#1F5138] flex-shrink-0 mt-0.5" />
+                    <h3 className="text-sm font-bold text-[#17211E] mb-2 flex items-start gap-2">
+                      <HelpCircle size={16} className="text-[#073B32] flex-shrink-0 mt-0.5" />
                       <span>{item.q}</span>
                     </h3>
                     <p className="text-xs text-[#4F615A] leading-relaxed pl-6">

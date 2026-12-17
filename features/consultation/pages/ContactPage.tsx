@@ -20,7 +20,7 @@ import { BookSessionSection } from '@/features/consultation/components/BookSessi
 export function ContactPage() {
   return (
     <PageShell>
-      <section className="section-institutional bg-[#FFFFFF] border-b border-[#E2EBE5]">
+      <section className="section-institutional bg-[#FFFFFF] border-b border-[#DCE5E0]">
         <div className="container max-w-4xl">
           <SectionBadge>Direct Access</SectionBadge>
           <h1 className="h1 mb-2">Contact Kreative Hertz</h1>
@@ -30,30 +30,30 @@ export function ContactPage() {
         </div>
       </section>
 
-      <section className="section-institutional bg-[#F7FAF8]">
+      <section className="section-institutional bg-[#F6F8F6]">
         <div className="container">
           <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
             <div className="lg:col-span-5 space-y-4">
               <div className="institutional-card p-6">
-                <span className="text-xs font-bold text-[#1F5138] uppercase tracking-wider block mb-1">Telephone</span>
-                <a href={`tel:${companyDetails.phone}`} className="text-lg font-bold text-[#172B3A] hover:text-[#1F5138] flex items-center gap-2">
-                  <Phone size={16} className="text-[#1F5138]" />
+                <span className="text-xs font-bold text-[#073B32] uppercase tracking-wider block mb-1">Telephone</span>
+                <a href={`tel:${companyDetails.phone}`} className="text-lg font-bold text-[#17211E] hover:text-[#073B32] flex items-center gap-2">
+                  <Phone size={16} className="text-[#073B32]" />
                   <span>{companyDetails.phoneFormatted}</span>
                 </a>
                 <p className="text-xs text-[#4F615A] mt-2">Mon–Sat: 9:30 AM – 7:00 PM IST</p>
               </div>
 
               <div className="institutional-card p-6">
-                <span className="text-xs font-bold text-[#1F5138] uppercase tracking-wider block mb-1">Email</span>
-                <a href={`mailto:${companyDetails.email}`} className="text-base font-bold text-[#172B3A] hover:text-[#1F5138] flex items-center gap-2">
-                  <Mail size={16} className="text-[#1F5138]" />
+                <span className="text-xs font-bold text-[#073B32] uppercase tracking-wider block mb-1">Email</span>
+                <a href={`mailto:${companyDetails.email}`} className="text-base font-bold text-[#17211E] hover:text-[#073B32] flex items-center gap-2">
+                  <Mail size={16} className="text-[#073B32]" />
                   <span>{companyDetails.email}</span>
                 </a>
                 <p className="text-xs text-[#4F615A] mt-2">Send policy documents for complimentary audit</p>
               </div>
 
               <div className="institutional-card p-6">
-                <span className="text-xs font-bold text-[#159568] uppercase tracking-wider block mb-1">WhatsApp</span>
+                <span className="text-xs font-bold text-[#0FA878] uppercase tracking-wider block mb-1">WhatsApp</span>
                 <a
                   href={companyDetails.whatsappUrl}
                   target="_blank"

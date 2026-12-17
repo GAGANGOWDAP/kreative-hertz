@@ -76,11 +76,11 @@ export function TwoDisciplinesOverview() {
   ]
 
   return (
-    <section className="section-institutional py-16 sm:py-20 lg:py-24 bg-[#F7FAF8] border-b border-[#E2EBE5] scroll-mt-28" id="disciplines">
+    <section className="section-institutional py-16 sm:py-20 lg:py-24 bg-[#F6F8F6] border-b border-[#DCE5E0] scroll-mt-28" id="disciplines">
       <div className="container max-w-6xl mx-auto px-4 sm:px-6">
         <div className="section-title-wrap max-w-3xl mb-8 sm:mb-10">
           <SectionBadge>Brand Architecture</SectionBadge>
-          <h2 className="text-2xl sm:text-3xl lg:text-[36px] font-bold text-[#142C3E] font-heading tracking-tight mb-2 sm:mb-3">
+          <h2 className="text-2xl sm:text-3xl lg:text-[36px] font-bold text-[#17211E] font-heading tracking-tight mb-2 sm:mb-3">
             Two Integrated Disciplines
           </h2>
           <p className="text-sm sm:text-base text-[#4F615A] leading-relaxed">
@@ -89,14 +89,14 @@ export function TwoDisciplinesOverview() {
         </div>
 
         {/* Mobile / Tablet Tab Switcher */}
-        <div className="flex lg:hidden rounded-xl bg-[#E8F3ED] p-1 mb-6 max-w-xs mx-auto border border-[#CAD9D0]">
+        <div className="flex lg:hidden rounded-xl bg-[#E7F2ED] p-1 mb-6 max-w-xs mx-auto border border-[#DCE5E0]">
           <button
             type="button"
             onClick={() => setActiveTab('wealth')}
             className={`flex-1 py-2 text-xs font-bold rounded-lg transition-all text-center ${
               activeTab === 'wealth'
-                ? 'bg-[#0A5A42] text-[#F7FAF8] shadow-xs'
-                : 'text-[#4F615A] hover:text-[#142C3E]'
+                ? 'bg-[#073B32] text-[#F6F8F6] shadow-xs'
+                : 'text-[#4F615A] hover:text-[#17211E]'
             }`}
           >
             Wealth Architect
@@ -106,8 +106,8 @@ export function TwoDisciplinesOverview() {
             onClick={() => setActiveTab('life')}
             className={`flex-1 py-2 text-xs font-bold rounded-lg transition-all text-center ${
               activeTab === 'life'
-                ? 'bg-[#0A5A42] text-[#F7FAF8] shadow-xs'
-                : 'text-[#4F615A] hover:text-[#142C3E]'
+                ? 'bg-[#073B32] text-[#F6F8F6] shadow-xs'
+                : 'text-[#4F615A] hover:text-[#17211E]'
             }`}
           >
             Life Strategist
@@ -123,12 +123,12 @@ export function TwoDisciplinesOverview() {
             return (
               <div
                 key={d.id}
-                className={`group flex flex-col bg-white rounded-2xl border border-[#E2EBE5] shadow-[0_2px_12px_rgba(20,44,62,0.04)] hover:shadow-[0_16px_36px_rgba(20,44,62,0.09)] hover:border-[#0A5A42]/35 transition-all duration-300 overflow-hidden ${
+                className={`group flex flex-col bg-white rounded-2xl border border-[#DCE5E0] shadow-[0_2px_12px_rgba(20,44,62,0.04)] hover:shadow-[0_16px_36px_rgba(20,44,62,0.09)] hover:border-[#073B32]/35 transition-all duration-300 overflow-hidden ${
                   isVisible ? 'flex' : 'hidden lg:flex'
                 }`}
               >
                 {/* Visual Photographic Header with Editorial Badge */}
-                <div className="relative aspect-[24/10] lg:aspect-[24/9] w-full overflow-hidden bg-[#E8F3ED]">
+                <div className="relative aspect-[24/10] lg:aspect-[24/9] w-full overflow-hidden bg-[#E7F2ED]">
                   <Image
                     src={getAssetPath(d.image)}
                     alt={d.title}
@@ -137,12 +137,12 @@ export function TwoDisciplinesOverview() {
                     className="object-cover group-hover:scale-105 group-hover:brightness-[1.03] transition-all duration-500 ease-out"
                   />
                   {/* Subtle grounding vignette */}
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#142C3E]/60 via-[#142C3E]/20 to-transparent pointer-events-none" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#17211E]/60 via-[#17211E]/20 to-transparent pointer-events-none" />
 
                   {/* Frosted Pillar Pill Badge */}
                   <div className="absolute top-3 left-3 z-10">
-                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#142C3E]/85 backdrop-blur-md text-[10px] sm:text-[11px] font-bold tracking-wider text-[#F7FAF8] uppercase border border-white/20 shadow-xs">
-                      <span className="w-1.5 h-1.5 rounded-full bg-[#11A778]" />
+                    <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#17211E]/85 backdrop-blur-md text-[10px] sm:text-[11px] font-bold tracking-wider text-[#F6F8F6] uppercase border border-white/20 shadow-xs">
+                      <span className="w-1.5 h-1.5 rounded-full bg-[#0FA878]" />
                       {d.badge}
                     </span>
                   </div>
@@ -152,18 +152,18 @@ export function TwoDisciplinesOverview() {
                 <div className="p-6 sm:p-7 flex flex-col flex-1 justify-between bg-white">
                   <div>
                     {/* Tagline & Title */}
-                    <span className="text-[11px] font-bold text-[#0A5A42] uppercase tracking-wider block mb-1">
+                    <span className="text-[11px] font-bold text-[#073B32] uppercase tracking-wider block mb-1">
                       {d.tagline}
                     </span>
-                    <h3 className="text-xl sm:text-2xl font-bold text-[#142C3E] mb-2 font-heading leading-tight group-hover:text-[#0A5A42] transition-colors">
+                    <h3 className="text-xl sm:text-2xl font-bold text-[#17211E] mb-2 font-heading leading-tight group-hover:text-[#073B32] transition-colors">
                       {d.title}
                     </h3>
 
                     {/* Tri-part Motto Pill */}
-                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#E8F3ED] text-[#0A5A42] text-xs font-bold mb-4 border border-[#0A5A42]/10">
+                    <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#E7F2ED] text-[#073B32] text-xs font-bold mb-4 border border-[#073B32]/10">
                       {d.motto.map((m, idx) => (
                         <React.Fragment key={idx}>
-                          {idx > 0 && <span className="text-[#11A778]">·</span>}
+                          {idx > 0 && <span className="text-[#0FA878]">·</span>}
                           <span>{m}</span>
                         </React.Fragment>
                       ))}
@@ -179,11 +179,11 @@ export function TwoDisciplinesOverview() {
                       {d.capabilities.map((cap, i) => (
                         <div
                           key={i}
-                          className="p-3 rounded-xl border border-[#E2EBE5] bg-[#F7FAF8] hover:border-[#0A5A42]/25 transition-colors"
+                          className="p-3 rounded-xl border border-[#DCE5E0] bg-[#F6F8F6] hover:border-[#073B32]/25 transition-colors"
                         >
                           <div className="flex items-center gap-1.5 mb-1">
-                            <CheckCircle2 size={13} className="text-[#11A778] shrink-0" />
-                            <strong className="block text-[#142C3E] text-xs font-bold font-heading truncate">
+                            <CheckCircle2 size={13} className="text-[#0FA878] shrink-0" />
+                            <strong className="block text-[#17211E] text-xs font-bold font-heading truncate">
                               {cap.title}
                             </strong>
                           </div>
@@ -199,7 +199,7 @@ export function TwoDisciplinesOverview() {
                   {d.isPrimaryCta ? (
                     <Link
                       href={d.link}
-                      className="mt-auto inline-flex items-center justify-center gap-2 py-3 px-5 rounded-xl bg-[#0A5A42] hover:bg-[#11A778] text-[#F7FAF8] font-bold text-xs sm:text-sm transition-all duration-200 shadow-xs group/btn"
+                      className="mt-auto inline-flex items-center justify-center gap-2 py-3 px-5 rounded-xl bg-[#073B32] hover:bg-[#0FA878] text-[#F6F8F6] font-bold text-xs sm:text-sm transition-all duration-200 shadow-xs group/btn"
                     >
                       <span>{d.ctaText}</span>
                       <ArrowRight size={15} className="group-hover/btn:translate-x-1 transition-transform duration-200" />
@@ -207,7 +207,7 @@ export function TwoDisciplinesOverview() {
                   ) : (
                     <Link
                       href={d.link}
-                      className="mt-auto inline-flex items-center justify-center gap-2 py-3 px-5 rounded-xl bg-[#FFFFFF] hover:bg-[#E8F3ED] text-[#0A5A42] border-2 border-[#0A5A42] font-bold text-xs sm:text-sm transition-all duration-200 shadow-xs group/btn"
+                      className="mt-auto inline-flex items-center justify-center gap-2 py-3 px-5 rounded-xl bg-[#FFFFFF] hover:bg-[#E7F2ED] text-[#073B32] border-2 border-[#073B32] font-bold text-xs sm:text-sm transition-all duration-200 shadow-xs group/btn"
                     >
                       <span>{d.ctaText}</span>
                       <ChevronRight size={15} className="group-hover/btn:translate-x-1 transition-transform duration-200" />

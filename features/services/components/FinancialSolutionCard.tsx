@@ -38,9 +38,9 @@ export function FinancialSolutionCard({
   priorityImage = false
 }: FinancialSolutionCardProps) {
   return (
-    <div className="group relative flex flex-col justify-between h-full bg-[#FFFFFF] rounded-2xl border border-[#E2EBE5] hover:border-[#0A5A42] transition-all duration-300 shadow-[0_2px_8px_rgba(20,44,62,0.03)] hover:shadow-[0_12px_28px_rgba(10,90,66,0.08)] hover:-translate-y-1 overflow-hidden">
+    <div className="group relative flex flex-col justify-between h-full bg-[#FFFFFF] rounded-2xl border border-[#DCE5E0] hover:border-[#073B32] transition-all duration-300 shadow-[0_2px_8px_rgba(20,44,62,0.03)] hover:shadow-[0_12px_28px_rgba(10,90,66,0.08)] hover:-translate-y-1 overflow-hidden">
       {/* 1. Custom Generated Category Image at Top (Sleek Banner) */}
-      <div className="relative w-full h-36 sm:h-44 overflow-hidden bg-[#142C3E]/5">
+      <div className="relative w-full h-36 sm:h-44 overflow-hidden bg-[#17211E]/5">
         <Image
           src={getAssetPath(imageSrc)}
           alt={imageAlt}
@@ -50,7 +50,7 @@ export function FinancialSolutionCard({
           priority={priorityImage}
         />
         {/* Subtle bottom vignette to seamlessly transition image into card body */}
-        <div className="absolute inset-0 bg-gradient-to-t from-[#142C3E]/25 via-transparent to-transparent pointer-events-none" />
+        <div className="absolute inset-0 bg-gradient-to-t from-[#17211E]/25 via-transparent to-transparent pointer-events-none" />
       </div>
 
       {/* Card Content Body */}
@@ -59,20 +59,20 @@ export function FinancialSolutionCard({
           {/* 2 & 3. Category Number, Eyebrow Label & Count Badge */}
           <div className="flex items-center justify-between gap-2 mb-2 sm:mb-2.5">
             <div className="flex items-center gap-1.5 min-w-0">
-              <span className="inline-flex items-center justify-center font-mono text-[10px] font-bold text-[#0A5A42] bg-[#E8F3ED] px-1.5 py-0.5 rounded border border-[#0A5A42]/15 shrink-0">
+              <span className="inline-flex items-center justify-center font-mono text-[10px] font-bold text-[#073B32] bg-[#E7F2ED] px-1.5 py-0.5 rounded border border-[#073B32]/15 shrink-0">
                 {number}
               </span>
-              <span className="text-[10px] font-mono font-bold text-[#11A778] uppercase tracking-wider truncate">
+              <span className="text-[10px] font-mono font-bold text-[#0FA878] uppercase tracking-wider truncate">
                 {eyebrow}
               </span>
             </div>
-            <span className="text-[10px] font-semibold text-[#1F5138] bg-[#EAF3EC] px-2 py-0.5 rounded-full border border-[#CAD9D0]/60 shrink-0">
+            <span className="text-[10px] font-semibold text-[#073B32] bg-[#E7F2ED] px-2 py-0.5 rounded-full border border-[#DCE5E0]/60 shrink-0">
               {countBadge}
             </span>
           </div>
 
           {/* 4. Prominent Category Heading */}
-          <h3 className="text-[19px] sm:text-[20px] font-semibold text-[#142C3E] font-heading mb-1.5 group-hover:text-[#0A5A42] transition-colors leading-snug">
+          <h3 className="text-[19px] sm:text-[20px] font-semibold text-[#17211E] font-heading mb-1.5 group-hover:text-[#073B32] transition-colors leading-snug">
             {title}
           </h3>
 
@@ -82,8 +82,8 @@ export function FinancialSolutionCard({
           </p>
 
           {/* 6 & 7. Included Solutions List */}
-          <div className="border-t border-[#E2EBE5] pt-2.5 mb-3.5">
-            <div className="text-[9px] font-bold text-[#142C3E] uppercase tracking-wider mb-1.5">
+          <div className="border-t border-[#DCE5E0] pt-2.5 mb-3.5">
+            <div className="text-[9px] font-bold text-[#17211E] uppercase tracking-wider mb-1.5">
               Included Solutions:
             </div>
             <div className="space-y-1">
@@ -93,17 +93,17 @@ export function FinancialSolutionCard({
                   <Link
                     key={itemKey}
                     href={`/services/${svc.slug}`}
-                    className="group/row flex items-center justify-between text-xs text-[#2B2A29] hover:text-[#0A5A42] py-1 px-2 rounded-md hover:bg-[#F7FAF8] transition-colors border-b border-[#F7FAF8] last:border-b-0 focus-visible:ring-2 focus-visible:ring-[#0A5A42] focus-visible:outline-none"
+                    className="group/row flex items-center justify-between text-xs text-[#17211E] hover:text-[#073B32] py-1 px-2 rounded-md hover:bg-[#F6F8F6] transition-colors border-b border-[#F6F8F6] last:border-b-0 focus-visible:ring-2 focus-visible:ring-[#073B32] focus-visible:outline-none"
                   >
                     <span className="flex items-center gap-1.5 min-w-0">
-                      <CheckCircle2 size={12} className="text-[#11A778] shrink-0" />
+                      <CheckCircle2 size={12} className="text-[#0FA878] shrink-0" />
                       <span className="font-medium truncate group-hover/row:translate-x-0.5 transition-transform duration-150">
                         {svc.title}
                       </span>
                     </span>
                     <ArrowRight
                       size={11}
-                      className="text-[#8C9EA8] group-hover/row:text-[#0A5A42] group-hover/row:translate-x-0.5 transition-all duration-150 shrink-0 ml-1.5"
+                      className="text-[#8C9EA8] group-hover/row:text-[#073B32] group-hover/row:translate-x-0.5 transition-all duration-150 shrink-0 ml-1.5"
                     />
                   </Link>
                 )
@@ -115,7 +115,7 @@ export function FinancialSolutionCard({
         {/* 8. Full-width Explore CTA at Bottom */}
         <Link
           href={hubHref}
-          className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg border border-[#0A5A42] bg-[#E8F3ED] text-[#0A5A42] hover:bg-[#0A5A42] hover:text-white font-semibold text-xs transition-all duration-200 shadow-xs group/btn mt-auto focus-visible:ring-2 focus-visible:ring-[#0A5A42] focus-visible:outline-none"
+          className="w-full inline-flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg border border-[#073B32] bg-[#E7F2ED] text-[#073B32] hover:bg-[#073B32] hover:text-white font-semibold text-xs transition-all duration-200 shadow-xs group/btn mt-auto focus-visible:ring-2 focus-visible:ring-[#073B32] focus-visible:outline-none"
         >
           <span>{ctaText || `Explore ${title} Hub`}</span>
           <ArrowRight

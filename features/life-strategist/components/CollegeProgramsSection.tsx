@@ -6,7 +6,7 @@ import { SectionBadge } from '@/components/shared/SectionBadge'
 
 export function CollegeProgramsSection() {
   return (
-    <section className="section-institutional bg-[#FFFFFF] border-t border-b border-[#E2EBE5] scroll-mt-28" id="college-programs">
+    <section className="section-institutional bg-[#FFFFFF] border-t border-b border-[#DCE5E0] scroll-mt-28" id="college-programs">
       <div className="container">
         <div className="section-title-wrap max-w-3xl">
           <SectionBadge>Educational Curriculum</SectionBadge>
@@ -21,14 +21,14 @@ export function CollegeProgramsSection() {
             <div key={mod.id} className="institutional-card p-6 flex flex-col justify-between">
               <div>
                 <div className="flex items-center justify-between text-xs mb-2">
-                  <span className="font-mono font-bold text-[#1F5138]">Module 0{idx + 1}</span>
+                  <span className="font-mono font-bold text-[#073B32]">Module 0{idx + 1}</span>
                   <span className="text-[#4F615A] font-semibold">{mod.hours}</span>
                 </div>
-                <h4 className="text-base font-bold text-[#172B3A] mb-3 leading-snug">{mod.title}</h4>
+                <h4 className="text-base font-bold text-[#17211E] mb-3 leading-snug">{mod.title}</h4>
                 <ul className="space-y-2 text-xs text-[#4F615A]">
                   {mod.topics.map((t, i) => (
                     <li key={i} className="flex items-start gap-1.5">
-                      <span className="text-[#1F5138] font-bold">•</span>
+                      <span className="text-[#073B32] font-bold">•</span>
                       <span>{t}</span>
                     </li>
                   ))}

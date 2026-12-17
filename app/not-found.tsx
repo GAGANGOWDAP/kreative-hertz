@@ -36,20 +36,20 @@ function HeroBackground() {
 export default function NotFound() {
   return (
     <PageShell>
-      <section className="relative w-full section py-24 text-center overflow-hidden bg-[#F7FAF8] border-b border-[#E2EBE5]">
+      <section className="relative w-full section py-24 text-center overflow-hidden bg-[#F6F8F6] border-b border-[#DCE5E0]">
         <HeroBackground />
         <div className="relative z-10 container max-w-xl mx-auto">
-          <div className="w-16 h-16 rounded-full bg-[#E8F3ED] border border-[#CAD9D0] flex items-center justify-center mx-auto mb-6 text-[#0A5A42]">
+          <div className="w-16 h-16 rounded-full bg-[#E7F2ED] border border-[#DCE5E0] flex items-center justify-center mx-auto mb-6 text-[#073B32]">
             <Compass size={32} />
           </div>
 
           <span className="badge-glow text-xs mb-3">Error 404</span>
 
-          <h1 className="text-3xl md:text-4xl font-extrabold text-[#142C3E] mb-3 font-heading">
+          <h1 className="text-3xl md:text-4xl font-extrabold text-[#17211E] mb-3 font-heading">
             Page Not Found
           </h1>
 
-          <p className="text-sm text-[#2B2A29]/75 leading-relaxed mb-8">
+          <p className="text-sm text-[#17211E]/75 leading-relaxed mb-8">
             The page or service resource you are looking for doesn&apos;t exist, has been moved, or the link may be inaccurate. Let&apos;s guide you back to the right place.
           </p>
 

@@ -71,7 +71,7 @@ export function ServicesOverviewPage() {
   return (
     <PageShell>
       {/* 1. Hero */}
-      <section className="relative overflow-hidden py-14 sm:py-20 bg-[#0A382A] border-b border-[#0A5A42]/30">
+      <section className="section-hero-fullscreen bg-[#073B32] border-b border-[#073B32]/30">
         <HeroBackground
           imageSrc="/images/hero-services.jpg"
           alt="Comprehensive Financial Advisory Services & Wealth Architecture"
@@ -79,28 +79,28 @@ export function ServicesOverviewPage() {
         />
         <div className="relative z-10 container max-w-6xl mx-auto flex flex-col justify-center px-4 sm:px-6">
           <div className="max-w-2xl lg:max-w-xl xl:max-w-2xl text-left">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0A5A42]/80 border border-[#11A778]/50 text-[#F7FAF8] text-xs font-semibold backdrop-blur-xs mb-3">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#11A778]" />
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#073B32]/80 border border-[#0FA878]/50 text-[#F6F8F6] text-xs font-semibold backdrop-blur-xs mb-3">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#0FA878]" />
               <span>Financial Advisory Services</span>
             </div>
-            <h1 className="h1 mb-3 font-heading text-[#F7FAF8]">Comprehensive Financial Services</h1>
-            <p className="text-xs font-mono font-bold text-[#11A778] uppercase tracking-wider mb-4">
+            <h1 className="h1 mb-3 font-heading text-[#F6F8F6]">Comprehensive Financial Services</h1>
+            <p className="text-xs font-mono font-bold text-[#0FA878] uppercase tracking-wider mb-4">
               Understand · Analyse · Strategise
             </p>
-            <p className="text-base text-[#E8F3ED] leading-relaxed max-w-xl mb-6">
+            <p className="text-base text-[#E7F2ED] leading-relaxed max-w-xl mb-6">
               Explore 15 institutional financial solutions organized into four transparent practice areas. Every service is provided under a fiduciary standard of objective clarity.
             </p>
             <div className="flex flex-wrap gap-3 items-center">
               <Link
                 href="/book-session"
-                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-[#11A778] hover:bg-[#0A5A42] text-white font-semibold text-xs shadow-[0_4px_16px_rgba(17,167,120,0.35)] border border-[#11A778] transition-all group"
+                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-[#0FA878] hover:bg-[#073B32] text-white font-semibold text-xs shadow-[0_4px_16px_rgba(17,167,120,0.35)] border border-[#0FA878] transition-all group"
               >
                 <span>Book Discovery Session</span>
                 <ArrowRight size={14} className="group-hover:translate-x-0.5 transition-transform" />
               </Link>
               <Link
                 href="/about"
-                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-[#F7FAF8]/10 hover:bg-[#F7FAF8]/20 text-[#F7FAF8] font-semibold text-xs border border-[#F7FAF8]/40 backdrop-blur-xs transition-all"
+                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-[#F6F8F6]/10 hover:bg-[#F6F8F6]/20 text-[#F6F8F6] font-semibold text-xs border border-[#F6F8F6]/40 backdrop-blur-xs transition-all"
               >
                 <span>About Our Fiduciary Model</span>
               </Link>
@@ -110,7 +110,7 @@ export function ServicesOverviewPage() {
       </section>
 
       {/* 2. Four Main Categories Grid */}
-      <section className="section-institutional bg-[#F7FAF8]">
+      <section className="section-institutional bg-[#F6F8F6]">
         <div className="container">
           <div className="section-title-wrap max-w-3xl mb-8">
             <SectionBadge>Practice Divisions</SectionBadge>
@@ -139,7 +139,7 @@ export function ServicesOverviewPage() {
           </div>
 
           {/* Interactive Filterable Explorer */}
-          <div className="pt-8 border-t border-[#E2EBE5]">
+          <div className="pt-8 border-t border-[#DCE5E0]">
             <div className="section-title-wrap max-w-3xl mb-6">
               <SectionBadge>Searchable Directory</SectionBadge>
               <h2 className="h2 mb-2 font-heading">All 15 Financial Services</h2>
@@ -156,7 +156,7 @@ export function ServicesOverviewPage() {
       <FinancialGapAnalysisSection />
 
       {/* 4. Closing Action */}
-      <section className="section-institutional bg-[#FFFFFF] border-t border-[#E2EBE5]">
+      <section className="section-institutional bg-[#FFFFFF] border-t border-[#DCE5E0]">
         <div className="container max-w-3xl text-center flex flex-col items-center">
           <h2 className="h2 mb-3 font-heading text-center">Need Assistance Navigating Solutions?</h2>
           <p className="text-xs text-[#4F615A] mb-6 max-w-xl mx-auto text-center">

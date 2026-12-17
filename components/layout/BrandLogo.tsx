@@ -13,7 +13,7 @@ export function BrandLogo({ onClick }: BrandLogoProps) {
   return (
     <Link
       href="/"
-      className="brand-anchor group"
+      className="brand-anchor group inline-flex items-center justify-center my-auto"
       onClick={onClick}
       aria-label="Kreative Hertz Home"
     >
@@ -22,7 +22,7 @@ export function BrandLogo({ onClick }: BrandLogoProps) {
         alt="Kreative Hertz - Complexity 2 Simplicity"
         width={939}
         height={228}
-        className="h-14 md:h-16 w-auto object-contain object-left"
+        className="block my-auto translate-y-[6px] h-14 md:h-16 w-auto object-contain object-left"
       />
     </Link>
   )

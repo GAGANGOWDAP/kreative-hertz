@@ -13,13 +13,13 @@ export function FinancialGapAnalysisSection() {
   const whatsappNumber = companyDetails.phone.replace(/[^0-9]/g, '')
 
   return (
-    <section className="section-institutional py-16 sm:py-20 lg:py-24 bg-[#FFFFFF] border-b border-[#E2EBE5] scroll-mt-28" id="gap-analysis">
+    <section className="section-institutional py-16 sm:py-20 lg:py-24 bg-[#FFFFFF] border-b border-[#DCE5E0] scroll-mt-28" id="gap-analysis">
       <div className="container max-w-6xl mx-auto px-4 sm:px-6">
         {/* Section Title Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 sm:mb-10">
           <div className="max-w-2xl">
             <SectionBadge>Diagnostic Stewardship</SectionBadge>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#142C3E] font-heading tracking-tight mb-2 sm:mb-3">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#17211E] font-heading tracking-tight mb-2 sm:mb-3">
               Financial Gap Analysis
             </h2>
             <p className="text-sm sm:text-base text-[#4F615A] leading-relaxed">
@@ -29,7 +29,7 @@ export function FinancialGapAnalysisSection() {
 
           <Link
             href="/wealth-architect#gap-analysis"
-            className="hidden md:inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#0A5A42] hover:text-[#11A778] transition-colors group shrink-0"
+            className="hidden md:inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#073B32] hover:text-[#0FA878] transition-colors group shrink-0"
           >
             <span>Complete Audit Methodology</span>
             <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform duration-200" />
@@ -48,8 +48,8 @@ export function FinancialGapAnalysisSection() {
                     onClick={() => setActiveArea(area)}
                     className={`px-3 py-1.5 rounded-lg border text-xs font-bold whitespace-nowrap flex items-center gap-1.5 transition-all shrink-0 ${
                       isSelected
-                        ? 'bg-[#0A5A42] text-[#F7FAF8] border-[#0A5A42] shadow-xs'
-                        : 'bg-white text-[#4F615A] border-[#CAD9D0] hover:border-[#0A5A42]'
+                        ? 'bg-[#073B32] text-[#F6F8F6] border-[#073B32] shadow-xs'
+                        : 'bg-white text-[#4F615A] border-[#DCE5E0] hover:border-[#073B32]'
                     }`}
                   >
                     <span>{area.title}</span>
@@ -69,24 +69,24 @@ export function FinancialGapAnalysisSection() {
                       onClick={() => setActiveArea(area)}
                       className={`w-full text-left p-3.5 xl:p-4 rounded-xl border transition-all flex items-center justify-between ${
                         isSelected
-                          ? 'bg-white border-[#0A5A42] shadow-sm'
-                          : 'bg-white/80 border-[#E2EBE5] hover:bg-white hover:border-[#0A5A42]/50'
+                          ? 'bg-white border-[#073B32] shadow-sm'
+                          : 'bg-white/80 border-[#DCE5E0] hover:bg-white hover:border-[#073B32]/50'
                       }`}
                     >
                       <div className="flex items-center gap-3">
                         <div
                           className={`w-8 h-8 rounded-lg flex items-center justify-center flex-shrink-0 ${
-                            isSelected ? 'bg-[#0A5A42] text-white' : 'bg-[#E8F3ED] text-[#0A5A42]'
+                            isSelected ? 'bg-[#073B32] text-white' : 'bg-[#E7F2ED] text-[#073B32]'
                           }`}
                         >
                           {getServiceIcon(area.icon)}
                         </div>
                         <div>
-                          <div className="text-xs font-bold text-[#142C3E]">{area.title}</div>
-                          <div className="text-[11px] text-[#0A5A42] font-semibold">{area.subtitle}</div>
+                          <div className="text-xs font-bold text-[#17211E]">{area.title}</div>
+                          <div className="text-[11px] text-[#073B32] font-semibold">{area.subtitle}</div>
                         </div>
                       </div>
-                      <ChevronRight size={16} className={isSelected ? 'text-[#0A5A42]' : 'text-[#8C9EA8]'} />
+                      <ChevronRight size={16} className={isSelected ? 'text-[#073B32]' : 'text-[#8C9EA8]'} />
                     </button>
                   )
                 })}
@@ -94,25 +94,25 @@ export function FinancialGapAnalysisSection() {
 
               {/* Details Card */}
               <div className="lg:col-span-7">
-                <div className="institutional-card p-5 sm:p-6 lg:p-7 bg-white rounded-2xl border border-[#E2EBE5] shadow-[0_2px_12px_rgba(20,44,62,0.05)]">
-                  <div className="text-[10px] sm:text-[11px] font-bold text-[#0A5A42] uppercase tracking-wider mb-1">
+                <div className="institutional-card p-5 sm:p-6 lg:p-7 bg-white rounded-2xl border border-[#DCE5E0] shadow-[0_2px_12px_rgba(20,44,62,0.05)]">
+                  <div className="text-[10px] sm:text-[11px] font-bold text-[#073B32] uppercase tracking-wider mb-1">
                     {activeArea.subtitle}
                   </div>
-                  <h3 className="text-lg sm:text-xl font-bold text-[#142C3E] mb-2 font-heading">
+                  <h3 className="text-lg sm:text-xl font-bold text-[#17211E] mb-2 font-heading">
                     {activeArea.title}
                   </h3>
                   <p className="text-xs text-[#4F615A] leading-relaxed mb-4">
                     {activeArea.description}
                   </p>
 
-                  <div className="border border-[#E2EBE5] rounded-xl p-3.5 sm:p-4 bg-[#F7FAF8] mb-5">
-                    <div className="text-[11px] font-bold text-[#0A5A42] uppercase tracking-wider mb-2.5">
+                  <div className="border border-[#DCE5E0] rounded-xl p-3.5 sm:p-4 bg-[#F6F8F6] mb-5">
+                    <div className="text-[11px] font-bold text-[#073B32] uppercase tracking-wider mb-2.5">
                       Verification Checkpoints
                     </div>
                     <div className="space-y-2">
                       {activeArea.checks.map((check, i) => (
-                        <div key={i} className="flex items-start gap-2 text-xs text-[#2B2A29]">
-                          <CheckCircle2 size={13} className="text-[#11A778] flex-shrink-0 mt-0.5" />
+                        <div key={i} className="flex items-start gap-2 text-xs text-[#17211E]">
+                          <CheckCircle2 size={13} className="text-[#0FA878] flex-shrink-0 mt-0.5" />
                           <span>{check}</span>
                         </div>
                       ))}

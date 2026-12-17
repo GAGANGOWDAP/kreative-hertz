@@ -26,9 +26,9 @@ export function TrustIndicatorsSection() {
   ]
 
   return (
-    <section className="bg-[#FFFFFF] border-b border-[#E2EBE5] py-6 sm:py-8" id="trust-indicators">
+    <section className="bg-[#FFFFFF] border-b border-[#DCE5E0] py-6 sm:py-8" id="trust-indicators">
       <div className="container max-w-6xl mx-auto px-4 sm:px-6">
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 divide-y sm:divide-y-0 sm:divide-x divide-[#E2EBE5]">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 lg:gap-8 divide-y sm:divide-y-0 sm:divide-x divide-[#DCE5E0]">
           {indicators.map((ind, idx) => {
             const Icon = ind.icon
             return (
@@ -38,11 +38,11 @@ export function TrustIndicatorsSection() {
                   idx > 0 ? 'pt-4 sm:pt-0 sm:pl-6 lg:pl-6' : ''
                 }`}
               >
-                <div className="w-9 h-9 rounded-lg bg-[#E8F3ED] text-[#0A5A42] flex items-center justify-center shrink-0 mt-0.5">
+                <div className="w-9 h-9 rounded-lg bg-[#E7F2ED] text-[#073B32] flex items-center justify-center shrink-0 mt-0.5">
                   <Icon size={18} />
                 </div>
                 <div>
-                  <h4 className="text-xs sm:text-sm font-bold text-[#142C3E] font-heading mb-0.5">
+                  <h4 className="text-xs sm:text-sm font-bold text-[#17211E] font-heading mb-0.5">
                     {ind.title}
                   </h4>
                   <p className="text-[11px] sm:text-xs text-[#4F615A] leading-relaxed">

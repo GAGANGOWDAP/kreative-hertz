@@ -19,15 +19,15 @@ import {
 export function OurStoryPage() {
   return (
     <PageShell>
-      <section className="section-hero-fullscreen bg-[#F7FAF8] border-b border-[#E2EBE5]">
+      <section className="section-hero-fullscreen bg-[#F6F8F6] border-b border-[#DCE5E0]">
         <HeroBackground />
         <div className="relative z-10 container max-w-4xl mx-auto flex flex-col justify-center px-4 sm:px-6">
           <div className="flex items-center gap-2 text-xs text-[#4F615A] mb-3">
-            <Link href="/" className="hover:text-[#1F5138]">Home</Link>
+            <Link href="/" className="hover:text-[#073B32]">Home</Link>
             <span>/</span>
-            <Link href="/about" className="hover:text-[#1F5138]">About Us</Link>
+            <Link href="/about" className="hover:text-[#073B32]">About Us</Link>
             <span>/</span>
-            <span className="text-[#172B3A] font-semibold">Our Story</span>
+            <span className="text-[#17211E] font-semibold">Our Story</span>
           </div>
           <SectionBadge>Founding Background & Evolution</SectionBadge>
           <h1 className="h1 mb-3 font-heading">The Story of Kreative Hertz</h1>
@@ -37,23 +37,23 @@ export function OurStoryPage() {
         </div>
       </section>
 
-      <section className="section-institutional bg-[#F7FAF8]">
+      <section className="section-institutional bg-[#F6F8F6]">
         <div className="container max-w-4xl space-y-8">
           <div className="institutional-card p-8">
-            <h2 className="text-xl font-bold text-[#172B3A] mb-3 font-heading">Evolutionary Progression</h2>
+            <h2 className="text-xl font-bold text-[#17211E] mb-3 font-heading">Evolutionary Progression</h2>
             <p className="text-xs text-[#4F615A] leading-relaxed mb-4">
               When Karthik R founded Kreative Hertz in June 2022, the personal finance landscape was dominated by agents selling high-commission endowment plans and apps pushing high-interest consumer debt. Families were consistently accumulating products rather than building resilient balance sheets.
             </p>
             <p className="text-xs text-[#4F615A] leading-relaxed mb-4">
               Kreative Hertz introduced an objective diagnostic framework built on three non-negotiable principles: <strong>Understand</strong> the household balance sheet, <strong>Analyse</strong> contract clauses and interest drains, and <strong>Strategise</strong> durable solutions.
             </p>
-            <div className="p-4 rounded border border-[#CAD9D0] bg-[#FFFFFF] text-xs font-semibold text-[#1F5138]">
+            <div className="p-4 rounded border border-[#DCE5E0] bg-[#FFFFFF] text-xs font-semibold text-[#073B32]">
               Tagline Philosophy: Complexity 2 Simplicity — transforming complex financial terms into transparent, straightforward decisions.
             </div>
           </div>
 
           <div className="text-center pt-4">
-            <Link href="/about" className="text-xs font-bold text-[#1F5138] hover:underline flex items-center justify-center gap-1.5">
+            <Link href="/about" className="text-xs font-bold text-[#073B32] hover:underline flex items-center justify-center gap-1.5">
               <span>← Back to About Us Overview</span>
             </Link>
           </div>

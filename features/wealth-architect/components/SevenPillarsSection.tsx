@@ -68,13 +68,13 @@ export function SevenPillarsSection() {
   ]
 
   return (
-    <section className="section-institutional py-16 sm:py-20 lg:py-24 bg-[#F7FAF8] border-b border-[#E2EBE5] scroll-mt-28" id="seven-pillars">
+    <section className="section-institutional py-16 sm:py-20 lg:py-24 bg-[#F6F8F6] border-b border-[#DCE5E0] scroll-mt-28" id="seven-pillars">
       <div className="container max-w-6xl mx-auto px-4 sm:px-6">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10 sm:mb-12">
           <div className="max-w-2xl">
             <SectionBadge>Foundational Literacy</SectionBadge>
-            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#142C3E] font-heading tracking-tight mb-2 sm:mb-3">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#17211E] font-heading tracking-tight mb-2 sm:mb-3">
               The 7 Pillars of Personal Finance
             </h2>
             <p className="text-sm sm:text-base text-[#4F615A] leading-relaxed">
@@ -84,7 +84,7 @@ export function SevenPillarsSection() {
 
           <Link
             href="/life-strategist"
-            className="hidden md:inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#0A5A42] hover:text-[#11A778] transition-colors group shrink-0"
+            className="hidden md:inline-flex items-center gap-2 text-xs sm:text-sm font-bold text-[#073B32] hover:text-[#0FA878] transition-colors group shrink-0"
           >
             <span>Explore Complete Curriculum</span>
             <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform duration-200" />
@@ -99,13 +99,13 @@ export function SevenPillarsSection() {
             return (
               <div
                 key={p.number}
-                className={`bg-white rounded-2xl border border-[#E2EBE5] hover:border-[#0A5A42]/35 p-5 flex flex-col justify-between shadow-[0_2px_8px_rgba(20,44,62,0.03)] hover:shadow-[0_12px_24px_rgba(20,44,62,0.07)] transition-all duration-300 group ${
+                className={`bg-white rounded-2xl border border-[#DCE5E0] hover:border-[#073B32]/35 p-5 flex flex-col justify-between shadow-[0_2px_8px_rgba(20,44,62,0.03)] hover:shadow-[0_12px_24px_rgba(20,44,62,0.07)] transition-all duration-300 group ${
                   isLastOnDesktop ? 'sm:col-span-2 lg:col-span-2' : ''
                 }`}
               >
                 <div>
                   <div className="flex items-center justify-between mb-3">
-                    <span className="text-[10px] font-mono font-bold text-[#0A5A42] bg-[#E8F3ED] px-2.5 py-0.5 rounded-full border border-[#0A5A42]/10">
+                    <span className="text-[10px] font-mono font-bold text-[#073B32] bg-[#E7F2ED] px-2.5 py-0.5 rounded-full border border-[#073B32]/10">
                       PILLAR {p.number}
                     </span>
                     <span className="text-[10px] font-bold text-[#8C9EA8] uppercase tracking-wider">
@@ -114,10 +114,10 @@ export function SevenPillarsSection() {
                   </div>
 
                   <div className="flex items-center gap-3 mb-2">
-                    <div className="w-8 h-8 rounded-lg bg-[#E8F3ED] text-[#0A5A42] flex items-center justify-center shrink-0 group-hover:bg-[#0A5A42] group-hover:text-white transition-colors duration-200">
+                    <div className="w-8 h-8 rounded-lg bg-[#E7F2ED] text-[#073B32] flex items-center justify-center shrink-0 group-hover:bg-[#073B32] group-hover:text-white transition-colors duration-200">
                       <Icon size={16} />
                     </div>
-                    <h3 className="text-base font-bold text-[#142C3E] font-heading group-hover:text-[#0A5A42] transition-colors">
+                    <h3 className="text-base font-bold text-[#17211E] font-heading group-hover:text-[#073B32] transition-colors">
                       {p.title}
                     </h3>
                   </div>
@@ -132,9 +132,9 @@ export function SevenPillarsSection() {
         </div>
 
         {/* Bottom Curriculum Callout */}
-        <div className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E2EBE5] flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm">
+        <div className="p-6 sm:p-7 rounded-2xl bg-white border border-[#DCE5E0] flex flex-col sm:flex-row sm:items-center justify-between gap-4 shadow-sm">
           <div>
-            <h4 className="text-sm sm:text-base font-bold text-[#142C3E] font-heading mb-1">
+            <h4 className="text-sm sm:text-base font-bold text-[#17211E] font-heading mb-1">
               Master the 7 Pillars in Your Household or Campus
             </h4>
             <p className="text-xs text-[#4F615A]">
@@ -143,7 +143,7 @@ export function SevenPillarsSection() {
           </div>
           <Link
             href="/life-strategist"
-            className="inline-flex items-center justify-center gap-2 py-3 px-5 rounded-xl bg-[#0A5A42] hover:bg-[#11A778] text-white font-bold text-xs sm:text-sm transition-all duration-200 shadow-xs shrink-0 group/btn"
+            className="inline-flex items-center justify-center gap-2 py-3 px-5 rounded-xl bg-[#073B32] hover:bg-[#0FA878] text-white font-bold text-xs sm:text-sm transition-all duration-200 shadow-xs shrink-0 group/btn"
           >
             <span>Explore Life Strategist Curriculum</span>
             <ArrowRight size={14} className="group-hover/btn:translate-x-1 transition-transform duration-200" />

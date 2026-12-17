@@ -6,7 +6,7 @@ import { SectionBadge } from '@/components/shared/SectionBadge'
 
 export function CommunityReferEarnSection() {
   return (
-    <section className="section-institutional bg-[#EAF3EC] scroll-mt-24" id="refer-earn">
+    <section className="section-institutional bg-[#E7F2ED] scroll-mt-24" id="refer-earn">
       <div className="container">
         <div className="section-title-wrap max-w-3xl">
           <SectionBadge>Community Ecosystem</SectionBadge>
@@ -20,13 +20,13 @@ export function CommunityReferEarnSection() {
           {communityEcosystem.map((item, idx) => (
             <div key={idx} className="institutional-card p-6 flex flex-col justify-between">
               <div>
-                <span className="text-xs font-mono font-bold text-[#1F5138] uppercase tracking-wider block mb-2">
+                <span className="text-xs font-mono font-bold text-[#073B32] uppercase tracking-wider block mb-2">
                   {item.role}
                 </span>
-                <h4 className="text-base font-bold text-[#172B3A] mb-2">{item.title}</h4>
+                <h4 className="text-base font-bold text-[#17211E] mb-2">{item.title}</h4>
                 <p className="text-xs text-[#4F615A] leading-relaxed mb-4">{item.desc}</p>
               </div>
-              <div className="border-t border-[#E2EBE5] pt-3 text-[11px] font-semibold text-[#1F5138]">
+              <div className="border-t border-[#DCE5E0] pt-3 text-[11px] font-semibold text-[#073B32]">
                 Regulatory-compliant protocol
               </div>
             </div>

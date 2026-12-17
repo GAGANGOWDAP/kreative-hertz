@@ -88,7 +88,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   colorScheme: 'light',
-  themeColor: '#1F5138',
+  themeColor: '#073B32',
   width: 'device-width',
   initialScale: 1,
   maximumScale: 5
@@ -100,8 +100,8 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html lang="en" className={`${plusJakartaSans.variable} ${dmSans.variable}`}>
-      <body className="antialiased selection:bg-[#EAF3EC] selection:text-[#1F5138] font-sans">
+    <html lang="en" data-scroll-behavior="smooth" className={`${plusJakartaSans.variable} ${dmSans.variable}`}>
+      <body className="antialiased selection:bg-[#E7F2ED] selection:text-[#073B32] font-sans">
         {children}
       </body>
     </html>

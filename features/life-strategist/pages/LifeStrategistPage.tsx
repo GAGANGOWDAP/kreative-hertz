@@ -23,12 +23,12 @@ export function LifeStrategistPage() {
   return (
     <PageShell>
       {/* 1. Hero & Dedicated Topic Directory */}
-      <section className="section-hero-fullscreen bg-[#F7FAF8] border-b border-[#E2EBE5]">
+      <section className="section-hero-fullscreen bg-[#F6F8F6] border-b border-[#DCE5E0]">
         <HeroBackground />
         <div className="relative z-10 container max-w-5xl mx-auto flex flex-col justify-center px-4 sm:px-6">
           <SectionBadge>Financial Education & Habits</SectionBadge>
-          <h1 className="h1 mb-3 text-[#172B3A] font-heading">LIFE STRATEGIST</h1>
-          <p className="text-xs font-mono font-bold text-[#1F5138] uppercase tracking-wider mb-3">
+          <h1 className="h1 mb-3 text-[#17211E] font-heading">LIFE STRATEGIST</h1>
+          <p className="text-xs font-mono font-bold text-[#073B32] uppercase tracking-wider mb-3">
             Learn · Plan · Grow
           </p>
           <p className="text-sm text-[#4F615A] leading-relaxed max-w-3xl mb-6">
@@ -36,18 +36,18 @@ export function LifeStrategistPage() {
           </p>
 
           {/* Dedicated Sub-Navigation & Directory Cards */}
-          <div className="pt-6 border-t border-[#E2EBE5]">
-            <div className="text-[11px] font-bold text-[#1F5138] uppercase tracking-wider mb-3">
+          <div className="pt-6 border-t border-[#DCE5E0]">
+            <div className="text-[11px] font-bold text-[#073B32] uppercase tracking-wider mb-3">
               Curriculum & Strategic Areas
             </div>
             <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
               <a
                 href="#mindset"
-                className="institutional-card p-4 hover:border-[#1F5138] hover:bg-[#EAF3EC]/30 transition-all group"
+                className="institutional-card p-4 hover:border-[#073B32] hover:bg-[#E7F2ED]/30 transition-all group"
               >
                 <div className="flex items-center justify-between mb-1.5">
-                  <span className="text-xs font-bold text-[#172B3A] group-hover:text-[#1F5138]">Mindset (Vision)</span>
-                  <ArrowRight size={13} className="text-[#1F5138] group-hover:translate-x-0.5 transition-transform" />
+                  <span className="text-xs font-bold text-[#17211E] group-hover:text-[#073B32]">Mindset (Vision)</span>
+                  <ArrowRight size={13} className="text-[#073B32] group-hover:translate-x-0.5 transition-transform" />
                 </div>
                 <p className="text-[11px] text-[#4F615A] leading-snug">
                   Long-term compounding, emotional discipline, and resisting speculative market hype.
@@ -56,11 +56,11 @@ export function LifeStrategistPage() {
 
               <a
                 href="#moral"
-                className="institutional-card p-4 hover:border-[#1F5138] hover:bg-[#EAF3EC]/30 transition-all group"
+                className="institutional-card p-4 hover:border-[#073B32] hover:bg-[#E7F2ED]/30 transition-all group"
               >
                 <div className="flex items-center justify-between mb-1.5">
-                  <span className="text-xs font-bold text-[#172B3A] group-hover:text-[#1F5138]">Moral (Fiduciary)</span>
-                  <ArrowRight size={13} className="text-[#1F5138] group-hover:translate-x-0.5 transition-transform" />
+                  <span className="text-xs font-bold text-[#17211E] group-hover:text-[#073B32]">Moral (Fiduciary)</span>
+                  <ArrowRight size={13} className="text-[#073B32] group-hover:translate-x-0.5 transition-transform" />
                 </div>
                 <p className="text-[11px] text-[#4F615A] leading-snug">
                   Ethics, transparency, and aligning decisions with suitability over commissions.
@@ -69,11 +69,11 @@ export function LifeStrategistPage() {
 
               <a
                 href="#awareness"
-                className="institutional-card p-4 hover:border-[#1F5138] hover:bg-[#EAF3EC]/30 transition-all group"
+                className="institutional-card p-4 hover:border-[#073B32] hover:bg-[#E7F2ED]/30 transition-all group"
               >
                 <div className="flex items-center justify-between mb-1.5">
-                  <span className="text-xs font-bold text-[#172B3A] group-hover:text-[#1F5138]">Awareness (Clarity)</span>
-                  <ArrowRight size={13} className="text-[#1F5138] group-hover:translate-x-0.5 transition-transform" />
+                  <span className="text-xs font-bold text-[#17211E] group-hover:text-[#073B32]">Awareness (Clarity)</span>
+                  <ArrowRight size={13} className="text-[#073B32] group-hover:translate-x-0.5 transition-transform" />
                 </div>
                 <p className="text-[11px] text-[#4F615A] leading-snug">
                   Reading contract fine print, room rent limits, pre-existing clauses, and hidden costs.
@@ -82,11 +82,11 @@ export function LifeStrategistPage() {
 
               <a
                 href="#pillars"
-                className="institutional-card p-4 hover:border-[#1F5138] hover:bg-[#EAF3EC]/30 transition-all group"
+                className="institutional-card p-4 hover:border-[#073B32] hover:bg-[#E7F2ED]/30 transition-all group"
               >
                 <div className="flex items-center justify-between mb-1.5">
-                  <span className="text-xs font-bold text-[#172B3A] group-hover:text-[#1F5138]">7 Pillars of Literacy</span>
-                  <ArrowRight size={13} className="text-[#1F5138] group-hover:translate-x-0.5 transition-transform" />
+                  <span className="text-xs font-bold text-[#17211E] group-hover:text-[#073B32]">7 Pillars of Literacy</span>
+                  <ArrowRight size={13} className="text-[#073B32] group-hover:translate-x-0.5 transition-transform" />
                 </div>
                 <p className="text-[11px] text-[#4F615A] leading-snug">
                   Earn, Save, Protect, Invest, Borrow, Plan, and Review — the personal finance cycle.
@@ -98,7 +98,7 @@ export function LifeStrategistPage() {
       </section>
 
       {/* 2. Educational Pillars Section */}
-      <section className="section-institutional bg-[#F7FAF8]" id="pillars-framework">
+      <section className="section-institutional bg-[#F6F8F6]" id="pillars-framework">
         <div className="container">
           <div className="section-title-wrap max-w-3xl">
             <SectionBadge>Educational Pillars</SectionBadge>
@@ -109,15 +109,15 @@ export function LifeStrategistPage() {
             <div className="flex flex-wrap gap-3">
               <Link
                 href="/knowledge-hub/sip-compounding-wealth-creation"
-                className="text-xs font-semibold text-[#1F5138] hover:underline flex items-center gap-1"
+                className="text-xs font-semibold text-[#073B32] hover:underline flex items-center gap-1"
               >
                 <span>Read Mindset Case Study (SIP Compounding)</span>
                 <ArrowRight size={12} />
               </Link>
-              <span className="text-[#CAD9D0]">•</span>
+              <span className="text-[#DCE5E0]">•</span>
               <Link
                 href="/wealth-architect#gap-analysis"
-                className="text-xs font-semibold text-[#1F5138] hover:underline flex items-center gap-1"
+                className="text-xs font-semibold text-[#073B32] hover:underline flex items-center gap-1"
               >
                 <span>Run Awareness Gap Evaluation</span>
                 <ArrowRight size={12} />
@@ -133,7 +133,7 @@ export function LifeStrategistPage() {
       <CollegeProgramsSection />
 
       {/* 4. 7 Pillars Section */}
-      <section className="section-institutional bg-[#F7FAF8] border-b border-[#E2EBE5] scroll-mt-28" id="pillars">
+      <section className="section-institutional bg-[#F6F8F6] border-b border-[#DCE5E0] scroll-mt-28" id="pillars">
         <div className="container">
           <div className="section-title-wrap max-w-3xl">
             <SectionBadge>7 Pillars</SectionBadge>
@@ -143,7 +143,7 @@ export function LifeStrategistPage() {
             </p>
             <Link
               href="/wealth-architect"
-              className="text-xs font-bold text-[#1F5138] hover:underline inline-flex items-center gap-1"
+              className="text-xs font-bold text-[#073B32] hover:underline inline-flex items-center gap-1"
             >
               <span>Explore 15 Financial Services Aligned with These Pillars</span>
               <ArrowRight size={12} />
@@ -153,20 +153,20 @@ export function LifeStrategistPage() {
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
             {personalFinanceAwareness.map((p, i) => (
               <div key={i} className="institutional-card p-5">
-                <span className="text-[11px] font-mono font-bold text-[#1F5138] block mb-1">
+                <span className="text-[11px] font-mono font-bold text-[#073B32] block mb-1">
                   PILLAR 0{i + 1}
                 </span>
-                <h3 className="text-lg font-bold text-[#172B3A] mb-1">{p.pillar}</h3>
-                <div className="text-xs font-semibold text-[#1F5138] mb-2">{p.tagline}</div>
+                <h3 className="text-lg font-bold text-[#17211E] mb-1">{p.pillar}</h3>
+                <div className="text-xs font-semibold text-[#073B32] mb-2">{p.tagline}</div>
                 <p className="text-xs text-[#4F615A] leading-relaxed">{p.desc}</p>
               </div>
             ))}
           </div>
 
           {/* Action CTA */}
-          <div className="mt-8 pt-6 border-t border-[#E2EBE5] flex flex-wrap items-center justify-between gap-4">
+          <div className="mt-8 pt-6 border-t border-[#DCE5E0] flex flex-wrap items-center justify-between gap-4">
             <div>
-              <strong className="text-sm text-[#172B3A] block">Want to evaluate your own 7-pillar standing?</strong>
+              <strong className="text-sm text-[#17211E] block">Want to evaluate your own 7-pillar standing?</strong>
               <p className="text-xs text-[#4F615A]">Schedule a diagnostic session with Karthik R.</p>
             </div>
             <Link href="/book-session" className="btn-primary text-xs py-2.5 px-5">

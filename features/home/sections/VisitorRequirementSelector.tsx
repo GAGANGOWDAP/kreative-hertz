@@ -79,12 +79,12 @@ export function VisitorRequirementSelector() {
   }
 
   return (
-    <section className="section-institutional bg-[#FFFFFF] border-b border-[#E2EBE5]">
+    <section className="section-institutional bg-[#FFFFFF] border-b border-[#DCE5E0]">
       <div className="container">
         <div className="section-title-wrap max-w-3xl mb-4 sm:mb-6">
           <SectionBadge>Requirement Pathways</SectionBadge>
           <h2 className="h2 mb-2 sm:mb-3">How Can We Help You Today?</h2>
-          <p className="text-xs sm:text-sm text-[#2B2A29]/75">
+          <p className="text-xs sm:text-sm text-[#17211E]/75">
             Select your immediate objective to discover relevant solutions, transparent audits, and structured advisory pathways.
           </p>
         </div>
@@ -99,10 +99,10 @@ export function VisitorRequirementSelector() {
             <Link
               key={pathway.id}
               href={pathway.link}
-              className="w-[82vw] sm:w-[320px] lg:w-auto shrink-0 snap-center lg:shrink group flex flex-col bg-white rounded-2xl border border-[#E2EBE5] shadow-[0_2px_12px_rgba(20,44,62,0.05)] hover:shadow-[0_16px_36px_rgba(20,44,62,0.12)] hover:border-[#0A5A42]/35 transition-all duration-300 overflow-hidden hover:-translate-y-1 h-full"
+              className="w-[82vw] sm:w-[320px] lg:w-auto shrink-0 snap-center lg:shrink group flex flex-col bg-white rounded-2xl border border-[#DCE5E0] shadow-[0_2px_12px_rgba(20,44,62,0.05)] hover:shadow-[0_16px_36px_rgba(20,44,62,0.12)] hover:border-[#073B32]/35 transition-all duration-300 overflow-hidden hover:-translate-y-1 h-full"
             >
               {/* Top: Tailored Authentic Photography */}
-              <div className="relative aspect-[16/11] w-full overflow-hidden bg-[#E8F3ED]">
+              <div className="relative aspect-[16/11] w-full overflow-hidden bg-[#E7F2ED]">
                 <Image
                   src={getAssetPath(pathway.image)}
                   alt={pathway.title}
@@ -111,12 +111,12 @@ export function VisitorRequirementSelector() {
                   className="object-cover group-hover:scale-105 group-hover:brightness-[1.03] transition-all duration-500 ease-out"
                 />
                 {/* Architectural gradient vignette */}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#142C3E]/45 via-transparent to-transparent pointer-events-none" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#17211E]/45 via-transparent to-transparent pointer-events-none" />
 
                 {/* Editorial Pillar Badge */}
                 <div className="absolute top-3 left-3 z-10">
-                  <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#142C3E]/85 backdrop-blur-md text-[10px] font-bold tracking-wider text-[#F7FAF8] uppercase border border-white/15 shadow-sm">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#11A778]" />
+                  <span className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-[#17211E]/85 backdrop-blur-md text-[10px] font-bold tracking-wider text-[#F6F8F6] uppercase border border-white/15 shadow-sm">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#0FA878]" />
                     {pathway.code}
                   </span>
                 </div>
@@ -125,29 +125,29 @@ export function VisitorRequirementSelector() {
               {/* Bottom: Card Body Details */}
               <div className="p-4 sm:p-5 flex flex-col flex-1 justify-between bg-white">
                 <div>
-                  <span className="text-[11px] font-bold text-[#0A5A42] uppercase tracking-wider block mb-1">
+                  <span className="text-[11px] font-bold text-[#073B32] uppercase tracking-wider block mb-1">
                     {pathway.tagline}
                   </span>
-                  <h3 className="text-base sm:text-lg font-bold text-[#142C3E] mb-1.5 group-hover:text-[#0A5A42] transition-colors font-heading leading-snug">
+                  <h3 className="text-base sm:text-lg font-bold text-[#17211E] mb-1.5 group-hover:text-[#073B32] transition-colors font-heading leading-snug">
                     {pathway.title}
                   </h3>
-                  <p className="text-xs text-[#2B2A29]/75 leading-relaxed mb-3.5 line-clamp-2">
+                  <p className="text-xs text-[#17211E]/75 leading-relaxed mb-3.5 line-clamp-2">
                     {pathway.description}
                   </p>
                   <div className="space-y-1.5 mb-4">
                     {pathway.highlights.map((h, i) => (
-                      <div key={i} className="text-[11.5px] text-[#2B2A29] flex items-center gap-2">
-                        <span className="w-1.5 h-1.5 rounded-full bg-[#11A778] shrink-0" />
-                        <span className="font-medium text-[#2B2A29]/90">{h}</span>
+                      <div key={i} className="text-[11.5px] text-[#17211E] flex items-center gap-2">
+                        <span className="w-1.5 h-1.5 rounded-full bg-[#0FA878] shrink-0" />
+                        <span className="font-medium text-[#17211E]/90">{h}</span>
                       </div>
                     ))}
                   </div>
                 </div>
 
                 {/* Directing Action CTA */}
-                <div className="border-t border-[#E2EBE5] pt-3.5 mt-auto flex items-center justify-between text-xs font-bold text-[#0A5A42] group-hover:text-[#11A778] transition-colors">
+                <div className="border-t border-[#DCE5E0] pt-3.5 mt-auto flex items-center justify-between text-xs font-bold text-[#073B32] group-hover:text-[#0FA878] transition-colors">
                   <span>{pathway.actionText}</span>
-                  <ArrowRight size={14} className="text-[#11A778] group-hover:translate-x-1.5 transition-transform duration-200" />
+                  <ArrowRight size={14} className="text-[#0FA878] group-hover:translate-x-1.5 transition-transform duration-200" />
                 </div>
               </div>
             </Link>
@@ -160,7 +160,7 @@ export function VisitorRequirementSelector() {
             <button
               key={i}
               onClick={() => scrollToIndex(i)}
-              className={`h-1.5 rounded-full transition-all duration-300 ${activeCard === i ? 'w-6 bg-[#0A5A42]' : 'w-2 bg-[#CAD9D0]'
+              className={`h-1.5 rounded-full transition-all duration-300 ${activeCard === i ? 'w-6 bg-[#073B32]' : 'w-2 bg-[#DCE5E0]'
                 }`}
               aria-label={`Go to pathway card ${i + 1}`}
             />

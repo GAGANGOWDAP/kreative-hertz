@@ -37,7 +37,7 @@ export function MegaMenu({ onClose }: MegaMenuProps) {
                       {getServiceIcon(svc.icon)}
                     </div>
                     <div className="mega-menu-text-wrap">
-                      <div className="mega-menu-item-title group-hover:text-[#0A5A42]">
+                      <div className="mega-menu-item-title group-hover:text-[#073B32]">
                         {svc.title}
                       </div>
                       <div className="mega-menu-item-desc">{svc.desc}</div>
@@ -53,13 +53,13 @@ export function MegaMenu({ onClose }: MegaMenuProps) {
       {/* Mega Menu Institutional Bottom Bar */}
       <div className="mega-menu-bottom-bar">
         <div className="flex items-center gap-2 text-xs text-[#4F615A]">
-          <Shield size={14} className="text-[#0A5A42]" />
+          <Shield size={14} className="text-[#073B32]" />
           <span>Fiduciary Standard: Independent diagnostic review with zero proprietary product bias.</span>
         </div>
         <Link
           href="/wealth-architect"
           onClick={onClose}
-          className="text-xs font-bold text-[#0A5A42] hover:text-[#1F5138] inline-flex items-center gap-1 group"
+          className="text-xs font-bold text-[#073B32] hover:text-[#073B32] inline-flex items-center gap-1 group"
         >
           <span>View All 15 Services</span>
           <ArrowRight size={13} className="group-hover:translate-x-0.5 transition-transform" />

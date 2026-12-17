@@ -84,13 +84,13 @@ export function FinancialSolutionsGrid() {
   ]
 
   return (
-    <section className="section-institutional py-12 sm:py-16 bg-[#FFFFFF] border-b border-[#E2EBE5] scroll-mt-28" id="financial-solutions">
+    <section className="section-institutional py-12 sm:py-16 bg-[#FFFFFF] border-b border-[#DCE5E0] scroll-mt-28" id="financial-solutions">
       <div className="container max-w-6xl mx-auto px-4 sm:px-6">
         {/* Section Header */}
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-8 sm:mb-10">
           <div className="max-w-2xl">
             <SectionBadge>Structured Solutions</SectionBadge>
-            <h2 className="text-2xl sm:text-3xl lg:text-[36px] font-bold text-[#142C3E] font-heading tracking-tight mb-2 sm:mb-3">
+            <h2 className="text-2xl sm:text-3xl lg:text-[36px] font-bold text-[#17211E] font-heading tracking-tight mb-2 sm:mb-3">
               Four Core Financial Disciplines
             </h2>
             <p className="text-sm sm:text-base text-[#4F615A] leading-relaxed">
@@ -100,7 +100,7 @@ export function FinancialSolutionsGrid() {
 
           <Link
             href="/services"
-            className="hidden md:inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#0A5A42] hover:text-[#11A778] transition-colors group shrink-0"
+            className="hidden md:inline-flex items-center gap-2 text-xs sm:text-sm font-semibold text-[#073B32] hover:text-[#0FA878] transition-colors group shrink-0"
           >
             <span>Explore All 15 Services Directory</span>
             <ArrowRight size={15} className="group-hover:translate-x-1 transition-transform duration-200" />
@@ -130,7 +130,7 @@ export function FinancialSolutionsGrid() {
         <div className="mt-8 text-center md:hidden">
           <Link
             href="/services"
-            className="inline-flex items-center gap-2 text-xs font-bold text-[#0A5A42] hover:text-[#11A778] transition-colors"
+            className="inline-flex items-center gap-2 text-xs font-bold text-[#073B32] hover:text-[#0FA878] transition-colors"
           >
             <span>Explore All 15 Services Directory</span>
             <ArrowRight size={14} />

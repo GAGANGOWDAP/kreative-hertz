@@ -11,7 +11,7 @@ export interface PageShellProps {
 
 export function PageShell({ children }: PageShellProps) {
   return (
-    <div className="min-h-screen flex flex-col bg-[#F7FAF8]">
+    <div className="min-h-screen flex flex-col bg-[#F6F8F6]">
       <Navbar />
       <main className="flex-1">{children}</main>
       <Footer />

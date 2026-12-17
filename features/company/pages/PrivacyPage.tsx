@@ -19,7 +19,7 @@ import {
 export function PrivacyPage() {
   return (
     <PageShell>
-      <section className="section-institutional bg-[#FFFFFF] border-b border-[#E2EBE5]">
+      <section className="section-institutional bg-[#FFFFFF] border-b border-[#DCE5E0]">
         <div className="container max-w-3xl">
           <SectionBadge>Legal & Compliance</SectionBadge>
           <h1 className="h1 mb-2">Privacy Policy</h1>
@@ -29,33 +29,33 @@ export function PrivacyPage() {
         </div>
       </section>
 
-      <section className="section-institutional bg-[#F7FAF8]">
-        <div className="container max-w-3xl prose text-xs text-[#2B2A29] leading-relaxed space-y-4">
-          <div className="p-3 rounded border border-[#CAD9D0] bg-[#FFFFFF] text-xs font-semibold text-[#1F5138]">
+      <section className="section-institutional bg-[#F6F8F6]">
+        <div className="container max-w-3xl prose text-xs text-[#17211E] leading-relaxed space-y-4">
+          <div className="p-3 rounded border border-[#DCE5E0] bg-[#FFFFFF] text-xs font-semibold text-[#073B32]">
             Effective Date: June 2022 | Last Updated: November 2026.
           </div>
 
-          <h2 className="text-sm font-bold text-[#172B3A]">1. Information Collection</h2>
+          <h2 className="text-sm font-bold text-[#17211E]">1. Information Collection</h2>
           <p>
             When coordinating consultations, financial gap audits, or workshop enrollments, Kreative Hertz collects personal contact information (name, email address, telephone number, city) and information voluntarily provided regarding financial arrangements.
           </p>
 
-          <h2 className="text-sm font-bold text-[#172B3A]">2. Use of Information</h2>
+          <h2 className="text-sm font-bold text-[#17211E]">2. Use of Information</h2>
           <p>
             Client details are used strictly to coordinate requested callback sessions, conduct gap analyses, and deliver personalized advisory communications. We do not sell, rent, or distribute personal data to third-party telemarketing databases.
           </p>
 
-          <h2 className="text-sm font-bold text-[#172B3A]">3. Data Security</h2>
+          <h2 className="text-sm font-bold text-[#17211E]">3. Data Security</h2>
           <p>
             We implement reasonable organizational and technical protocols to prevent unauthorized access or disclosure of client documents. Copies of existing policies submitted for gap audits are handled with strict fiduciary confidentiality.
           </p>
 
-          <h2 className="text-sm font-bold text-[#172B3A]">4. Third-Party Financial Institutions</h2>
+          <h2 className="text-sm font-bold text-[#17211E]">4. Third-Party Financial Institutions</h2>
           <p>
             Where a client explicitly instructs us to facilitate an application (such as an insurance proposal or bank loan), client data is submitted solely to the authorized underwriting institution with prior client consent.
           </p>
 
-          <h2 className="text-sm font-bold text-[#172B3A]">5. Contact</h2>
+          <h2 className="text-sm font-bold text-[#17211E]">5. Contact</h2>
           <p>
             Inquiries regarding personal information handling may be addressed to <strong>fulfil@kreativehertz.in</strong>.
           </p>

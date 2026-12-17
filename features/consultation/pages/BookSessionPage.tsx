@@ -20,7 +20,7 @@ import { BookSessionSection } from '@/features/consultation/components/BookSessi
 export function BookSessionPage() {
   return (
     <PageShell>
-      <section className="section-institutional bg-[#FFFFFF] border-b border-[#E2EBE5]">
+      <section className="section-institutional bg-[#FFFFFF] border-b border-[#DCE5E0]">
         <div className="container max-w-3xl">
           <SectionBadge>Advisory Intake</SectionBadge>
           <h1 className="h1 mb-2">Book a Personal Session</h1>
@@ -30,7 +30,7 @@ export function BookSessionPage() {
         </div>
       </section>
 
-      <section className="section-institutional bg-[#F7FAF8]">
+      <section className="section-institutional bg-[#F6F8F6]">
         <div className="container max-w-3xl">
           <BookSessionSection />
         </div>

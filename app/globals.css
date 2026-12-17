@@ -5,40 +5,40 @@
     /* =========================================================
        OFFICIAL KREATIVE HERTZ ENTERPRISE COLOR SYSTEM
        Primary distribution:
-       - Warm White: 55% (#F7FAF8)
-       - Forest Green: 22% (#0A5A42) - Dominant brand identity
-       - Deep Navy: 15% (#142C3E) - Headings & Footer
-       - Emerald Green: 8% (#11A778) - Interactive & Accent states
+       - Warm White: 55% (#F6F8F6)
+       - Forest Green: 22% (#073B32) - Dominant brand identity
+       - Deep Navy: 15% (#17211E) - Headings & Footer
+       - Emerald Green: 8% (#0FA878) - Interactive & Accent states
        Supporting:
-       - Soft Mint: #E8F3ED
-       - Charcoal: #2B2A29
+       - Soft Mint: #E7F2ED
+       - Charcoal: #17211E
        - Pure White: #FFFFFF
        ========================================================= */
-    --color-primary: #0A5A42;
+    --color-primary: #073B32;
     /* Forest Green - primary action & brand */
-    --color-primary-hover: #11A778;
+    --color-primary-hover: #0FA878;
     /* Emerald Green hover */
-    --color-accent: #11A778;
+    --color-accent: #0FA878;
     /* Emerald Green - focus, active link, interactive */
-    --color-heading: #142C3E;
+    --color-heading: #17211E;
     /* Deep Navy - titles & high-contrast headings */
-    --color-bg-page: #F7FAF8;
+    --color-bg-page: #F6F8F6;
     /* Warm White - institutional background (55%) */
     --color-bg-surface: #FFFFFF;
     /* Pure White - cards & interactive containers */
-    --color-bg-subtle: #E8F3ED;
+    --color-bg-subtle: #E7F2ED;
     /* Soft Mint - subtle structural demarcation */
-    --color-text-body: #2B2A29;
+    --color-text-body: #17211E;
     /* Charcoal - primary reading body text */
     --color-text-muted: #4F615A;
     /* Secondary / meta text */
-    --color-info: #142C3E;
+    --color-info: #17211E;
     /* Deep Navy */
 
     /* Borders */
-    --color-border-subtle: #E2EBE5;
-    --color-border-medium: #CAD9D0;
-    --color-border-strong: #0A5A42;
+    --color-border-subtle: #DCE5E0;
+    --color-border-medium: #DCE5E0;
+    --color-border-strong: #073B32;
 
     /* Enterprise Restrained Elevation */
     --elevation-card: 0 1px 3px rgba(20, 44, 62, 0.05), 0 1px 2px rgba(20, 44, 62, 0.03);
@@ -360,7 +360,7 @@
   left: 0;
   right: 0;
   z-index: 50;
-  background-color: #F7FAF8;
+  background-color: #F6F8F6;
   border-bottom: 1px solid var(--color-border-subtle);
   box-shadow: 0 1px 4px rgba(23, 43, 58, 0.04);
   transition: background-color 300ms ease,
@@ -392,7 +392,7 @@
 .brand-crest {
   width: 44px;
   height: 44px;
-  background: #0A382A;
+  background: #073B32;
   border-radius: 8px;
   border: 1.5px solid var(--color-accent);
   display: flex;
@@ -458,7 +458,7 @@
    - Very soft shadow
    ========================================================= */
 .site-header.is-scrolled {
-  background-color: #F7FAF8;
+  background-color: #F6F8F6;
   backdrop-filter: none;
   -webkit-backdrop-filter: none;
   border-bottom: 1px solid rgba(10, 90, 66, 0.16);
@@ -570,7 +570,7 @@
   font-size: 0.9375rem;
   font-weight: 500;
   color: var(--color-heading);
-  /* Deep Navy #172B3A / Charcoal */
+  /* Deep Navy #17211E / Charcoal */
   transition: color 0.15s ease;
   position: relative;
   padding: 10px 0;
@@ -603,7 +603,7 @@
 .nav-anchor-item:hover,
 .nav-link:hover {
   color: var(--color-accent);
-  /* Emerald Green #159568 hover */
+  /* Emerald Green #0FA878 hover */
 }
 
 .nav-anchor-item:hover::after,
@@ -634,7 +634,7 @@
   padding: 0 20px;
   border-radius: 6px;
   background-color: var(--color-primary);
-  /* Forest Green #1F5138 */
+  /* Forest Green #073B32 */
   color: #FFFFFF;
   font-family: var(--font-body);
   font-size: 0.9375rem;
@@ -653,7 +653,7 @@
 
 .btn-header-cta:hover {
   background-color: var(--color-primary-hover);
-  /* Emerald Green #159568 */
+  /* Emerald Green #0FA878 */
   color: #FFFFFF;
   box-shadow: 0 4px 12px rgba(21, 149, 104, 0.3);
 }
@@ -714,7 +714,7 @@
   padding: 12px 24px;
   border-radius: 6px;
   background-color: var(--color-primary);
-  /* Forest Green #1F5138 */
+  /* Forest Green #073B32 */
   color: #FFFFFF;
   font-family: var(--font-body);
   font-size: var(--font-size-button);
@@ -729,7 +729,7 @@
 
 .btn-primary:hover {
   background-color: var(--color-primary-hover);
-  /* Emerald Green #159568 */
+  /* Emerald Green #0FA878 */
   color: #FFFFFF;
   box-shadow: 0 4px 12px rgba(21, 149, 104, 0.3);
 }
@@ -746,14 +746,14 @@
   padding: 12px 24px;
   border-radius: 6px;
   background-color: var(--color-bg-page);
-  /* Warm White #F7FAF8 */
+  /* Warm White #F6F8F6 */
   color: var(--color-primary);
-  /* Forest Green #1F5138 */
+  /* Forest Green #073B32 */
   font-family: var(--font-body);
   font-size: var(--font-size-button);
   font-weight: 600;
   border: 1.5px solid var(--color-primary);
-  /* Forest Green #1F5138 */
+  /* Forest Green #073B32 */
   cursor: pointer;
   transition: all 0.2s ease;
   text-decoration: none;
@@ -763,7 +763,7 @@
 .btn-secondary:hover {
   border-color: var(--color-primary);
   background-color: var(--color-primary);
-  /* Forest Green #1F5138 */
+  /* Forest Green #073B32 */
   color: #FFFFFF;
   box-shadow: 0 4px 12px rgba(31, 81, 56, 0.2);
 }
@@ -852,7 +852,7 @@
    ========================================================= */
 .site-footer {
   background-color: var(--color-heading);
-  /* Deep Navy #142C3E */
+  /* Deep Navy #17211E */
   color: #FFFFFF;
   border-top: 1px solid rgba(255, 255, 255, 0.1);
   padding: 64px 0 32px;
@@ -918,8 +918,8 @@
   width: 32px;
   height: 32px;
   border-radius: 6px;
-  background-color: #172B3A;
-  color: #11A778;
+  background-color: #17211E;
+  color: #0FA878;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -940,7 +940,7 @@
   justify-content: space-between;
   gap: 10px;
   padding: 10px 14px;
-  background-color: #172B3A;
+  background-color: #17211E;
   border: 1px solid rgba(17, 167, 120, 0.4);
   border-radius: 6px;
   text-decoration: none;
@@ -955,7 +955,7 @@
 
 .footer-regulatory-box {
   padding: 24px 28px;
-  background-color: #172B3A;
+  background-color: #17211E;
   /* Distinct, lighter navy container */
   border: 1px solid rgba(21, 149, 104, 0.3);
   /* Subtle Emerald Green accent border */
@@ -964,7 +964,7 @@
   font-family: var(--font-body);
   font-size: 0.8125rem;
   /* 13px */
-  color: #CAD9D0;
+  color: #DCE5E0;
   /* High contrast, comfortable reading */
   line-height: 1.68;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);

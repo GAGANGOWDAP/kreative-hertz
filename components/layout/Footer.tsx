@@ -37,10 +37,10 @@ export function Footer() {
   ]
 
   return (
-    <footer id="footer" className="footer-site bg-[#FFFFFF] text-[#1A1D1B] border-t border-[#E2EBE5]">
+    <footer id="footer" className="footer-site bg-[#FFFFFF] text-[#17211E] border-t border-[#DCE5E0]">
       <div className="container max-w-6xl mx-auto px-6 py-12 md:py-16">
         {/* TOP SECTION: 4 BALANCED INSTITUTIONAL COLUMNS */}
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 pb-10 border-b border-[#E2EBE5]">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-8 pb-10 border-b border-[#DCE5E0]">
           {/* Column 1: Brand Identity & Positioning (4 cols) */}
           <div className="lg:col-span-4 flex flex-col items-start">
             <Link
@@ -62,7 +62,7 @@ export function Footer() {
             </p>
 
             <div className="space-y-1.5 text-xs font-semibold">
-              <div className="flex items-center gap-2 text-[#0A5A42]">
+              <div className="flex items-center gap-2 text-[#073B32]">
                 <span className="text-[10px] text-[#5C6B64] uppercase tracking-wider font-mono">Process:</span>
                 {companyDetails.framework.map((fw, idx) => (
                   <React.Fragment key={idx}>
@@ -73,7 +73,7 @@ export function Footer() {
                   </React.Fragment>
                 ))}
               </div>
-              <div className="flex items-center gap-2 text-[#1A1D1B]">
+              <div className="flex items-center gap-2 text-[#17211E]">
                 <span className="text-[10px] text-[#5C6B64] uppercase tracking-wider font-mono">Pillars:</span>
                 {companyDetails.corePhilosophy.map((cp, idx) => (
                   <React.Fragment key={idx}>
@@ -89,7 +89,7 @@ export function Footer() {
 
           {/* Column 2: Quick Navigation (2 cols) */}
           <div className="lg:col-span-2">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#0A5A42] font-heading mb-4 flex items-center gap-1.5">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[#073B32] font-heading mb-4 flex items-center gap-1.5">
               <span>Quick Navigation</span>
             </h4>
             <ul className="space-y-2.5 text-xs">
@@ -97,7 +97,7 @@ export function Footer() {
                 <li key={item.href}>
                   <Link
                     href={item.href}
-                    className="text-[#2B2A29] hover:text-[#0A5A42] transition-colors font-body flex items-center gap-1.5"
+                    className="text-[#17211E] hover:text-[#073B32] transition-colors font-body flex items-center gap-1.5"
                   >
                     <span>{item.label}</span>
                   </Link>
@@ -108,7 +108,7 @@ export function Footer() {
 
           {/* Column 3: Financial Services & Programmes (3 cols) */}
           <div className="lg:col-span-3">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-[#0A5A42] font-heading mb-4">
+            <h4 className="text-xs font-bold uppercase tracking-wider text-[#073B32] font-heading mb-4">
               Financial Services
             </h4>
             <div className="space-y-4">
@@ -121,7 +121,7 @@ export function Footer() {
                     <li key={s.href}>
                       <Link
                         href={s.href}
-                        className="text-[#2B2A29] hover:text-[#0A5A42] transition-colors"
+                        className="text-[#17211E] hover:text-[#073B32] transition-colors"
                       >
                         {s.label}
                       </Link>
@@ -130,7 +130,7 @@ export function Footer() {
                 </ul>
               </div>
 
-              <div className="pt-2 border-t border-[#E2EBE5]">
+              <div className="pt-2 border-t border-[#DCE5E0]">
                 <span className="text-[10px] uppercase font-semibold text-[#5C6B64] tracking-wider block mb-2 font-mono">
                   Advisory Programmes
                 </span>
@@ -139,7 +139,7 @@ export function Footer() {
                     <li key={p.href}>
                       <Link
                         href={p.href}
-                        className="text-[#2B2A29] hover:text-[#0A5A42] transition-colors"
+                        className="text-[#17211E] hover:text-[#073B32] transition-colors"
                       >
                         {p.label}
                       </Link>
@@ -153,46 +153,46 @@ export function Footer() {
           {/* Column 4: Contact Information & Direct Desk (3 cols) */}
           <div className="lg:col-span-3 flex flex-col justify-between">
             <div>
-              <h4 className="text-xs font-bold uppercase tracking-wider text-[#0A5A42] font-heading mb-4">
+              <h4 className="text-xs font-bold uppercase tracking-wider text-[#073B32] font-heading mb-4">
                 Official Advisory Desk
               </h4>
               <div className="space-y-3 text-xs">
                 {/* Official Phone */}
                 <a
                   href={`tel:${companyDetails.phone}`}
-                  className="flex items-center gap-2.5 text-[#2B2A29] hover:text-[#0A5A42] transition-colors group"
+                  className="flex items-center gap-2.5 text-[#17211E] hover:text-[#073B32] transition-colors group"
                 >
-                  <div className="w-7 h-7 rounded bg-[#E8F3ED] border border-[#0A5A42]/20 flex items-center justify-center shrink-0 text-[#0A5A42] group-hover:bg-[#0A5A42] group-hover:text-white transition-colors">
+                  <div className="w-7 h-7 rounded bg-[#E7F2ED] border border-[#073B32]/20 flex items-center justify-center shrink-0 text-[#073B32] group-hover:bg-[#073B32] group-hover:text-white transition-colors">
                     <Phone className="w-3.5 h-3.5" />
                   </div>
                   <div>
                     <span className="text-[10px] text-[#5C6B64] block uppercase">Call Desk</span>
-                    <span className="font-semibold text-[#1A1D1B]">{companyDetails.phoneFormatted}</span>
+                    <span className="font-semibold text-[#17211E]">{companyDetails.phoneFormatted}</span>
                   </div>
                 </a>
 
                 {/* Official Email */}
                 <a
                   href={`mailto:${companyDetails.email}`}
-                  className="flex items-center gap-2.5 text-[#2B2A29] hover:text-[#0A5A42] transition-colors group"
+                  className="flex items-center gap-2.5 text-[#17211E] hover:text-[#073B32] transition-colors group"
                 >
-                  <div className="w-7 h-7 rounded bg-[#E8F3ED] border border-[#0A5A42]/20 flex items-center justify-center shrink-0 text-[#0A5A42] group-hover:bg-[#0A5A42] group-hover:text-white transition-colors">
+                  <div className="w-7 h-7 rounded bg-[#E7F2ED] border border-[#073B32]/20 flex items-center justify-center shrink-0 text-[#073B32] group-hover:bg-[#073B32] group-hover:text-white transition-colors">
                     <Mail className="w-3.5 h-3.5" />
                   </div>
                   <div>
                     <span className="text-[10px] text-[#5C6B64] block uppercase">Official Email</span>
-                    <span className="font-semibold text-[#1A1D1B]">{companyDetails.email}</span>
+                    <span className="font-semibold text-[#17211E]">{companyDetails.email}</span>
                   </div>
                 </a>
 
                 {/* Location */}
-                <div className="flex items-center gap-2.5 text-[#2B2A29]">
-                  <div className="w-7 h-7 rounded bg-[#E8F3ED] border border-[#0A5A42]/20 flex items-center justify-center shrink-0 text-[#0A5A42]">
+                <div className="flex items-center gap-2.5 text-[#17211E]">
+                  <div className="w-7 h-7 rounded bg-[#E7F2ED] border border-[#073B32]/20 flex items-center justify-center shrink-0 text-[#073B32]">
                     <MapPin className="w-3.5 h-3.5" />
                   </div>
                   <div>
                     <span className="text-[10px] text-[#5C6B64] block uppercase">Location</span>
-                    <span className="font-medium text-[#1A1D1B]">{companyDetails.location}</span>
+                    <span className="font-medium text-[#17211E]">{companyDetails.location}</span>
                     <span className="text-[11px] text-[#5C6B64] block mt-0.5">{companyDetails.workingHours}</span>
                   </div>
                 </div>
@@ -205,7 +205,7 @@ export function Footer() {
                 href={companyDetails.whatsappUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-xl bg-[#0A5A42] text-white hover:bg-[#084734] transition-all text-xs font-semibold shadow-xs"
+                className="inline-flex items-center justify-center gap-2 w-full px-4 py-2.5 rounded-xl bg-[#073B32] text-white hover:bg-[#073B32] transition-all text-xs font-semibold shadow-xs"
               >
                 <MessageCircle className="w-4 h-4 shrink-0" />
                 <span>WhatsApp Advisory Desk</span>
@@ -213,7 +213,7 @@ export function Footer() {
 
               <Link
                 href="/book-session"
-                className="inline-flex items-center justify-center gap-1.5 w-full text-xs font-semibold text-[#0A5A42] hover:text-[#11A778] transition-colors py-1"
+                className="inline-flex items-center justify-center gap-1.5 w-full text-xs font-semibold text-[#073B32] hover:text-[#0FA878] transition-colors py-1"
               >
                 <span>Book a Strategy Consultation</span>
                 <ArrowRight size={12} />
@@ -223,9 +223,9 @@ export function Footer() {
         </div>
 
         {/* REGULATORY & FIDUCIARY DISCLOSURE */}
-        <div className="my-5 px-4 py-3.5 sm:px-5 sm:py-4 rounded-xl bg-[#F7FAF8] border border-[#CAD9D0]">
-          <div className="flex items-center gap-2 mb-1.5 text-[#0A5A42] font-semibold text-xs tracking-wider uppercase">
-            <ShieldCheck className="w-4 h-4 text-[#0A5A42] shrink-0" />
+        <div className="my-5 px-4 py-3.5 sm:px-5 sm:py-4 rounded-xl bg-[#F6F8F6] border border-[#DCE5E0]">
+          <div className="flex items-center gap-2 mb-1.5 text-[#073B32] font-semibold text-xs tracking-wider uppercase">
+            <ShieldCheck className="w-4 h-4 text-[#073B32] shrink-0" />
             <span>Regulatory & Fiduciary Disclosure</span>
           </div>
           <p className="text-xs leading-relaxed text-[#3D4A44] max-w-none w-full">
@@ -234,7 +234,7 @@ export function Footer() {
         </div>
 
         {/* COPYRIGHT & LEGAL LINKS */}
-        <div className="pt-6 border-t border-[#E2EBE5] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#5C6B64]">
+        <div className="pt-6 border-t border-[#DCE5E0] flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-[#5C6B64]">
           <div>
             © {currentYear} {companyDetails.name}. All rights reserved. Complexity 2 Simplicity.
           </div>
@@ -244,7 +244,7 @@ export function Footer() {
               <Link
                 key={link.href}
                 href={link.href}
-                className="text-[#5C6B64] hover:text-[#0A5A42] transition-colors"
+                className="text-[#5C6B64] hover:text-[#073B32] transition-colors"
               >
                 {link.label}
               </Link>

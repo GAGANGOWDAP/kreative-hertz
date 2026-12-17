@@ -23,12 +23,12 @@ import { RealEstateSection } from '@/features/wealth-architect/components/RealEs
 export function WealthArchitectPage() {
   return (
     <PageShell>
-      <section className="section-hero-fullscreen bg-[#F7FAF8] border-b border-[#E2EBE5]">
+      <section className="section-hero-fullscreen bg-[#F6F8F6] border-b border-[#DCE5E0]">
         <HeroBackground />
         <div className="relative z-10 container max-w-4xl mx-auto flex flex-col justify-center px-4 sm:px-6">
           <SectionBadge>Technical Advisory</SectionBadge>
-          <h1 className="h1 mb-3 text-[#172B3A] font-heading">WEALTH ARCHITECT</h1>
-          <p className="text-xs font-mono font-bold text-[#1F5138] uppercase tracking-wider mb-3">
+          <h1 className="h1 mb-3 text-[#17211E] font-heading">WEALTH ARCHITECT</h1>
+          <p className="text-xs font-mono font-bold text-[#073B32] uppercase tracking-wider mb-3">
             Understand · Analyse · Strategise
           </p>
           <p className="text-sm text-[#4F615A] leading-relaxed">
@@ -37,7 +37,7 @@ export function WealthArchitectPage() {
         </div>
       </section>
 
-      <section className="section-institutional bg-[#F7FAF8]">
+      <section className="section-institutional bg-[#F6F8F6]">
         <div className="container">
           <div className="section-title-wrap max-w-3xl">
             <SectionBadge>Complete Directory</SectionBadge>
@@ -54,7 +54,7 @@ export function WealthArchitectPage() {
       <FinancialGapAnalysisSection />
       <RealEstateSection />
 
-      <section className="section-institutional bg-[#FFFFFF] border-t border-[#E2EBE5]">
+      <section className="section-institutional bg-[#FFFFFF] border-t border-[#DCE5E0]">
         <div className="container max-w-3xl text-center flex flex-col items-center">
           <h2 className="h2 mb-3 text-center">Coordinate a Portfolio Review</h2>
           <p className="text-xs text-[#4F615A] mb-6 max-w-xl mx-auto text-center">

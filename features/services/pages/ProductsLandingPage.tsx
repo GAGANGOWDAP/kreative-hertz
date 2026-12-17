@@ -60,7 +60,7 @@ export function ProductsLandingPage() {
 
   return (
     <PageShell>
-      <section className="section-hero-fullscreen bg-[#0A382A] border-b border-[#0A5A42]/30">
+      <section className="section-hero-fullscreen bg-[#073B32] border-b border-[#073B32]/30">
         <HeroBackground
           imageSrc="/images/hero-products.jpg"
           alt="Products & Structured Programmes"
@@ -68,21 +68,21 @@ export function ProductsLandingPage() {
         />
         <div className="relative z-10 container max-w-6xl mx-auto flex flex-col justify-center px-4 sm:px-6">
           <div className="max-w-2xl lg:max-w-xl xl:max-w-2xl text-left">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#0A5A42]/80 border border-[#11A778]/50 text-[#F7FAF8] text-xs font-semibold backdrop-blur-xs mb-3">
-              <span className="w-1.5 h-1.5 rounded-full bg-[#11A778]" />
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-[#073B32]/80 border border-[#0FA878]/50 text-[#F6F8F6] text-xs font-semibold backdrop-blur-xs mb-3">
+              <span className="w-1.5 h-1.5 rounded-full bg-[#0FA878]" />
               <span>Branded Offerings & Solutions</span>
             </div>
-            <h1 className="h1 mb-3 font-heading text-[#F7FAF8]">Products & Structured Programmes</h1>
-            <p className="text-xs font-mono font-bold text-[#11A778] uppercase tracking-wider mb-4">
+            <h1 className="h1 mb-3 font-heading text-[#F6F8F6]">Products & Structured Programmes</h1>
+            <p className="text-xs font-mono font-bold text-[#0FA878] uppercase tracking-wider mb-4">
               Transforming Complexity into Actionable Simplicity
             </p>
-            <p className="text-base text-[#E8F3ED] leading-relaxed max-w-xl mb-6">
+            <p className="text-base text-[#E7F2ED] leading-relaxed max-w-xl mb-6">
               Discover Kreative Hertz&apos;s proprietary frameworks, educational syllabi, and specialized advisory programmes designed for individuals, institutions, and corporate teams.
             </p>
             <div className="flex flex-wrap gap-3 items-center">
               <Link
                 href="/book-session"
-                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-[#11A778] hover:bg-[#0A5A42] text-white font-semibold text-xs shadow-[0_4px_16px_rgba(17,167,120,0.35)] border border-[#11A778] transition-all group"
+                className="inline-flex items-center justify-center gap-2 px-4 py-2.5 rounded-md bg-[#0FA878] hover:bg-[#073B32] text-white font-semibold text-xs shadow-[0_4px_16px_rgba(17,167,120,0.35)] border border-[#0FA878] transition-all group"
               >
                 <span>Schedule Program Discussion</span>
                 <ArrowRight size={14} className="group-hover:translate-x-0.5 transition-transform" />
@@ -92,30 +92,30 @@ export function ProductsLandingPage() {
         </div>
       </section>
 
-      <section className="section-institutional bg-[#F7FAF8]">
+      <section className="section-institutional bg-[#F6F8F6]">
         <div className="container">
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 mb-12">
             {products.map((prod, idx) => (
-              <div key={idx} className="institutional-card p-6 flex flex-col justify-between hover:border-[#1F5138] transition-all group">
+              <div key={idx} className="institutional-card p-6 flex flex-col justify-between hover:border-[#073B32] transition-all group">
                 <div>
-                  <span className="text-[10px] font-mono font-bold text-[#1F5138] uppercase tracking-wider block mb-2">
+                  <span className="text-[10px] font-mono font-bold text-[#073B32] uppercase tracking-wider block mb-2">
                     {prod.badge}
                   </span>
-                  <h3 className="text-xl font-bold text-[#172B3A] mb-2 font-heading group-hover:text-[#1F5138] transition-colors">
+                  <h3 className="text-xl font-bold text-[#17211E] mb-2 font-heading group-hover:text-[#073B32] transition-colors">
                     {prod.title}
                   </h3>
                   <p className="text-xs text-[#4F615A] leading-relaxed mb-4">
                     {prod.desc}
                   </p>
-                  <div className="pt-3 border-t border-[#E2EBE5] text-[11px] text-[#2B2A29] mb-4">
-                    <strong className="text-[#172B3A] block mb-0.5">Intended Audience:</strong>
+                  <div className="pt-3 border-t border-[#DCE5E0] text-[11px] text-[#17211E] mb-4">
+                    <strong className="text-[#17211E] block mb-0.5">Intended Audience:</strong>
                     <span>{prod.target}</span>
                   </div>
                 </div>
 
                 <Link
                   href={prod.href}
-                  className="btn-secondary w-full justify-center text-xs py-2 font-bold group-hover:border-[#1F5138] group-hover:text-[#1F5138]"
+                  className="btn-secondary w-full justify-center text-xs py-2 font-bold group-hover:border-[#073B32] group-hover:text-[#073B32]"
                 >
                   <span>Explore Offering</span>
                   <ArrowRight size={13} />

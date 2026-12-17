@@ -19,19 +19,19 @@ import {
 export function OurApproachPage() {
   return (
     <PageShell>
-      <section className="section-hero-fullscreen bg-[#F7FAF8] border-b border-[#E2EBE5]">
+      <section className="section-hero-fullscreen bg-[#F6F8F6] border-b border-[#DCE5E0]">
         <HeroBackground />
         <div className="relative z-10 container max-w-4xl mx-auto flex flex-col justify-center px-4 sm:px-6">
           <div className="flex items-center gap-2 text-xs text-[#4F615A] mb-3">
-            <Link href="/" className="hover:text-[#1F5138]">Home</Link>
+            <Link href="/" className="hover:text-[#073B32]">Home</Link>
             <span>/</span>
-            <Link href="/about" className="hover:text-[#1F5138]">About Us</Link>
+            <Link href="/about" className="hover:text-[#073B32]">About Us</Link>
             <span>/</span>
-            <span className="text-[#172B3A] font-semibold">Our Approach</span>
+            <span className="text-[#17211E] font-semibold">Our Approach</span>
           </div>
           <SectionBadge>Advisory Methodology</SectionBadge>
           <h1 className="h1 mb-3 font-heading">Our Fiduciary Advisory Approach</h1>
-          <p className="text-xs font-mono font-bold text-[#1F5138] uppercase tracking-wider mb-4">
+          <p className="text-xs font-mono font-bold text-[#073B32] uppercase tracking-wider mb-4">
             Don&apos;t Sell First. Educate First.
           </p>
           <p className="text-sm text-[#4F615A] leading-relaxed max-w-2xl">
@@ -40,18 +40,18 @@ export function OurApproachPage() {
         </div>
       </section>
 
-      <section className="section-institutional bg-[#F7FAF8]">
+      <section className="section-institutional bg-[#F6F8F6]">
         <div className="container max-w-4xl space-y-8">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             {strategyPillars.map((p) => (
               <div key={p.id} className="institutional-card p-6 flex flex-col justify-between">
                 <div>
-                  <div className="text-xs font-mono font-bold text-[#1F5138] mb-1">{p.badge}</div>
-                  <h3 className="text-lg font-bold text-[#172B3A] mb-1 font-heading">{p.title}</h3>
-                  <div className="text-xs font-semibold text-[#1F5138] mb-3">{p.subtitle}</div>
+                  <div className="text-xs font-mono font-bold text-[#073B32] mb-1">{p.badge}</div>
+                  <h3 className="text-lg font-bold text-[#17211E] mb-1 font-heading">{p.title}</h3>
+                  <div className="text-xs font-semibold text-[#073B32] mb-3">{p.subtitle}</div>
                   <p className="text-xs text-[#4F615A] leading-relaxed mb-4">{p.desc}</p>
                 </div>
-                <div className="border-t border-[#E2EBE5] pt-3 text-[11px] font-semibold text-[#1F5138]">
+                <div className="border-t border-[#DCE5E0] pt-3 text-[11px] font-semibold text-[#073B32]">
                   Actionable diagnostic deliverable
                 </div>
               </div>

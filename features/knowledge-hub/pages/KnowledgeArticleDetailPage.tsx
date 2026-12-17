@@ -22,12 +22,12 @@ export function KnowledgeArticleDetailPage({ article }: { article: KnowledgeArti
   return (
     <PageShell>
       {/* Article Header & Navigation */}
-      <section className="section-institutional bg-[#F7FAF8] border-b border-[#E2EBE5]">
+      <section className="section-institutional bg-[#F6F8F6] border-b border-[#DCE5E0]">
         <div className="container max-w-4xl">
           {/* Back Navigation Link */}
           <Link
             href="/knowledge-hub"
-            className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#0A5A42] hover:text-[#11A778] mb-4 transition-colors group"
+            className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#073B32] hover:text-[#0FA878] mb-4 transition-colors group"
           >
             <ArrowLeft size={14} className="group-hover:-translate-x-1 transition-transform" />
             <span>Back to Knowledge Hub</span>
@@ -35,37 +35,37 @@ export function KnowledgeArticleDetailPage({ article }: { article: KnowledgeArti
 
           {/* Category & Metadata Row */}
           <div className="flex flex-wrap items-center gap-2.5 mb-3">
-            <span className="text-[10.5px] font-mono font-bold text-[#0A5A42] bg-[#E8F3ED] px-2.5 py-0.5 rounded-full border border-[#0A5A42]/10 uppercase">
+            <span className="text-[10.5px] font-mono font-bold text-[#073B32] bg-[#E7F2ED] px-2.5 py-0.5 rounded-full border border-[#073B32]/10 uppercase">
               {article.category}
             </span>
-            <span className="text-xs text-[#2B2A29]/70 flex items-center gap-1">
-              <Clock size={12} className="text-[#11A778]" />
+            <span className="text-xs text-[#17211E]/70 flex items-center gap-1">
+              <Clock size={12} className="text-[#0FA878]" />
               {article.readTime || article.read}
             </span>
-            <span className="text-xs text-[#2B2A29]/50">•</span>
-            <span className="text-xs text-[#2B2A29]/70">
+            <span className="text-xs text-[#17211E]/50">•</span>
+            <span className="text-xs text-[#17211E]/70">
               {article.publishedDate || article.date}
             </span>
           </div>
 
           {/* Article Title */}
-          <h1 className="h1 text-2xl sm:text-3xl lg:text-4xl mb-4 font-heading text-[#142C3E] leading-tight">
+          <h1 className="h1 text-2xl sm:text-3xl lg:text-4xl mb-4 font-heading text-[#17211E] leading-tight">
             {article.title}
           </h1>
 
           {/* Introductory Lead Excerpt */}
-          <p className="text-base sm:text-lg text-[#2B2A29]/80 font-normal leading-relaxed border-l-2 border-[#11A778] pl-4 mb-5">
+          <p className="text-base sm:text-lg text-[#17211E]/80 font-normal leading-relaxed border-l-2 border-[#0FA878] pl-4 mb-5">
             {article.excerpt}
           </p>
 
           {/* Author Byline */}
-          <div className="pt-4 border-t border-[#E2EBE5] flex items-center gap-3 text-xs text-[#2B2A29]/75">
-            <div className="w-8 h-8 rounded-full bg-[#0A5A42] text-white font-bold flex items-center justify-center text-xs shrink-0 shadow-xs">
+          <div className="pt-4 border-t border-[#DCE5E0] flex items-center gap-3 text-xs text-[#17211E]/75">
+            <div className="w-8 h-8 rounded-full bg-[#073B32] text-white font-bold flex items-center justify-center text-xs shrink-0 shadow-xs">
               KR
             </div>
             <div>
-              <span className="font-semibold text-[#142C3E]">By {article.author}</span>
-              <span className="text-[#2B2A29]/60 block text-[11px]">
+              <span className="font-semibold text-[#17211E]">By {article.author}</span>
+              <span className="text-[#17211E]/60 block text-[11px]">
                 Wealth Architect & Life Strategist · Kreative Hertz
               </span>
             </div>
@@ -77,7 +77,7 @@ export function KnowledgeArticleDetailPage({ article }: { article: KnowledgeArti
       <section className="section-institutional bg-white">
         <div className="container max-w-3xl">
           {/* Featured Article Image */}
-          <div className="relative aspect-16/9 sm:aspect-21/9 rounded-2xl overflow-hidden border border-[#E2EBE5] mb-8 shadow-xs bg-[#E8F3ED]">
+          <div className="relative aspect-16/9 sm:aspect-21/9 rounded-2xl overflow-hidden border border-[#DCE5E0] mb-8 shadow-xs bg-[#E7F2ED]">
             <Image
               src={getAssetPath(article.image || '/services/financial-planning.jpg')}
               alt={article.title}
@@ -90,18 +90,18 @@ export function KnowledgeArticleDetailPage({ article }: { article: KnowledgeArti
 
           {/* Core Institutional Takeaway Callout */}
           {article.keyTakeaway && (
-            <div className="bg-[#E8F3ED] border-l-4 border-[#0A5A42] p-5 rounded-r-2xl mb-8 shadow-xs">
-              <span className="text-[10.5px] font-mono font-bold uppercase tracking-wider text-[#0A5A42] block mb-1">
+            <div className="bg-[#E7F2ED] border-l-4 border-[#073B32] p-5 rounded-r-2xl mb-8 shadow-xs">
+              <span className="text-[10.5px] font-mono font-bold uppercase tracking-wider text-[#073B32] block mb-1">
                 Core Institutional Takeaway
               </span>
-              <p className="text-sm sm:text-base font-semibold text-[#142C3E] leading-relaxed">
+              <p className="text-sm sm:text-base font-semibold text-[#17211E] leading-relaxed">
                 {article.keyTakeaway}
               </p>
             </div>
           )}
 
           {/* Rich Content Paragraphs */}
-          <div className="space-y-5 text-sm sm:text-base text-[#2B2A29]/90 leading-relaxed font-sans mb-10">
+          <div className="space-y-5 text-sm sm:text-base text-[#17211E]/90 leading-relaxed font-sans mb-10">
             {article.contentParagraphs && article.contentParagraphs.length > 0 ? (
               article.contentParagraphs.map((para, idx) => (
                 <p key={idx} className="leading-relaxed">
@@ -110,7 +110,7 @@ export function KnowledgeArticleDetailPage({ article }: { article: KnowledgeArti
               ))
             ) : (
               <>
-                <p className="text-sm font-medium text-[#142C3E] leading-relaxed">
+                <p className="text-sm font-medium text-[#17211E] leading-relaxed">
                   {article.excerpt}
                 </p>
                 <p>
@@ -125,17 +125,17 @@ export function KnowledgeArticleDetailPage({ article }: { article: KnowledgeArti
 
           {/* Strategic Key Insights Box */}
           {article.keyTakeaways && article.keyTakeaways.length > 0 && (
-            <div className="bg-[#F7FAF8] rounded-2xl border border-[#E2EBE5] p-6 mb-8 shadow-xs">
+            <div className="bg-[#F6F8F6] rounded-2xl border border-[#DCE5E0] p-6 mb-8 shadow-xs">
               <div className="flex items-center gap-2 mb-3">
-                <span className="w-2 h-2 rounded-full bg-[#11A778]" />
-                <h3 className="text-xs font-bold text-[#142C3E] font-heading uppercase tracking-wider">
+                <span className="w-2 h-2 rounded-full bg-[#0FA878]" />
+                <h3 className="text-xs font-bold text-[#17211E] font-heading uppercase tracking-wider">
                   Strategic Key Insights
                 </h3>
               </div>
               <div className="space-y-2.5">
                 {article.keyTakeaways.map((item, idx) => (
-                  <div key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-[#2B2A29]/85">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#11A778] shrink-0 mt-1.5" />
+                  <div key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-[#17211E]/85">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#0FA878] shrink-0 mt-1.5" />
                     <span>{item}</span>
                   </div>
                 ))}
@@ -145,17 +145,17 @@ export function KnowledgeArticleDetailPage({ article }: { article: KnowledgeArti
 
           {/* Diagnostic Action Checklist Box */}
           {article.checklist && article.checklist.length > 0 && (
-            <div className="bg-white rounded-2xl border border-[#E2EBE5] p-6 mb-10 shadow-xs">
+            <div className="bg-white rounded-2xl border border-[#DCE5E0] p-6 mb-10 shadow-xs">
               <div className="flex items-center gap-2 mb-3">
-                <CheckCircle2 size={16} className="text-[#11A778]" />
-                <h3 className="text-xs font-bold text-[#142C3E] font-heading uppercase tracking-wider">
+                <CheckCircle2 size={16} className="text-[#0FA878]" />
+                <h3 className="text-xs font-bold text-[#17211E] font-heading uppercase tracking-wider">
                   Diagnostic & Action Checklist
                 </h3>
               </div>
               <div className="space-y-2.5">
                 {article.checklist.map((item, idx) => (
-                  <div key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-[#2B2A29]/85 bg-[#F7FAF8] p-3 rounded-xl border border-[#E2EBE5]/60">
-                    <Check size={14} className="text-[#0A5A42] shrink-0 mt-0.5" />
+                  <div key={idx} className="flex items-start gap-2.5 text-xs sm:text-sm text-[#17211E]/85 bg-[#F6F8F6] p-3 rounded-xl border border-[#DCE5E0]/60">
+                    <Check size={14} className="text-[#073B32] shrink-0 mt-0.5" />
                     <span>{item}</span>
                   </div>
                 ))}
@@ -164,11 +164,11 @@ export function KnowledgeArticleDetailPage({ article }: { article: KnowledgeArti
           )}
 
           {/* Consultation Strategy Session CTA */}
-          <div className="bg-[#F7FAF8] border border-[#E2EBE5] rounded-2xl p-6 sm:p-8 text-center mb-12 shadow-xs">
-            <h3 className="text-base sm:text-lg font-bold text-[#142C3E] font-heading mb-2">
+          <div className="bg-[#F6F8F6] border border-[#DCE5E0] rounded-2xl p-6 sm:p-8 text-center mb-12 shadow-xs">
+            <h3 className="text-base sm:text-lg font-bold text-[#17211E] font-heading mb-2">
               Have Specific Questions Regarding This Topic?
             </h3>
-            <p className="text-xs sm:text-sm text-[#2B2A29]/75 max-w-lg mx-auto mb-5 leading-relaxed">
+            <p className="text-xs sm:text-sm text-[#17211E]/75 max-w-lg mx-auto mb-5 leading-relaxed">
               Schedule a confidential, conflict-free strategy audit with Karthik R to review your current contracts, loan spreads, or compounding allocations.
             </p>
             <Link
@@ -181,14 +181,14 @@ export function KnowledgeArticleDetailPage({ article }: { article: KnowledgeArti
           </div>
 
           {/* Related Articles Navigation */}
-          <div className="border-t border-[#E2EBE5] pt-8">
+          <div className="border-t border-[#DCE5E0] pt-8">
             <div className="flex items-center justify-between mb-4">
-              <h3 className="text-base font-bold text-[#142C3E] font-heading">
+              <h3 className="text-base font-bold text-[#17211E] font-heading">
                 Explore More Publications
               </h3>
               <Link
                 href="/knowledge-hub"
-                className="text-xs font-semibold text-[#0A5A42] hover:text-[#11A778] inline-flex items-center gap-1 transition-colors"
+                className="text-xs font-semibold text-[#073B32] hover:text-[#0FA878] inline-flex items-center gap-1 transition-colors"
               >
                 <span>All Articles</span>
                 <ChevronRight size={13} />
@@ -200,10 +200,10 @@ export function KnowledgeArticleDetailPage({ article }: { article: KnowledgeArti
                 <Link
                   key={oa.slug}
                   href={`/knowledge-hub/${oa.slug}`}
-                  className="bg-white rounded-xl border border-[#E2EBE5] overflow-hidden hover:border-[#0A5A42]/40 hover:shadow-sm transition-all flex flex-col justify-between group"
+                  className="bg-white rounded-xl border border-[#DCE5E0] overflow-hidden hover:border-[#073B32]/40 hover:shadow-sm transition-all flex flex-col justify-between group"
                 >
                   <div>
-                    <div className="relative aspect-16/10 overflow-hidden bg-[#E8F3ED]">
+                    <div className="relative aspect-16/10 overflow-hidden bg-[#E7F2ED]">
                       <Image
                         src={getAssetPath(oa.image || '/services/financial-planning.jpg')}
                         alt={oa.title}
@@ -213,17 +213,17 @@ export function KnowledgeArticleDetailPage({ article }: { article: KnowledgeArti
                       />
                     </div>
                     <div className="p-3.5">
-                      <span className="text-[10px] font-mono font-bold text-[#0A5A42] uppercase tracking-wider block mb-1">
+                      <span className="text-[10px] font-mono font-bold text-[#073B32] uppercase tracking-wider block mb-1">
                         {oa.category}
                       </span>
-                      <h4 className="text-xs font-bold text-[#142C3E] group-hover:text-[#0A5A42] transition-colors mb-1 line-clamp-2 font-heading leading-snug">
+                      <h4 className="text-xs font-bold text-[#17211E] group-hover:text-[#073B32] transition-colors mb-1 line-clamp-2 font-heading leading-snug">
                         {oa.title}
                       </h4>
                     </div>
                   </div>
-                  <div className="p-3.5 pt-0 text-[10.5px] text-[#2B2A29]/60 flex items-center justify-between border-t border-[#E2EBE5]/60 mt-1">
+                  <div className="p-3.5 pt-0 text-[10.5px] text-[#17211E]/60 flex items-center justify-between border-t border-[#DCE5E0]/60 mt-1">
                     <span>{oa.readTime || oa.read}</span>
-                    <span className="font-semibold text-[#0A5A42] group-hover:text-[#11A778]">Read →</span>
+                    <span className="font-semibold text-[#073B32] group-hover:text-[#0FA878]">Read →</span>
                   </div>
                 </Link>
               ))}
